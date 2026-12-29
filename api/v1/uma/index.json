@@ -1,3 +1,9 @@
 {
-"_comment": "Lista general (id, name, url)"
+  "count": 1,
+  "results": [
+    {
+      "name": "gentildonna",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gentildonna.json"
+    }
+  ]
 }

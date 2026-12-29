@@ -1,3 +1,26 @@
 {
-"_comment": "my beloved wife, the most beautiful woman in the world, my love, my life, my everything"
+  "id": 1116,
+  "internal_id": 10337,
+  "name": "gentildonna",
+  "display_name": {
+    "en": "Gentildonna",
+    "jp": "ジェンティルドンナ"
+  },
+  "colors": {
+    "main": "#cf2f2b",
+    "sub": "#533c3d"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 20,
+    "height": 167,
+    "sizes": {
+      "b": 95,
+      "w": 63,
+      "h": 87
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c3c0c457704a447c9061d1631588f2c8/gentildonna_list.png"
+  }
 }

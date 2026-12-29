@@ -1,0 +1,26 @@
+{
+  "id": 1132,
+  "internal_id": 10388,
+  "name": "loves-only-you",
+  "display_name": {
+    "en": "Loves Only You",
+    "jp": "ラヴズオンリーユー"
+  },
+  "colors": {
+    "main": "#424840",
+    "sub": "#268745"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 26,
+    "height": 158,
+    "sizes": {
+      "b": 88,
+      "w": 58,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/abbfc5bb547f4d03a886e10f1072d603/lovesonlyyou_list.png"
+  }
+}

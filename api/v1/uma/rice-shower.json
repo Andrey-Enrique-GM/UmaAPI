@@ -1,0 +1,26 @@
+{
+  "id": 1030,
+  "internal_id": 5156,
+  "name": "rice-shower",
+  "display_name": {
+    "en": "Rice Shower",
+    "jp": "ライスシャワー"
+  },
+  "colors": {
+    "main": "#384A86",
+    "sub": "#CA3E6D"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 5,
+    "height": 145,
+    "sizes": {
+      "b": 75,
+      "w": 51,
+      "h": 76
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8c203ea11f8a47d0b58296fdcdadd82b/riceshower_01_list.png"
+  }
+}

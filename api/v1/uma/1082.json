@@ -1,0 +1,26 @@
+{
+  "id": 1082,
+  "internal_id": 9909,
+  "name": "north-flight",
+  "display_name": {
+    "en": "North Flight",
+    "jp": "ノースフライト"
+  },
+  "colors": {
+    "main": "#ca3b61",
+    "sub": "#32b5d6"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 12,
+    "height": 156,
+    "sizes": {
+      "b": 82,
+      "w": 51,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/950f5f8d81df4d9b97a9cc2361b632be/northflight_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 9044,
+  "internal_id": 10370,
+  "name": "ryoka-tsurugi",
+  "display_name": {
+    "en": "Ryoka Tsurugi",
+    "jp": "都留岐涼花"
+  },
+  "colors": {
+    "main": "#b26fbd",
+    "sub": "#ffad93"
+  },
+  "profile": {
+    "birth_month": 9,
+    "birth_day": 30,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2f76d29b4f0a4ae5b047f3ed9f1016cf/tsurugiryoka_list.png"
+  }
+}

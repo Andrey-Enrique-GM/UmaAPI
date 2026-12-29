@@ -1,0 +1,26 @@
+{
+  "id": 1079,
+  "internal_id": 10258,
+  "name": "furioso",
+  "display_name": {
+    "en": "Furioso",
+    "jp": "フリオーソ"
+  },
+  "colors": {
+    "main": "#3f54bf",
+    "sub": "#dd3543"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 1,
+    "height": 161,
+    "sizes": {
+      "b": 81,
+      "w": 53,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3de9f0dba51749d1828aee4adaf39549/furioso_list.png"
+  }
+}

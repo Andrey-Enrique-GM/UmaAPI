@@ -1,0 +1,26 @@
+{
+  "id": 1003,
+  "internal_id": 4550,
+  "name": "tokai-teio",
+  "display_name": {
+    "en": "Tokai Teio",
+    "jp": "トウカイテイオー"
+  },
+  "colors": {
+    "main": "#3376D2",
+    "sub": "#FF99D0"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 20,
+    "height": 150,
+    "sizes": {
+      "b": 77,
+      "w": 54,
+      "h": 76
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cadcd418eba148898a2621f878da87ea/tokaiteio_list.png"
+  }
+}

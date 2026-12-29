@@ -1,0 +1,26 @@
+{
+  "id": 1065,
+  "internal_id": 5574,
+  "name": "daitaku-helios",
+  "display_name": {
+    "en": "Daitaku Helios",
+    "jp": "ダイタクヘリオス"
+  },
+  "colors": {
+    "main": "#5b64d5",
+    "sub": "#fbe247"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 10,
+    "height": 156,
+    "sizes": {
+      "b": 82,
+      "w": 53,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/decc332003964b6db79967dda717fee6/daitakuhelios_list.png"
+  }
+}

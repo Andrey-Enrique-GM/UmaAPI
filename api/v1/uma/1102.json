@@ -1,0 +1,26 @@
+{
+  "id": 1102,
+  "internal_id": 9808,
+  "name": "sounds-of-earth",
+  "display_name": {
+    "en": "Sounds of Earth",
+    "jp": "サウンズオブアース"
+  },
+  "colors": {
+    "main": "#ca4640",
+    "sub": "#305991"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 12,
+    "height": 161,
+    "sizes": {
+      "b": 80,
+      "w": 52,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b17330e872874656976f15d93b424a76/soundsofearth_list.png"
+  }
+}

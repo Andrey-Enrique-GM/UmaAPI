@@ -1,0 +1,26 @@
+{
+  "id": 9042,
+  "internal_id": 8698,
+  "name": "byerley-turk",
+  "display_name": {
+    "en": "Byerley Turk",
+    "jp": "バイアリーターク"
+  },
+  "colors": {
+    "main": "#bba61d",
+    "sub": "#7874c9"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a49c57bbd91c466c8335e3d879a1ea7c/byerleyturk_list.png"
+  }
+}

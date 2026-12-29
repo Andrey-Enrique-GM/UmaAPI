@@ -1,0 +1,26 @@
+{
+  "id": 1021,
+  "internal_id": 5055,
+  "name": "tamamo-cross",
+  "display_name": {
+    "en": "Tamamo Cross",
+    "jp": "タマモクロス"
+  },
+  "colors": {
+    "main": "#3290D6",
+    "sub": "#C6DAE7"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 23,
+    "height": 140,
+    "sizes": {
+      "b": 71,
+      "w": 52,
+      "h": 73
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/380fca1269d048abb5a0db0e01cc4ac0/tamamocross_list.png"
+  }
+}

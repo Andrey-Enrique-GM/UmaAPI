@@ -1,0 +1,26 @@
+{
+  "id": 1124,
+  "internal_id": 10376,
+  "name": "bubble-gum-fellow",
+  "display_name": {
+    "en": "Bubble Gum Fellow",
+    "jp": "バブルガムフェロー"
+  },
+  "colors": {
+    "main": "#e5bd00",
+    "sub": "#0047bb"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 11,
+    "height": 166,
+    "sizes": {
+      "b": 82,
+      "w": 58,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb96eb8435944a0abb98c3893afa588a/bubblegumfellow_list.png"
+  }
+}

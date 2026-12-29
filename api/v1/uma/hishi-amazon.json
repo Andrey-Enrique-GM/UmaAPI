@@ -1,0 +1,26 @@
+{
+  "id": 1012,
+  "internal_id": 4951,
+  "name": "hishi-amazon",
+  "display_name": {
+    "en": "Hishi Amazon",
+    "jp": "ヒシアマゾン"
+  },
+  "colors": {
+    "main": "#2185D0",
+    "sub": "#E6453A"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 26,
+    "height": 160,
+    "sizes": {
+      "b": 92,
+      "w": 59,
+      "h": 89
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb835aeb20374658ab98d6fc2b38f538/hishiamazon_list.png"
+  }
+}

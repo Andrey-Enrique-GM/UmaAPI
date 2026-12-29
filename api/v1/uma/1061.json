@@ -1,0 +1,26 @@
+{
+  "id": 1061,
+  "internal_id": 5497,
+  "name": "king-halo",
+  "display_name": {
+    "en": "King Halo",
+    "jp": "キングヘイロー"
+  },
+  "colors": {
+    "main": "#0E9451",
+    "sub": "#1C57A5"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 28,
+    "height": 159,
+    "sizes": {
+      "b": 85,
+      "w": 60,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb01acda524d4f28b38d4d699fbaa47e/kinghalo_list.png"
+  }
+}

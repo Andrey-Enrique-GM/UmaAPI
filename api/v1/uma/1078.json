@@ -1,0 +1,26 @@
+{
+  "id": 1078,
+  "internal_id": 7517,
+  "name": "yamanin-zephyr",
+  "display_name": {
+    "en": "Yamanin Zephyr",
+    "jp": "ヤマニンゼファー"
+  },
+  "colors": {
+    "main": "#5192C1",
+    "sub": "#AE4544"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 27,
+    "height": 154,
+    "sizes": {
+      "b": 85,
+      "w": 52,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e62bd533503649a785c537401292f159/yamaninzephyr_list.png"
+  }
+}

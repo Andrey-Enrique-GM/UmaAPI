@@ -1,0 +1,26 @@
+{
+  "id": 2002,
+  "internal_id": 7076,
+  "name": "bitter-glasse",
+  "display_name": {
+    "en": "Bitter Glasse",
+    "jp": "ビターグラッセ"
+  },
+  "colors": {
+    "main": "#ed4f44",
+    "sub": "#674445"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 1,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0f00e4c009f44283a6bbef7680c35082/bitterglasse_list.png"
+  }
+}

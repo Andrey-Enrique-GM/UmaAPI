@@ -1,0 +1,26 @@
+{
+  "id": 1018,
+  "internal_id": 5021,
+  "name": "air-groove",
+  "display_name": {
+    "en": "Air Groove",
+    "jp": "エアグルーヴ"
+  },
+  "colors": {
+    "main": "#0092CB",
+    "sub": "#FAE053"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 6,
+    "height": 165,
+    "sizes": {
+      "b": 90,
+      "w": 57,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/479656c2d22a4ca18480c52185335b15/airgroove_list.png"
+  }
+}

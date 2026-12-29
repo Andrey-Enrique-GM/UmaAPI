@@ -1,0 +1,26 @@
+{
+  "id": 1002,
+  "internal_id": 4536,
+  "name": "silence-suzuka",
+  "display_name": {
+    "en": "Silence Suzuka",
+    "jp": "サイレンススズカ"
+  },
+  "colors": {
+    "main": "#29BD70",
+    "sub": "#FFCE48"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 1,
+    "height": 161,
+    "sizes": {
+      "b": 70,
+      "w": 53,
+      "h": 79
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3192b6b2ec81493ca2cdb901f31fabab/silencesuzuka_list.png"
+  }
+}

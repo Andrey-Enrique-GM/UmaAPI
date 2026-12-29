@@ -1,0 +1,26 @@
+{
+  "id": 1101,
+  "internal_id": 10030,
+  "name": "samson-big",
+  "display_name": {
+    "en": "Samson Big",
+    "jp": "サムソンビッグ"
+  },
+  "colors": {
+    "main": "#3dc3c2",
+    "sub": "#f0688e"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 14,
+    "height": 143,
+    "sizes": {
+      "b": 72,
+      "w": 51,
+      "h": 72
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/37677b8ce6fd4196b32cea1f7efcd254/samsonbig_list.png"
+  }
+}

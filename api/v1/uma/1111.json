@@ -1,0 +1,26 @@
+{
+  "id": 1111,
+  "internal_id": 10220,
+  "name": "air-messiah",
+  "display_name": {
+    "en": "Air Messiah",
+    "jp": "エアメサイア"
+  },
+  "colors": {
+    "main": "#2c2f9d",
+    "sub": "#fffd8c"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 4,
+    "height": 162,
+    "sizes": {
+      "b": 83,
+      "w": 56,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9b3c204c205f4e76ae1c31f3db2e9646/airmessiah_list.png"
+  }
+}

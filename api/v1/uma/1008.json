@@ -1,0 +1,26 @@
+{
+  "id": 1008,
+  "internal_id": 4903,
+  "name": "vodka",
+  "display_name": {
+    "en": "Vodka",
+    "jp": "ウオッカ"
+  },
+  "colors": {
+    "main": "#D4C200",
+    "sub": "#3DD1D7"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 4,
+    "height": 165,
+    "sizes": {
+      "b": 76,
+      "w": 55,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8ac7b341d0d94da092a76dbb568581d6/vodka_list.png"
+  }
+}

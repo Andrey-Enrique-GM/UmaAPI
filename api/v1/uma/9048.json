@@ -1,0 +1,26 @@
+{
+  "id": 9048,
+  "internal_id": 10383,
+  "name": "haiseiko",
+  "display_name": {
+    "en": "Haiseiko",
+    "jp": "ハイセイコー"
+  },
+  "colors": {
+    "main": "#c23c94",
+    "sub": "#e3f5ff"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 6,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9649d25c93c2409a85cd9af0444fa051/haiseiko_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 9001,
+  "internal_id": 5613,
+  "name": "tazuna-hayakawa",
+  "display_name": {
+    "en": "Tazuna Hayakawa",
+    "jp": "駿川たづな"
+  },
+  "colors": {
+    "main": "#44A705",
+    "sub": "#F3CD00"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 2,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/10329e7971be44b99741c89492ef9d06/hayakawatazuna_list.png"
+  }
+}

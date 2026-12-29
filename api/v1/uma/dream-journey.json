@@ -1,0 +1,26 @@
+{
+  "id": 1119,
+  "internal_id": 10373,
+  "name": "dream-journey",
+  "display_name": {
+    "en": "Dream Journey",
+    "jp": "ドリームジャーニー"
+  },
+  "colors": {
+    "main": "#332d1f",
+    "sub": "#e6e08a"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 24,
+    "height": 144,
+    "sizes": {
+      "b": 66,
+      "w": 48,
+      "h": 69
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ec1f7674eb34eafb8bc4cec6e8ab343/dreamjourney_list.png"
+  }
+}

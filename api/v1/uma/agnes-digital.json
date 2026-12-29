@@ -1,0 +1,26 @@
+{
+  "id": 1019,
+  "internal_id": 5033,
+  "name": "agnes-digital",
+  "display_name": {
+    "en": "Agnes Digital",
+    "jp": "アグネスデジタル"
+  },
+  "colors": {
+    "main": "#F37F96",
+    "sub": "#F9F189"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 15,
+    "height": 143,
+    "sizes": {
+      "b": 74,
+      "w": 51,
+      "h": 75
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6b560061c3234a36be1640bc6c67e00d/agnesdigital_list.png"
+  }
+}

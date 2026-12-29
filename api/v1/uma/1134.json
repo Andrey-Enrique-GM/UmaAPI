@@ -1,0 +1,26 @@
+{
+  "id": 1134,
+  "internal_id": 10386,
+  "name": "curren-bouquetdor",
+  "display_name": {
+    "en": "Curren Bouquetd'or",
+    "jp": "カレンブーケドール"
+  },
+  "colors": {
+    "main": "#8e8180",
+    "sub": "#473d3c"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 23,
+    "height": 153,
+    "sizes": {
+      "b": 78,
+      "w": 53,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/65ff1570a4ef40af9d00918eb94a9e6f/currenbouquetdor_list.png"
+  }
+}

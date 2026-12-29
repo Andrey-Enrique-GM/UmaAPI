@@ -1,0 +1,26 @@
+{
+  "id": 1052,
+  "internal_id": 5404,
+  "name": "haru-urara",
+  "display_name": {
+    "en": "Haru Urara",
+    "jp": "ハルウララ"
+  },
+  "colors": {
+    "main": "#FA7395",
+    "sub": "#EDE04B"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 27,
+    "height": 140,
+    "sizes": {
+      "b": 74,
+      "w": 51,
+      "h": 73
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ab34862a2ae0421ca01b42c161761f21/haruurara_list.png"
+  }
+}

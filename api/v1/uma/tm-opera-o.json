@@ -1,0 +1,26 @@
+{
+  "id": 1015,
+  "internal_id": 4986,
+  "name": "tm-opera-o",
+  "display_name": {
+    "en": "T.M. Opera O",
+    "jp": "テイエムオペラオー"
+  },
+  "colors": {
+    "main": "#F271C4",
+    "sub": "#FBE415"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 13,
+    "height": 156,
+    "sizes": {
+      "b": 76,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/64289b3630bf46d3aa4a97039b3923f3/tmoperao_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1104,
+  "internal_id": 8719,
+  "name": "katsuragi-ace",
+  "display_name": {
+    "en": "Katsuragi Ace",
+    "jp": "カツラギエース"
+  },
+  "colors": {
+    "main": "#7db0e0",
+    "sub": "#f77696"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 24,
+    "height": 165,
+    "sizes": {
+      "b": 81,
+      "w": 54,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/28479a70523e471cb84ac10b4b1ff114/katsuragiace_list.png"
+  }
+}

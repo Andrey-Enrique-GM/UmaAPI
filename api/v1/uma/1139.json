@@ -1,0 +1,26 @@
+{
+  "id": 1139,
+  "internal_id": 10401,
+  "name": "casino-drive",
+  "display_name": {
+    "en": "Casino Drive",
+    "jp": "カジノドライヴ"
+  },
+  "colors": {
+    "main": "#5198b0",
+    "sub": "#dde4e2"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 7,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/fff5260b6f454d4eaa8204afdd261332/casinodrive_list.png"
+  }
+}

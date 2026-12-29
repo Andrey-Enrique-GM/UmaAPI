@@ -1,0 +1,26 @@
+{
+  "id": 1071,
+  "internal_id": 5528,
+  "name": "mejiro-ardan",
+  "display_name": {
+    "en": "Mejiro Ardan",
+    "jp": "メジロアルダン"
+  },
+  "colors": {
+    "main": "#28baa5",
+    "sub": "#bfe4eb"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 28,
+    "height": 162,
+    "sizes": {
+      "b": 87,
+      "w": 56,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5882fc435fab47278954eb9cd756f7a2/mejiroardan_list.png"
+  }
+}

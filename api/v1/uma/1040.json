@@ -1,0 +1,26 @@
+{
+  "id": 1040,
+  "internal_id": 5269,
+  "name": "gold-city",
+  "display_name": {
+    "en": "Gold City",
+    "jp": "ゴールドシチー"
+  },
+  "colors": {
+    "main": "#245099",
+    "sub": "#E63C5C"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 16,
+    "height": 158,
+    "sizes": {
+      "b": 85,
+      "w": 58,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/096e7b2787ea40c9882f5a797d545d23/goldcity_list.png"
+  }
+}

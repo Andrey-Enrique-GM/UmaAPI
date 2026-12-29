@@ -1,0 +1,26 @@
+{
+  "id": 1032,
+  "internal_id": 5179,
+  "name": "agnes-tachyon",
+  "display_name": {
+    "en": "Agnes Tachyon",
+    "jp": "アグネスタキオン"
+  },
+  "colors": {
+    "main": "#35B2B6",
+    "sub": "#E2E868"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 13,
+    "height": 159,
+    "sizes": {
+      "b": 83,
+      "w": 55,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0b6e09c2dbdb4cacb16c87571f3b257b/agnestachyon_list.png"
+  }
+}

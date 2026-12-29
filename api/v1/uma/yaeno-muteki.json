@@ -1,0 +1,26 @@
+{
+  "id": 1072,
+  "internal_id": 5535,
+  "name": "yaeno-muteki",
+  "display_name": {
+    "en": "Yaeno Muteki",
+    "jp": "ヤエノムテキ"
+  },
+  "colors": {
+    "main": "#da483a",
+    "sub": "#ffda93"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 11,
+    "height": 159,
+    "sizes": {
+      "b": 78,
+      "w": 54,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/caa3ad8e1507499ab727e27bd353f59c/yaenomuteki_list.png"
+  }
+}

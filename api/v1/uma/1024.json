@@ -1,0 +1,26 @@
+{
+  "id": 1024,
+  "internal_id": 5088,
+  "name": "mayano-top-gun",
+  "display_name": {
+    "en": "Mayano Top Gun",
+    "jp": "マヤノトップガン"
+  },
+  "colors": {
+    "main": "#F57D38",
+    "sub": "#FFC845"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 24,
+    "height": 143,
+    "sizes": {
+      "b": 75,
+      "w": 51,
+      "h": 73
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/653ba32321a240728d848fe16b8660a9/mayanotopgun_list.png"
+  }
+}

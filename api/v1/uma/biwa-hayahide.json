@@ -1,0 +1,26 @@
+{
+  "id": 1023,
+  "internal_id": 5077,
+  "name": "biwa-hayahide",
+  "display_name": {
+    "en": "Biwa Hayahide",
+    "jp": "ビワハヤヒデ"
+  },
+  "colors": {
+    "main": "#B03D81",
+    "sub": "#E776B6"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 171,
+    "sizes": {
+      "b": 93,
+      "w": 61,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5a779ba26d434e409062c6ac89e7db2d/biwahayahide_list.png"
+  }
+}

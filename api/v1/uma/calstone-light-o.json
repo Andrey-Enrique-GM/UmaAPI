@@ -1,0 +1,26 @@
+{
+  "id": 1120,
+  "internal_id": 10372,
+  "name": "calstone-light-o",
+  "display_name": {
+    "en": "Calstone Light O",
+    "jp": "カルストンライトオ"
+  },
+  "colors": {
+    "main": "#131b4c",
+    "sub": "#f7eb49"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 3,
+    "height": 159,
+    "sizes": {
+      "b": 80,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f1702e191d4045e3854dca9f074228fe/calstonelighto_list.png"
+  }
+}

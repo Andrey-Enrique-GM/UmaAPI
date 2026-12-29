@@ -1,0 +1,26 @@
+{
+  "id": 1131,
+  "internal_id": 10389,
+  "name": "gran-alegria",
+  "display_name": {
+    "en": "Gran Alegria",
+    "jp": "グランアレグリア"
+  },
+  "colors": {
+    "main": "#53565a",
+    "sub": "#ef4d60"
+  },
+  "profile": {
+    "birth_month": 1,
+    "birth_day": 24,
+    "height": 160,
+    "sizes": {
+      "b": 84,
+      "w": 55,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/186354558c8c4dec98c37d6e67cc2464/granalegria_list.png"
+  }
+}

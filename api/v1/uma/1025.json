@@ -1,0 +1,26 @@
+{
+  "id": 1025,
+  "internal_id": 5100,
+  "name": "manhattan-cafe",
+  "display_name": {
+    "en": "Manhattan Cafe",
+    "jp": "マンハッタンカフェ"
+  },
+  "colors": {
+    "main": "#494541",
+    "sub": "#E8DD4C"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 5,
+    "height": 155,
+    "sizes": {
+      "b": 73,
+      "w": 54,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ca853da2596e4a339222b293579fa889/manhattancafe_list.png"
+  }
+}

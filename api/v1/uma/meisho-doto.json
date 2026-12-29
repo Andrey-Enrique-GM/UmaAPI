@@ -1,0 +1,26 @@
+{
+  "id": 1058,
+  "internal_id": 5463,
+  "name": "meisho-doto",
+  "display_name": {
+    "en": "Meisho Doto",
+    "jp": "メイショウドトウ"
+  },
+  "colors": {
+    "main": "#46449B",
+    "sub": "#D64388"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 25,
+    "height": 164,
+    "sizes": {
+      "b": 99,
+      "w": 61,
+      "h": 89
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c45afaaf78dd481c9e918e50e6181134/meishodoto_list.png"
+  }
+}

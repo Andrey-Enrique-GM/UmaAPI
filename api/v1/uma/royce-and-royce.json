@@ -1,0 +1,26 @@
+{
+  "id": 1103,
+  "internal_id": 10105,
+  "name": "royce-and-royce",
+  "display_name": {
+    "en": "Royce and Royce",
+    "jp": "ロイスアンドロイス"
+  },
+  "colors": {
+    "main": "#e69a22",
+    "sub": "#cc382e"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 159,
+    "sizes": {
+      "b": 83,
+      "w": 56,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/81d3c0e88c144e8f9fa328f581ade44f/royceandroyce_list.png"
+  }
+}

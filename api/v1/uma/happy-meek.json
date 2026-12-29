@@ -1,0 +1,26 @@
+{
+  "id": 2001,
+  "internal_id": 5632,
+  "name": "happy-meek",
+  "display_name": {
+    "en": "Happy Meek",
+    "jp": "ハッピーミーク"
+  },
+  "colors": {
+    "main": "#729cdb",
+    "sub": "#b8b2b9"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 20,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2a04bc169cf4436a93ab79f19c19b966/happymik_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1034,
+  "internal_id": 5202,
+  "name": "inari-one",
+  "display_name": {
+    "en": "Inari One",
+    "jp": "イナリワン"
+  },
+  "colors": {
+    "main": "#AE419E",
+    "sub": "#EC86D0"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 7,
+    "height": 139,
+    "sizes": {
+      "b": 85,
+      "w": 51,
+      "h": 74
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3f76404022de4285b5af8e9bb1a5648f/inarione_list.png"
+  }
+}

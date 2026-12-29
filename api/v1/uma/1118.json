@@ -1,0 +1,26 @@
+{
+  "id": 1118,
+  "internal_id": 10395,
+  "name": "admire-groove",
+  "display_name": {
+    "en": "Admire Groove",
+    "jp": "アドマイヤグルーヴ"
+  },
+  "colors": {
+    "main": "#344d99",
+    "sub": "#5cbac8"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 30,
+    "height": 165,
+    "sizes": {
+      "b": 88,
+      "w": 57,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/1b6233c9460c45be81a034dd53ffe7b7/admiregroove_list.png"
+  }
+}

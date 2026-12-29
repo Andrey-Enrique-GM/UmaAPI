@@ -1,0 +1,26 @@
+{
+  "id": null,
+  "internal_id": 10412,
+  "name": "genuine",
+  "display_name": {
+    "en": "Genuine",
+    "jp": "ジェニュイン"
+  },
+  "colors": {
+    "main": "#d3b927",
+    "sub": "#e17fa5"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 28,
+    "height": 157,
+    "sizes": {
+      "b": 87,
+      "w": 58,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b76b541a06084b4a823081a9204c75b0/genuine_list.png"
+  }
+}

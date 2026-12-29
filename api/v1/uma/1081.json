@@ -1,0 +1,26 @@
+{
+  "id": 1081,
+  "internal_id": 10280,
+  "name": "espoir-city",
+  "display_name": {
+    "en": "Espoir City",
+    "jp": "エスポワールシチー"
+  },
+  "colors": {
+    "main": "#d93842",
+    "sub": "#293aab"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 22,
+    "height": 153,
+    "sizes": {
+      "b": 79,
+      "w": 55,
+      "h": 79
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6c6e4c6387bc40fd9a3f63e2b414f62a/espoircity_list.png"
+  }
+}

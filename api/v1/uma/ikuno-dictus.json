@@ -1,0 +1,26 @@
+{
+  "id": 1063,
+  "internal_id": 5554,
+  "name": "ikuno-dictus",
+  "display_name": {
+    "en": "Ikuno Dictus",
+    "jp": "イクノディクタス"
+  },
+  "colors": {
+    "main": "#49b73f",
+    "sub": "#c6d1d5"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 16,
+    "height": 163,
+    "sizes": {
+      "b": 75,
+      "w": 53,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/fc93e52618534b6c88eddf78570851aa/ikunodictus_list.png"
+  }
+}

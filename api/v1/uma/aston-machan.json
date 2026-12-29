@@ -1,0 +1,26 @@
+{
+  "id": 1087,
+  "internal_id": 7518,
+  "name": "aston-machan",
+  "display_name": {
+    "en": "Aston Machan",
+    "jp": "アストンマーチャン"
+  },
+  "colors": {
+    "main": "#CF4436",
+    "sub": "#E1DCCB"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 5,
+    "height": 152,
+    "sizes": {
+      "b": 86,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0ca3971ec9fd4a998cef1328f23ba730/astonmachan_list.png"
+  }
+}

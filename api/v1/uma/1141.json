@@ -1,0 +1,26 @@
+{
+  "id": 1141,
+  "internal_id": 10410,
+  "name": "epiphaneia",
+  "display_name": {
+    "en": "Epiphaneia",
+    "jp": "エピファネイア"
+  },
+  "colors": {
+    "main": "#17af87",
+    "sub": "#d0dee8"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 11,
+    "height": 159,
+    "sizes": {
+      "b": 81,
+      "w": 56,
+      "h": 83
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5a9f49152d614451a8ee0957fe3a28d1/epiphaneia_list.png"
+  }
+}

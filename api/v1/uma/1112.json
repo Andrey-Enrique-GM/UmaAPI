@@ -1,0 +1,26 @@
+{
+  "id": 1112,
+  "internal_id": 10231,
+  "name": "daring-heart",
+  "display_name": {
+    "en": "Daring Heart",
+    "jp": "デアリングハート"
+  },
+  "colors": {
+    "main": "#d0ba00",
+    "sub": "#38312b"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 9,
+    "height": 165,
+    "sizes": {
+      "b": 82,
+      "w": 52,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/837386c50db047d9b723a27440b35e58/daringheart_list.png"
+  }
+}

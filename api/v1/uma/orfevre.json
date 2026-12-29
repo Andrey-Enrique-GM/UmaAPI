@@ -1,0 +1,26 @@
+{
+  "id": 1115,
+  "internal_id": 10325,
+  "name": "orfevre",
+  "display_name": {
+    "en": "Orfevre",
+    "jp": "オルフェーヴル"
+  },
+  "colors": {
+    "main": "#be4134",
+    "sub": "#ecd898"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 14,
+    "height": 165,
+    "sizes": {
+      "b": 82,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/1a5c8514113b4c1dba972e9508e0ed78/orfevre_list.png"
+  }
+}

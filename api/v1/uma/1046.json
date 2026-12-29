@@ -1,0 +1,26 @@
+{
+  "id": 1046,
+  "internal_id": 5337,
+  "name": "smart-falcon",
+  "display_name": {
+    "en": "Smart Falcon",
+    "jp": "スマートファルコン"
+  },
+  "colors": {
+    "main": "#F8587B",
+    "sub": "#403A35"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 4,
+    "height": 156,
+    "sizes": {
+      "b": 78,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ceffc005e594501822ac3d58db4e1e1/smartfalcon_list.png"
+  }
+}

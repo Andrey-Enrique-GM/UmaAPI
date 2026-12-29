@@ -1,0 +1,26 @@
+{
+  "id": 1084,
+  "internal_id": 7731,
+  "name": "tanino-gimlet",
+  "display_name": {
+    "en": "Tanino Gimlet",
+    "jp": "タニノギムレット"
+  },
+  "colors": {
+    "main": "#dab610",
+    "sub": "#173061"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 4,
+    "height": 166,
+    "sizes": {
+      "b": 77,
+      "w": 56,
+      "h": 79
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/38ba273b41354eb2871ca785740107e5/taninogimlet_list.png"
+  }
+}

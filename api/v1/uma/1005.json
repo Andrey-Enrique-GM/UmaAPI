@@ -1,0 +1,26 @@
+{
+  "id": 1005,
+  "internal_id": 4868,
+  "name": "fuji-kiseki",
+  "display_name": {
+    "en": "Fuji Kiseki",
+    "jp": "フジキセキ"
+  },
+  "colors": {
+    "main": "#444745",
+    "sub": "#33B839"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 15,
+    "height": 168,
+    "sizes": {
+      "b": 84,
+      "w": 58,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ce7748228f1944deab2d263f2f527638/fujikiseki_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1121,
+  "internal_id": 10371,
+  "name": "durandal",
+  "display_name": {
+    "en": "Durandal",
+    "jp": "デュランダル"
+  },
+  "colors": {
+    "main": "#efa605",
+    "sub": "#d22630"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 25,
+    "height": 162,
+    "sizes": {
+      "b": 89,
+      "w": 56,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/54adb7d4190642e4a9d29b6e8da8ddf8/durandal_list.png"
+  }
+}

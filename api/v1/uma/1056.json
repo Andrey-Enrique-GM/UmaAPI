@@ -1,0 +1,26 @@
+{
+  "id": 1056,
+  "internal_id": 5451,
+  "name": "matikanefukukitaru",
+  "display_name": {
+    "en": "Matikane​fukukitaru",
+    "jp": "マチカネフクキタル"
+  },
+  "colors": {
+    "main": "#3D89E9",
+    "sub": "#F8A717"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 22,
+    "height": 158,
+    "sizes": {
+      "b": 84,
+      "w": 59,
+      "h": 83
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/77837c8a379c452aa44e55a3b36a07c9/matikanefukukitaru_list.png"
+  }
+}

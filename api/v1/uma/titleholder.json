@@ -1,0 +1,26 @@
+{
+  "id": 1148,
+  "internal_id": 10411,
+  "name": "titleholder",
+  "display_name": {
+    "en": "Titleholder",
+    "jp": "タイトルホルダー"
+  },
+  "colors": {
+    "main": "#4ea547",
+    "sub": "#ebe367"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 10,
+    "height": 155,
+    "sizes": {
+      "b": 79,
+      "w": 54,
+      "h": 83
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/136a29af837e451e963bbe91880dbfb1/titleholder_list.png"
+  }
+}

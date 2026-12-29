@@ -1,0 +1,26 @@
+{
+  "id": 9006,
+  "internal_id": 7078,
+  "name": "riko-kashimoto",
+  "display_name": {
+    "en": "Riko Kashimoto",
+    "jp": "樫本理子"
+  },
+  "colors": {
+    "main": "#54498c",
+    "sub": "#8b9096"
+  },
+  "profile": {
+    "birth_month": 7,
+    "birth_day": 1,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a7eb3c955f444b25ab17259f9de1a58a/kashimotoriko_list.png"
+  }
+}

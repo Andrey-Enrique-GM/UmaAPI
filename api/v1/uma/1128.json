@@ -1,0 +1,26 @@
+{
+  "id": 1128,
+  "internal_id": 10380,
+  "name": "blast-onepiece",
+  "display_name": {
+    "en": "Blast Onepiece",
+    "jp": "ブラストワンピース"
+  },
+  "colors": {
+    "main": "#009CBD",
+    "sub": "#0CB85F"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 2,
+    "height": 174,
+    "sizes": {
+      "b": 93,
+      "w": 63,
+      "h": 90
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/15d555352d574b44b0106fc70fb0892f/blastonepiece_list.png"
+  }
+}

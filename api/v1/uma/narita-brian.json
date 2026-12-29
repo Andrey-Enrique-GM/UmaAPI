@@ -1,0 +1,26 @@
+{
+  "id": 1016,
+  "internal_id": 4997,
+  "name": "narita-brian",
+  "display_name": {
+    "en": "Narita Brian",
+    "jp": "ナリタブライアン"
+  },
+  "colors": {
+    "main": "#75358C",
+    "sub": "#D638A3"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 3,
+    "height": 160,
+    "sizes": {
+      "b": 91,
+      "w": 58,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cdf5701489cb4d3da86b76de708418db/naritabrian_list.png"
+  }
+}

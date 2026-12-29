@@ -1,0 +1,26 @@
+{
+  "id": 1028,
+  "internal_id": 5134,
+  "name": "hishi-akebono",
+  "display_name": {
+    "en": "Hishi Akebono",
+    "jp": "ヒシアケボノ"
+  },
+  "colors": {
+    "main": "#208BCD",
+    "sub": "#FA6F8B"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 27,
+    "height": 180,
+    "sizes": {
+      "b": 99,
+      "w": 64,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c6ecf416eb414e24ac53bacd057fd2ad/hishiakebono_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1117,
+  "internal_id": 10348,
+  "name": "win-variation",
+  "display_name": {
+    "en": "Win Variation",
+    "jp": "ウインバリアシオン"
+  },
+  "colors": {
+    "main": "#c1213c",
+    "sub": "#bad7f4"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 10,
+    "height": 159,
+    "sizes": {
+      "b": 76,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c15373cabd854df7ae8c16be37c28db8/winvariation_list.png"
+  }
+}

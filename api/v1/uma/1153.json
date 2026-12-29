@@ -1,0 +1,26 @@
+{
+  "id": 1153,
+  "internal_id": 10416,
+  "name": "win-marilyn",
+  "display_name": {
+    "en": "Win Marilyn",
+    "jp": "ウインマリリン"
+  },
+  "colors": {
+    "main": "#b9214a",
+    "sub": "#283640"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 23,
+    "height": 158,
+    "sizes": {
+      "b": 86,
+      "w": 56,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bea559b24f2d45a68118543f109d219f/winmarilyn_list.png"
+  }
+}

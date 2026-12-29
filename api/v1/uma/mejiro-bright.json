@@ -1,0 +1,26 @@
+{
+  "id": 1074,
+  "internal_id": 7260,
+  "name": "mejiro-bright",
+  "display_name": {
+    "en": "Mejiro Bright",
+    "jp": "メジロブライト"
+  },
+  "colors": {
+    "main": "#45C5C1",
+    "sub": "#9F5F54"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 19,
+    "height": 157,
+    "sizes": {
+      "b": 84,
+      "w": 59,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e97d5a3de746495593b33c225e2902e5/mejirobright_list.png"
+  }
+}

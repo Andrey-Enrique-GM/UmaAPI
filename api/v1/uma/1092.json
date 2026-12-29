@@ -1,0 +1,26 @@
+{
+  "id": 1092,
+  "internal_id": 10291,
+  "name": "dantsu-flame",
+  "display_name": {
+    "en": "Dantsu Flame",
+    "jp": "ダンツフレーム"
+  },
+  "colors": {
+    "main": "#e97d97",
+    "sub": "#119d76"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 19,
+    "height": 163,
+    "sizes": {
+      "b": 90,
+      "w": 60,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9367bd41586947ecb0d7d83e9a16e431/dantsuflame_list.png"
+  }
+}

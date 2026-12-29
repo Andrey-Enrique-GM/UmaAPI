@@ -1,0 +1,26 @@
+{
+  "id": 1135,
+  "internal_id": 10393,
+  "name": "stay-gold",
+  "display_name": {
+    "en": "Stay Gold",
+    "jp": "ステイゴールド"
+  },
+  "colors": {
+    "main": "#bfb33e",
+    "sub": "#49699c"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 24,
+    "height": 142,
+    "sizes": {
+      "b": 67,
+      "w": 49,
+      "h": 68
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/1ae64df3a200487b88facc86e7ffd103/staygold_list.png"
+  }
+}

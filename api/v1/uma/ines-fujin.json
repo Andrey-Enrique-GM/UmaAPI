@@ -1,0 +1,26 @@
+{
+  "id": 1031,
+  "internal_id": 5168,
+  "name": "ines-fujin",
+  "display_name": {
+    "en": "Ines Fujin",
+    "jp": "アイネスフウジン"
+  },
+  "colors": {
+    "main": "#F078C5",
+    "sub": "#54AE1B"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 10,
+    "height": 167,
+    "sizes": {
+      "b": 88,
+      "w": 58,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/aa6edad3e72244a08b0299e5435f35b8/inesfujin_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1095,
+  "internal_id": 10375,
+  "name": "believe",
+  "display_name": {
+    "en": "Believe",
+    "jp": "ビリーヴ"
+  },
+  "colors": {
+    "main": "#4baece",
+    "sub": "#c63663"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 26,
+    "height": 156,
+    "sizes": {
+      "b": 72,
+      "w": 54,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/142f6ac947e7444bb5235b1e17c8c5b7/believe_list.png"
+  }
+}

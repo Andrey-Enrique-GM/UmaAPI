@@ -1,0 +1,26 @@
+{
+  "id": 9046,
+  "internal_id": 10385,
+  "name": "saint-lite",
+  "display_name": {
+    "en": "Saint Lite",
+    "jp": "セントライト"
+  },
+  "colors": {
+    "main": "#5bb1de",
+    "sub": "#ebc6ac"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 2,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6fe1f0532dcb4d7b9afb1f25c21744ee/saintlite_list.png"
+  }
+}

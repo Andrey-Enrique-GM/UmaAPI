@@ -1,0 +1,26 @@
+{
+  "id": 9045,
+  "internal_id": 10378,
+  "name": "sugar-lights",
+  "display_name": {
+    "en": "Sugar Lights",
+    "jp": "シュガーライツ"
+  },
+  "colors": {
+    "main": "#5cc0ad",
+    "sub": "#c85382"
+  },
+  "profile": {
+    "birth_month": 6,
+    "birth_day": 10,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e1631cf19fec4940ace4e4adb7fbad07/sugarlights_list.png"
+  }
+}

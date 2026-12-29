@@ -1,0 +1,26 @@
+{
+  "id": 1047,
+  "internal_id": 5348,
+  "name": "zenno-rob-roy",
+  "display_name": {
+    "en": "Zenno Rob Roy",
+    "jp": "ゼンノロブロイ"
+  },
+  "colors": {
+    "main": "#5F9B26",
+    "sub": "#F3EA5D"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 27,
+    "height": 140,
+    "sizes": {
+      "b": 89,
+      "w": 56,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/61ce5a3a4d6b46018c8f68e3f503d9c6/zennorobroy_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 9051,
+  "internal_id": 10398,
+  "name": "yunohana-bloom",
+  "display_name": {
+    "en": "Yunohana Bloom",
+    "jp": "ユノハナブルーム"
+  },
+  "colors": {
+    "main": "#ed718c",
+    "sub": "#d7d2d5"
+  },
+  "profile": {
+    "birth_month": 6,
+    "birth_day": 26,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3df80272be754893a01b18c65f022cd8/yunohanabloom_list.png"
+  }
+}

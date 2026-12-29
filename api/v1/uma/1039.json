@@ -1,0 +1,26 @@
+{
+  "id": 1039,
+  "internal_id": 5258,
+  "name": "kawakami-princess",
+  "display_name": {
+    "en": "Kawakami Princess",
+    "jp": "カワカミプリンセス"
+  },
+  "colors": {
+    "main": "#E146A7",
+    "sub": "#00C7B1"
+  },
+  "profile": {
+    "birth_month": 6,
+    "birth_day": 5,
+    "height": 154,
+    "sizes": {
+      "b": 91,
+      "w": 57,
+      "h": 87
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e4e38a1329b94e4391cb1be2455ad120/kawakamiprincess_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1029,
+  "internal_id": 5145,
+  "name": "yukino-bijin",
+  "display_name": {
+    "en": "Yukino Bijin",
+    "jp": "ユキノビジン"
+  },
+  "colors": {
+    "main": "#AF7E51",
+    "sub": "#C8D8EB"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 156,
+    "sizes": {
+      "b": 80,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5dcb22f3b1ad45778c9ecb4d44d4213f/yukinobijin_list.png"
+  }
+}

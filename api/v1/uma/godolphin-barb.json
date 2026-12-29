@@ -1,0 +1,26 @@
+{
+  "id": 9041,
+  "internal_id": 8690,
+  "name": "godolphin-barb",
+  "display_name": {
+    "en": "Godolphin Barb",
+    "jp": "ゴドルフィンバルブ"
+  },
+  "colors": {
+    "main": "#3381d8",
+    "sub": "#20c8cf"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a5ef307acc8f4ee3b88e7d7cffefe9d4/godolphinbarb_list.png"
+  }
+}

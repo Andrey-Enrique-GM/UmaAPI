@@ -1,0 +1,26 @@
+{
+  "id": 1114,
+  "internal_id": 10374,
+  "name": "buena-vista",
+  "display_name": {
+    "en": "Buena Vista",
+    "jp": "ブエナビスタ"
+  },
+  "colors": {
+    "main": "#c0af3b",
+    "sub": "#583d3e"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 14,
+    "height": 159,
+    "sizes": {
+      "b": 81,
+      "w": 56,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7f12ea9d50b44a4a9e0b8956eb1fd223/buenavista_list.png"
+  }
+}

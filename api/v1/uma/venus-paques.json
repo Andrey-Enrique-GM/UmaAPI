@@ -1,0 +1,26 @@
+{
+  "id": 2005,
+  "internal_id": 9790,
+  "name": "venus-paques",
+  "display_name": {
+    "en": "Venus Paques",
+    "jp": "ヴェニュスパーク"
+  },
+  "colors": {
+    "main": "#215a95",
+    "sub": "#db4977"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 27,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b2cd6bcb61014b5e9f51c1d9c07ffb09/venuspark_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1067,
+  "internal_id": 5593,
+  "name": "satono-diamond",
+  "display_name": {
+    "en": "Satono Diamond",
+    "jp": "サトノダイヤモンド"
+  },
+  "colors": {
+    "main": "#94bf01",
+    "sub": "#f9eb39"
+  },
+  "profile": {
+    "birth_month": 1,
+    "birth_day": 30,
+    "height": 158,
+    "sizes": {
+      "b": 87,
+      "w": 54,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/75073e52e88c432f80a4e60333884f77/satonodiamond_list.png"
+  }
+}

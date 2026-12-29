@@ -1,0 +1,26 @@
+{
+  "id": 9040,
+  "internal_id": 8682,
+  "name": "darley-arabian",
+  "display_name": {
+    "en": "Darley Arabian",
+    "jp": "ダーレーアラビアン"
+  },
+  "colors": {
+    "main": "#d84556",
+    "sub": "#ddaa4d"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3554c8e804a342c0840890b055643d60/darleyarabian_list.png"
+  }
+}

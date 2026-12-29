@@ -1,0 +1,26 @@
+{
+  "id": 2006,
+  "internal_id": 9781,
+  "name": "rigantona",
+  "display_name": {
+    "en": "Rigantona",
+    "jp": "リガントーナ"
+  },
+  "colors": {
+    "main": "#da6642",
+    "sub": "#755151"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 22,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/829453808b664a469beec3d0def366c9/rigantona_list.png"
+  }
+}

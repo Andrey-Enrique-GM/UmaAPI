@@ -1,0 +1,26 @@
+{
+  "id": 1055,
+  "internal_id": 5440,
+  "name": "marvelous-sunday",
+  "display_name": {
+    "en": "Marvelous Sunday",
+    "jp": "マーベラスサンデー"
+  },
+  "colors": {
+    "main": "#CA46B0",
+    "sub": "#B52542"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 31,
+    "height": 145,
+    "sizes": {
+      "b": 87,
+      "w": 52,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b3af712d8ccf4c4094de92e2aaffc3c4/marveloussunday_list.png"
+  }
+}

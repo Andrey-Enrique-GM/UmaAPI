@@ -1,0 +1,26 @@
+{
+  "id": 1113,
+  "internal_id": 10377,
+  "name": "fusaichi-pandora",
+  "display_name": {
+    "en": "Fusaichi Pandora",
+    "jp": "フサイチパンドラ"
+  },
+  "colors": {
+    "main": "#fd637f",
+    "sub": "#fbd872"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 27,
+    "height": 165,
+    "sizes": {
+      "b": 92,
+      "w": 61,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/be5f9ba589d34592bc05a22e347c7a77/fusaichipandora_list.png"
+  }
+}

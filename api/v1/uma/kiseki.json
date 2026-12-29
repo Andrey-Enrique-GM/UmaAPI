@@ -1,0 +1,26 @@
+{
+  "id": 1137,
+  "internal_id": 10400,
+  "name": "kiseki",
+  "display_name": {
+    "en": "Kiseki",
+    "jp": "キセキ"
+  },
+  "colors": {
+    "main": "#2c9c46",
+    "sub": "#c8dbe9"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 13,
+    "height": 166,
+    "sizes": {
+      "b": 86,
+      "w": 56,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7134544fbb3d4cc38936414e1dadd3f7/kiseki_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1097,
+  "internal_id": 10313,
+  "name": "still-in-love",
+  "display_name": {
+    "en": "Still in Love",
+    "jp": "スティルインラブ"
+  },
+  "colors": {
+    "main": "#d83a43",
+    "sub": "#6fbbf1"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 2,
+    "height": 153,
+    "sizes": {
+      "b": 72,
+      "w": 50,
+      "h": 76
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ce53c7d0280049c3b9f474955ef9e51b/stillinlove_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1091,
+  "internal_id": 10013,
+  "name": "vivlos",
+  "display_name": {
+    "en": "Vivlos",
+    "jp": "ヴィブロス"
+  },
+  "colors": {
+    "main": "#404fb1",
+    "sub": "#84d4e3"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 9,
+    "height": 156,
+    "sizes": {
+      "b": 81,
+      "w": 51,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/88bb264a970c4551b5fae492cd0518a1/vivlos_list.png"
+  }
+}

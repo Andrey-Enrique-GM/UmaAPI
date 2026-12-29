@@ -1,0 +1,26 @@
+{
+  "id": 1149,
+  "internal_id": 10413,
+  "name": "phalaenopsis",
+  "display_name": {
+    "en": "Phalaenopsis",
+    "jp": "ファレノプシス"
+  },
+  "colors": {
+    "main": "#5ba4d9",
+    "sub": "#ae4555"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 4,
+    "height": 151,
+    "sizes": {
+      "b": 76,
+      "w": 53,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a71dc787083a49c7b0010755cdb31dc3/phalaenopsis_list.png"
+  }
+}

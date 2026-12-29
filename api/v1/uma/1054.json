@@ -1,0 +1,26 @@
+{
+  "id": 1054,
+  "internal_id": 5428,
+  "name": "biko-pegasus",
+  "display_name": {
+    "en": "Biko Pegasus",
+    "jp": "ビコーペガサス"
+  },
+  "colors": {
+    "main": "#E7396F",
+    "sub": "#D162B8"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 8,
+    "height": 144,
+    "sizes": {
+      "b": 72,
+      "w": 54,
+      "h": 75
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/778cde50d585476dbb7aa01d9e2ba248/bikopegasus_list.png"
+  }
+}

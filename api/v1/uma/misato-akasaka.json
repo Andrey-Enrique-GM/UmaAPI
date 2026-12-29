@@ -1,0 +1,26 @@
+{
+  "id": null,
+  "internal_id": 7733,
+  "name": "misato-akasaka",
+  "display_name": {
+    "en": "Misato Akasaka",
+    "jp": "赤坂美聡"
+  },
+  "colors": {
+    "main": "#2a8e6e",
+    "sub": "#d75938"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/69658f1d37444b62a8e451e9b8039fdc/akasakamisato_list.png"
+  }
+}

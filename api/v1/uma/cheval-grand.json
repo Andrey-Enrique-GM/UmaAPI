@@ -1,0 +1,26 @@
+{
+  "id": 1089,
+  "internal_id": 7520,
+  "name": "cheval-grand",
+  "display_name": {
+    "en": "Cheval Grand",
+    "jp": "シュヴァルグラン"
+  },
+  "colors": {
+    "main": "#64C3C1",
+    "sub": "#1E3872"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 14,
+    "height": 160,
+    "sizes": {
+      "b": 85,
+      "w": 56,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5cf740ed13c64829a4f7b73487d180ff/chevalgrand_list.png"
+  }
+}

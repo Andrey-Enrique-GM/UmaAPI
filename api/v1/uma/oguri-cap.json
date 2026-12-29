@@ -1,0 +1,26 @@
+{
+  "id": 1006,
+  "internal_id": 4879,
+  "name": "oguri-cap",
+  "display_name": {
+    "en": "Oguri Cap",
+    "jp": "オグリキャップ"
+  },
+  "colors": {
+    "main": "#3A7AD2",
+    "sub": "#ECE7E7"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 27,
+    "height": 167,
+    "sizes": {
+      "b": 82,
+      "w": 57,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0095545db55e4030b50f0e58604e0520/oguricap_list.png"
+  }
+}

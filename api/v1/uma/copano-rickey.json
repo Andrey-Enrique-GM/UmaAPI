@@ -1,0 +1,26 @@
+{
+  "id": 1098,
+  "internal_id": 7732,
+  "name": "copano-rickey",
+  "display_name": {
+    "en": "Copano Rickey",
+    "jp": "コパノリッキー"
+  },
+  "colors": {
+    "main": "#eeb42a",
+    "sub": "#d93c49"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 24,
+    "height": 165,
+    "sizes": {
+      "b": 83,
+      "w": 55,
+      "h": 87
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2072a3ff37c343e9a0669eee3894b6fa/copanorickey_list.png"
+  }
+}

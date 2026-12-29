@@ -1,0 +1,26 @@
+{
+  "id": 1144,
+  "internal_id": 10407,
+  "name": "rose-kingdom",
+  "display_name": {
+    "en": "Rose Kingdom",
+    "jp": "ローズキングダム"
+  },
+  "colors": {
+    "main": "#cb363d",
+    "sub": "#52606b"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 10,
+    "height": 155,
+    "sizes": {
+      "b": 74,
+      "w": 54,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d8395693e7d44d58b051d29b85acf0ea/rosekingdom_list.png"
+  }
+}

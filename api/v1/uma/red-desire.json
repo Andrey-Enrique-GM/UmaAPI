@@ -1,0 +1,26 @@
+{
+  "id": 1136,
+  "internal_id": 10396,
+  "name": "red-desire",
+  "display_name": {
+    "en": "Red Desire",
+    "jp": "レッドディザイア"
+  },
+  "colors": {
+    "main": "#cb3a43",
+    "sub": "#802f2d"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 19,
+    "height": 160,
+    "sizes": {
+      "b": 74,
+      "w": 55,
+      "h": 79
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d20a53c8c7be42d79bcb938abcff5e19/reddesire_list.png"
+  }
+}

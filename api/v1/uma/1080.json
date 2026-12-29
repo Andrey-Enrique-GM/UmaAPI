@@ -1,0 +1,26 @@
+{
+  "id": 1080,
+  "internal_id": 10269,
+  "name": "transcend",
+  "display_name": {
+    "en": "Transcend",
+    "jp": "トランセンド"
+  },
+  "colors": {
+    "main": "#13a9b0",
+    "sub": "#f8475f"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 9,
+    "height": 164,
+    "sizes": {
+      "b": 86,
+      "w": 57,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a3bed0aee9c04959a8086d09c8409b66/transcend_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1066,
+  "internal_id": 5584,
+  "name": "twin-turbo",
+  "display_name": {
+    "en": "Twin Turbo",
+    "jp": "ツインターボ"
+  },
+  "colors": {
+    "main": "#1985d2",
+    "sub": "#27b784"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 13,
+    "height": 146,
+    "sizes": {
+      "b": 72,
+      "w": 51,
+      "h": 74
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/36e7e622a69b45f6b3d00bc0c9b48ab7/twinturbo_list.png"
+  }
+}

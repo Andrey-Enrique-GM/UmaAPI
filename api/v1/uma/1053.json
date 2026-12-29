@@ -1,0 +1,26 @@
+{
+  "id": 1053,
+  "internal_id": 5416,
+  "name": "bamboo-memory",
+  "display_name": {
+    "en": "Bamboo Memory",
+    "jp": "バンブーメモリー"
+  },
+  "colors": {
+    "main": "#366965",
+    "sub": "#2D2926"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 14,
+    "height": 157,
+    "sizes": {
+      "b": 77,
+      "w": 57,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6f5207cad44044c5a5b7ebffda2d80e7/bamboomemory_list.png"
+  }
+}

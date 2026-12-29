@@ -1,0 +1,26 @@
+{
+  "id": 9004,
+  "internal_id": 5641,
+  "name": "aoi-kiryuin",
+  "display_name": {
+    "en": "Aoi Kiryuin",
+    "jp": "桐生院葵"
+  },
+  "colors": {
+    "main": "#464ed2",
+    "sub": "#e48cfa"
+  },
+  "profile": {
+    "birth_month": 10,
+    "birth_day": 13,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e23de710d8e14542be1e9b9a1428c8c4/kiryuinaoi_list.png"
+  }
+}

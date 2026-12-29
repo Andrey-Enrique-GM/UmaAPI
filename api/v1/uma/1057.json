@@ -1,0 +1,26 @@
+{
+  "id": 1057,
+  "internal_id": 5623,
+  "name": "mr-cb",
+  "display_name": {
+    "en": "Mr. C.B.",
+    "jp": "ミスターシービー"
+  },
+  "colors": {
+    "main": "#6FC346",
+    "sub": "#FBE122"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 7,
+    "height": 166,
+    "sizes": {
+      "b": 84,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3488578cbbb04e63988ad45d74795cde/mrcb_list.png"
+  }
+}

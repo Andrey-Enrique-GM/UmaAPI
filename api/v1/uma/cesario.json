@@ -1,0 +1,26 @@
+{
+  "id": 1110,
+  "internal_id": 10176,
+  "name": "cesario",
+  "display_name": {
+    "en": "Cesario",
+    "jp": "シーザリオ"
+  },
+  "colors": {
+    "main": "#948eab",
+    "sub": "#0a3874"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 31,
+    "height": 167,
+    "sizes": {
+      "b": 80,
+      "w": 53,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/93c31193c3314ba9b7bb92598bcba30b/cesario_list.png"
+  }
+}

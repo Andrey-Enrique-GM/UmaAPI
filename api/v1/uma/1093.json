@@ -1,0 +1,26 @@
+{
+  "id": 1093,
+  "internal_id": 7948,
+  "name": "ks-miracle",
+  "display_name": {
+    "en": "K.S.Miracle",
+    "jp": "ケイエスミラクル"
+  },
+  "colors": {
+    "main": "#85aae1",
+    "sub": "#ebd64a"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 16,
+    "height": 156,
+    "sizes": {
+      "b": 79,
+      "w": 51,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2b2b6f02405e43f1a65592a370401109/k-s-miracle_list.png"
+  }
+}

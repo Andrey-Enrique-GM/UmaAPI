@@ -1,0 +1,26 @@
+{
+  "id": 1133,
+  "internal_id": 10387,
+  "name": "chrono-genesis",
+  "display_name": {
+    "en": "Chrono Genesis",
+    "jp": "クロノジェネシス"
+  },
+  "colors": {
+    "main": "#464647",
+    "sub": "#50a19f"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 6,
+    "height": 152,
+    "sizes": {
+      "b": 77,
+      "w": 54,
+      "h": 76
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e515893fdf2249a8abe6602ee5ebc95e/chronogenesis_list.png"
+  }
+}

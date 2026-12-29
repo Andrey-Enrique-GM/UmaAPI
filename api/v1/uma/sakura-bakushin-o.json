@@ -1,0 +1,26 @@
+{
+  "id": 1041,
+  "internal_id": 5280,
+  "name": "sakura-bakushin-o",
+  "display_name": {
+    "en": "Sakura Bakushin O",
+    "jp": "サクラバクシンオー"
+  },
+  "colors": {
+    "main": "#EE6FAB",
+    "sub": "#F2D4D7"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 14,
+    "height": 158,
+    "sizes": {
+      "b": 83,
+      "w": 55,
+      "h": 83
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/84bea2aa55464ce1814700575202f21a/sakurabakushino_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1009,
+  "internal_id": 4915,
+  "name": "daiwa-scarlet",
+  "display_name": {
+    "en": "Daiwa Scarlet",
+    "jp": "ダイワスカーレット"
+  },
+  "colors": {
+    "main": "#4F64D8",
+    "sub": "#E73472"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 13,
+    "height": 163,
+    "sizes": {
+      "b": 90,
+      "w": 56,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bc82096dd018407690fcbca17a20ae18/daiwascarlet_list.png"
+  }
+}

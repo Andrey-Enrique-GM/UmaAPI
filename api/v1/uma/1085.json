@@ -1,0 +1,26 @@
+{
+  "id": 1085,
+  "internal_id": 7947,
+  "name": "daiichi-ruby",
+  "display_name": {
+    "en": "Daiichi Ruby",
+    "jp": "ダイイチルビー"
+  },
+  "colors": {
+    "main": "#d2445d",
+    "sub": "#6946a9"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 15,
+    "height": 141,
+    "sizes": {
+      "b": 77,
+      "w": 53,
+      "h": 76
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4899801222cd459488b99fb94f716e65/daiichiruby_list.png"
+  }
+}

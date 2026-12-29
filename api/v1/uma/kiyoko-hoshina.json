@@ -1,0 +1,26 @@
+{
+  "id": 9050,
+  "internal_id": 10399,
+  "name": "kiyoko-hoshina",
+  "display_name": {
+    "en": "Kiyoko Hoshina",
+    "jp": "保科健子"
+  },
+  "colors": {
+    "main": "#316757",
+    "sub": "#343f3e"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 7,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d594bf4806a44533a66bef1e96fcf5a4/hoshinakiyoko_list.png"
+  }
+}

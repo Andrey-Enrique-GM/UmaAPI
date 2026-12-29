@@ -1,0 +1,26 @@
+{
+  "id": 1090,
+  "internal_id": 10002,
+  "name": "verxina",
+  "display_name": {
+    "en": "Verxina",
+    "jp": "ヴィルシーナ"
+  },
+  "colors": {
+    "main": "#4747cc",
+    "sub": "#84c6e7"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 5,
+    "height": 158,
+    "sizes": {
+      "b": 83,
+      "w": 53,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/427bf6bd17d844b383e332e2db60e782/verxina_list.png"
+  }
+}

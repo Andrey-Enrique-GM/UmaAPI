@@ -1,0 +1,26 @@
+{
+  "id": 1062,
+  "internal_id": 5544,
+  "name": "matikane-tannhauser",
+  "display_name": {
+    "en": "Matikanetannhauser",
+    "jp": "マチカネタンホイザ"
+  },
+  "colors": {
+    "main": "#0f8dce",
+    "sub": "#ee5b56"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 7,
+    "height": 155,
+    "sizes": {
+      "b": 80,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e7c65191769c49acab4fbbbf43887de1/matikanetannhauser_list.png"
+  }
+}

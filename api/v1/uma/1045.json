@@ -1,0 +1,26 @@
+{
+  "id": 1045,
+  "internal_id": 5325,
+  "name": "super-creek",
+  "display_name": {
+    "en": "Super Creek",
+    "jp": "スーパークリーク"
+  },
+  "colors": {
+    "main": "#5693DA",
+    "sub": "#C8C9C7"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 27,
+    "height": 168,
+    "sizes": {
+      "b": 97,
+      "w": 61,
+      "h": 91
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3316aa27ddf54fa0bb4af195af3e67de/supercreek_list.png"
+  }
+}

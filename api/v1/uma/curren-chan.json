@@ -1,0 +1,26 @@
+{
+  "id": 1038,
+  "internal_id": 5247,
+  "name": "curren-chan",
+  "display_name": {
+    "en": "Curren Chan",
+    "jp": "カレンチャン"
+  },
+  "colors": {
+    "main": "#F86669",
+    "sub": "#47423E"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 31,
+    "height": 155,
+    "sizes": {
+      "b": 83,
+      "w": 55,
+      "h": 79
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bbd93a3db4c54416bb3f7792689d106b/currenchan_list.png"
+  }
+}

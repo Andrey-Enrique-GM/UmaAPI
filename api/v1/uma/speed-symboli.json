@@ -1,0 +1,26 @@
+{
+  "id": 9047,
+  "internal_id": 10384,
+  "name": "speed-symboli",
+  "display_name": {
+    "en": "Speed Symboli",
+    "jp": "スピードシンボリ"
+  },
+  "colors": {
+    "main": "#10a546",
+    "sub": "#e3e3e3"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 3,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d64cf4d8702648c1bc2aa5c5a6d7afbd/speedsymboli_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1146,
+  "internal_id": 10414,
+  "name": "efforia",
+  "display_name": {
+    "en": "Efforia",
+    "jp": "エフフォーリア"
+  },
+  "colors": {
+    "main": "#3cbba7",
+    "sub": "#b33137"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 164,
+    "sizes": {
+      "b": 85,
+      "w": 57,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4a93119876e74ecd8b12660a632fecc7/efforia_list.png"
+  }
+}

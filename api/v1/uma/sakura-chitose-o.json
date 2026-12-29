@@ -1,0 +1,26 @@
+{
+  "id": 1126,
+  "internal_id": 10382,
+  "name": "sakura-chitose-o",
+  "display_name": {
+    "en": "Sakura Chitose O",
+    "jp": "サクラチトセオー"
+  },
+  "colors": {
+    "main": "#FA83CB",
+    "sub": "#D8C8D1"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 11,
+    "height": 164,
+    "sizes": {
+      "b": 84,
+      "w": 56,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3aa6c2887e5c48348a9ecf646d123dc1/sakurachitoseo_list.png"
+  }
+}

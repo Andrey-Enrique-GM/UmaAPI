@@ -1,0 +1,26 @@
+{
+  "id": 1106,
+  "internal_id": 8739,
+  "name": "hishi-miracle",
+  "display_name": {
+    "en": "Hishi Miracle",
+    "jp": "ヒシミラクル"
+  },
+  "colors": {
+    "main": "#4a71b2",
+    "sub": "#bdd1e9"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 31,
+    "height": 156,
+    "sizes": {
+      "b": 85,
+      "w": 62,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/13f8dd98962c42d6b33644fe5f59595d/hishimiracle_list.png"
+  }
+}

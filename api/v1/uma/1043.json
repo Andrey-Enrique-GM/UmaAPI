@@ -1,0 +1,26 @@
+{
+  "id": 1043,
+  "internal_id": 5303,
+  "name": "shinko-windy",
+  "display_name": {
+    "en": "Shinko Windy",
+    "jp": "シンコウウインディ"
+  },
+  "colors": {
+    "main": "#63666A",
+    "sub": "#6F2678"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 14,
+    "height": 152,
+    "sizes": {
+      "b": 77,
+      "w": 57,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5ebd10d2a828409093747427da23ee19/shinkowindy_list.png"
+  }
+}

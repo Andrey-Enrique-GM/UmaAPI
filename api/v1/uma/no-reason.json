@@ -1,0 +1,26 @@
+{
+  "id": 1096,
+  "internal_id": 10302,
+  "name": "no-reason",
+  "display_name": {
+    "en": "No Reason",
+    "jp": "ノーリーズン"
+  },
+  "colors": {
+    "main": "#cb243e",
+    "sub": "#9ad2f5"
+  },
+  "profile": {
+    "birth_month": 6,
+    "birth_day": 4,
+    "height": 160,
+    "sizes": {
+      "b": 80,
+      "w": 56,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4d848a9d09eb4d4996321debd8c22c8c/noreason_list.png"
+  }
+}

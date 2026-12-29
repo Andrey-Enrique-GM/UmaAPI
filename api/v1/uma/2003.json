@@ -1,0 +1,26 @@
+{
+  "id": 2003,
+  "internal_id": 7077,
+  "name": "little-cocon",
+  "display_name": {
+    "en": "Little Cocon",
+    "jp": "リトルココン"
+  },
+  "colors": {
+    "main": "#6973ab",
+    "sub": "#61c9f5"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 14,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/55922c4a12ed4fc2a7cb84b158c7ce1d/littlecocon_list.png"
+  }
+}

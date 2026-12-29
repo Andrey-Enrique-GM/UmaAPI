@@ -1,0 +1,26 @@
+{
+  "id": 1036,
+  "internal_id": 5225,
+  "name": "air-shakur",
+  "display_name": {
+    "en": "Air Shakur",
+    "jp": "エアシャカール"
+  },
+  "colors": {
+    "main": "#2459B4",
+    "sub": "#E1E000"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 26,
+    "height": 168,
+    "sizes": {
+      "b": 77,
+      "w": 56,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/774a464f460547fe9a153b535d2b1984/airshakur_list.png"
+  }
+}

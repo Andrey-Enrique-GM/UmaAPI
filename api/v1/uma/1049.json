@@ -1,0 +1,26 @@
+{
+  "id": 1049,
+  "internal_id": 5371,
+  "name": "nakayama-festa",
+  "display_name": {
+    "en": "Nakayama Festa",
+    "jp": "ナカヤマフェスタ"
+  },
+  "colors": {
+    "main": "#C0453F",
+    "sub": "#236192"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 5,
+    "height": 159,
+    "sizes": {
+      "b": 78,
+      "w": 54,
+      "h": 79
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5720bd42899f47499c079d5cc2458e50/nakayamafesta_list.png"
+  }
+}

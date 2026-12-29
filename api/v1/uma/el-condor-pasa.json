@@ -1,0 +1,26 @@
+{
+  "id": 1014,
+  "internal_id": 4974,
+  "name": "el-condor-pasa",
+  "display_name": {
+    "en": "El Condor Pasa",
+    "jp": "エルコンドルパサー"
+  },
+  "colors": {
+    "main": "#DD4E31",
+    "sub": "#EFDB28"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 17,
+    "height": 163,
+    "sizes": {
+      "b": 89,
+      "w": 58,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d29681f88e0746508ab45ed552f9ae6e/elcondorpasa_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1007,
+  "internal_id": 4891,
+  "name": "gold-ship",
+  "display_name": {
+    "en": "Gold Ship",
+    "jp": "ゴールドシップ"
+  },
+  "colors": {
+    "main": "#DA3C57",
+    "sub": "#E9DA36"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 6,
+    "height": 170,
+    "sizes": {
+      "b": 88,
+      "w": 55,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b6b50669a65f4c3ba0434206532c561d/goldship_list.png"
+  }
+}

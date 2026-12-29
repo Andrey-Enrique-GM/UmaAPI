@@ -1,0 +1,26 @@
+{
+  "id": 1059,
+  "internal_id": 5474,
+  "name": "mejiro-dober",
+  "display_name": {
+    "en": "Mejiro Dober",
+    "jp": "メジロドーベル"
+  },
+  "colors": {
+    "main": "#19B49E",
+    "sub": "#6F3B42"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 6,
+    "height": 157,
+    "sizes": {
+      "b": 83,
+      "w": 57,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/35293ceb39e54f9c8ebfb4407dc4eb48/mejirodober_list.png"
+  }
+}

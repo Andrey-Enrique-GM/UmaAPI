@@ -1,0 +1,26 @@
+{
+  "id": 1033,
+  "internal_id": 5191,
+  "name": "admire-vega",
+  "display_name": {
+    "en": "Admire Vega",
+    "jp": "アドマイヤベガ"
+  },
+  "colors": {
+    "main": "#3865A1",
+    "sub": "#78D5E1"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 12,
+    "height": 157,
+    "sizes": {
+      "b": 85,
+      "w": 57,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/925d48819455476abc12ff3577a35ea9/admirevega_list.png"
+  }
+}

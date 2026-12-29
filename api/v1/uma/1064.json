@@ -1,0 +1,26 @@
+{
+  "id": 1064,
+  "internal_id": 5564,
+  "name": "mejiro-palmer",
+  "display_name": {
+    "en": "Mejiro Palmer",
+    "jp": "メジロパーマー"
+  },
+  "colors": {
+    "main": "#27c79c",
+    "sub": "#865432"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 21,
+    "height": 160,
+    "sizes": {
+      "b": 84,
+      "w": 57,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/54e5614a3eac44e6a0e8b4f4a2e3ed4d/mejiropalmer_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": null,
+  "internal_id": 5650,
+  "name": "yayoi-akikawa",
+  "display_name": {
+    "en": "Yayoi Akikawa",
+    "jp": "秋川やよい"
+  },
+  "colors": {
+    "main": "#FC8056",
+    "sub": "#D1BDBA"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a3d9111af2c04af1881413f252d0a25d/akikawayayoi_list.png"
+  }
+}

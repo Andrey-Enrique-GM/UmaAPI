@@ -1,0 +1,26 @@
+{
+  "id": 1100,
+  "internal_id": 7879,
+  "name": "wonder-acute",
+  "display_name": {
+    "en": "Wonder Acute",
+    "jp": "ワンダーアキュート"
+  },
+  "colors": {
+    "main": "#d85081",
+    "sub": "#d8d2d9"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 14,
+    "height": 159,
+    "sizes": {
+      "b": 75,
+      "w": 52,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0035d494d1d447a5b09f103ae0983b80/wonderacute_list.png"
+  }
+}

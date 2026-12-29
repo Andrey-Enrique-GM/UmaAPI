@@ -1,0 +1,26 @@
+{
+  "id": 1142,
+  "internal_id": 10409,
+  "name": "logotype",
+  "display_name": {
+    "en": "Logotype",
+    "jp": "ロゴタイプ"
+  },
+  "colors": {
+    "main": "#7e2d40",
+    "sub": "#bd9b60"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 160,
+    "sizes": {
+      "b": 83,
+      "w": 56,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/dceb3d9190484c2ab6fcd465c8751eba/logotype_list.png"
+  }
+}

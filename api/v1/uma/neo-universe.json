@@ -1,0 +1,26 @@
+{
+  "id": 1105,
+  "internal_id": 8730,
+  "name": "neo-universe",
+  "display_name": {
+    "en": "Neo Universe",
+    "jp": "ネオユニヴァース"
+  },
+  "colors": {
+    "main": "#5abae6",
+    "sub": "#f8db55"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 21,
+    "height": 160,
+    "sizes": {
+      "b": 79,
+      "w": 52,
+      "h": 77
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/10f27dc4dfd0425d9dab1b46d6d50690/neouniverse_list.png"
+  }
+}

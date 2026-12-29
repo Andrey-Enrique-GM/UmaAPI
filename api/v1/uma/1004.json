@@ -1,0 +1,26 @@
+{
+  "id": 1004,
+  "internal_id": 4844,
+  "name": "maruzensky",
+  "display_name": {
+    "en": "Maruzensky",
+    "jp": "マルゼンスキー"
+  },
+  "colors": {
+    "main": "#EA504A",
+    "sub": "#FFCD00"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 19,
+    "height": 164,
+    "sizes": {
+      "b": 92,
+      "w": 58,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/caaeb3fdb43a4056943b2849e43402fb/maruzensky_list.png"
+  }
+}

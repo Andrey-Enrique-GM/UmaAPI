@@ -1,0 +1,26 @@
+{
+  "id": 1086,
+  "internal_id": 8332,
+  "name": "mejiro-ramonu",
+  "display_name": {
+    "en": "Mejiro Ramonu",
+    "jp": "メジロラモーヌ"
+  },
+  "colors": {
+    "main": "#4bb6af",
+    "sub": "#3c5161"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 9,
+    "height": 165,
+    "sizes": {
+      "b": 87,
+      "w": 57,
+      "h": 90
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5d6e67035f7f4fcca64d9ed93b0ee241/mejiroramonu_list.png"
+  }
+}

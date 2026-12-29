@@ -1,0 +1,26 @@
+{
+  "id": 1094,
+  "internal_id": 8707,
+  "name": "jungle-pocket",
+  "display_name": {
+    "en": "Jungle Pocket",
+    "jp": "ジャングルポケット"
+  },
+  "colors": {
+    "main": "#6ac43c",
+    "sub": "#e6d734"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 7,
+    "height": 158,
+    "sizes": {
+      "b": 77,
+      "w": 56,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e3f353e616aa490d988b909e8acb237b/junglepocket_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": 1083,
+  "internal_id": 7730,
+  "name": "symboli-kris-s",
+  "display_name": {
+    "en": "Symboli Kris S",
+    "jp": "シンボリクリスエス"
+  },
+  "colors": {
+    "main": "#12762f",
+    "sub": "#292d45"
+  },
+  "profile": {
+    "birth_month": 1,
+    "birth_day": 21,
+    "height": 170,
+    "sizes": {
+      "b": 91,
+      "w": 58,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cf2cb0069c144ff4ace3ba7f0c04b120/symbolikriss_list.png"
+  }
+}

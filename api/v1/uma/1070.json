@@ -1,0 +1,26 @@
+{
+  "id": 1070,
+  "internal_id": 5519,
+  "name": "sirius-symboli",
+  "display_name": {
+    "en": "Sirius Symboli",
+    "jp": "シリウスシンボリ"
+  },
+  "colors": {
+    "main": "#248379",
+    "sub": "#e3628c"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 26,
+    "height": 167,
+    "sizes": {
+      "b": 89,
+      "w": 55,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b5f37d052b064e868b9695b06bc67f41/siriussymboli_list.png"
+  }
+}

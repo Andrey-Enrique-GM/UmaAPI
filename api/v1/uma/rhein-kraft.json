@@ -1,0 +1,26 @@
+{
+  "id": 1109,
+  "internal_id": 10209,
+  "name": "rhein-kraft",
+  "display_name": {
+    "en": "Rhein Kraft",
+    "jp": "ラインクラフト"
+  },
+  "colors": {
+    "main": "#f15b75",
+    "sub": "#2c9679"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 4,
+    "height": 157,
+    "sizes": {
+      "b": 85,
+      "w": 55,
+      "h": 83
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cfd166d87db64907b4ffd176f50af1cd/rheinkraft_list.png"
+  }
+}

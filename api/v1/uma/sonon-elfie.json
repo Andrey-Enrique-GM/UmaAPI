@@ -1,0 +1,26 @@
+{
+  "id": 2007,
+  "internal_id": 10360,
+  "name": "sonon-elfie",
+  "display_name": {
+    "en": "Sonon Elfie",
+    "jp": "ソノンエルフィー"
+  },
+  "colors": {
+    "main": "#f07736",
+    "sub": "#ffa6d1"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 23,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f68afd4bf36643139bb7942c80b5be7f/sononelfie_list.png"
+  }
+}

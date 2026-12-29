@@ -1,0 +1,26 @@
+{
+  "id": 1127,
+  "internal_id": 10392,
+  "name": "fenomeno",
+  "display_name": {
+    "en": "Fenomeno",
+    "jp": "フェノーメノ"
+  },
+  "colors": {
+    "main": "#574a74",
+    "sub": "#f4db4e"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 20,
+    "height": 171,
+    "sizes": {
+      "b": 81,
+      "w": 59,
+      "h": 82
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d2d0f8f360cb46109a7acae5ce630be9/fenomeno_list.png"
+  }
+}

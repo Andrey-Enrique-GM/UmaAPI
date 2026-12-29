@@ -1,0 +1,26 @@
+{
+  "id": 1044,
+  "internal_id": 5314,
+  "name": "sweep-tosho",
+  "display_name": {
+    "en": "Sweep Tosho",
+    "jp": "スイープトウショウ"
+  },
+  "colors": {
+    "main": "#926DDA",
+    "sub": "#BC204B"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 9,
+    "height": 139,
+    "sizes": {
+      "b": 72,
+      "w": 53,
+      "h": 73
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5d243633c0ef415bb48702d0c8531308/sweeptosho_list.png"
+  }
+}

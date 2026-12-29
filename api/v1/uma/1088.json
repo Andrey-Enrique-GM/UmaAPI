@@ -1,0 +1,26 @@
+{
+  "id": 1088,
+  "internal_id": 7519,
+  "name": "satono-crown",
+  "display_name": {
+    "en": "Satono Crown",
+    "jp": "サトノクラウン"
+  },
+  "colors": {
+    "main": "#21713A",
+    "sub": "#F3F19D"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 163,
+    "sizes": {
+      "b": 82,
+      "w": 53,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/749b7b5716904f79bb16749de4bdaff6/satonocrown_list.png"
+  }
+}

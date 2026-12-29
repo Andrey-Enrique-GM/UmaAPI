@@ -1,0 +1,26 @@
+{
+  "id": 1048,
+  "internal_id": 5360,
+  "name": "tosen-jordan",
+  "display_name": {
+    "en": "Tosen Jordan",
+    "jp": "トーセンジョーダン"
+  },
+  "colors": {
+    "main": "#25B8AE",
+    "sub": "#1C57B9"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 4,
+    "height": 157,
+    "sizes": {
+      "b": 82,
+      "w": 56,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a4ed11cb612f4cc1ad6ea3c167c9ac85/tosenjordan_list.png"
+  }
+}

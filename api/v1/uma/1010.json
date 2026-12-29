@@ -1,0 +1,26 @@
+{
+  "id": 1010,
+  "internal_id": 4927,
+  "name": "taiki-shuttle",
+  "display_name": {
+    "en": "Taiki Shuttle",
+    "jp": "タイキシャトル"
+  },
+  "colors": {
+    "main": "#73C032",
+    "sub": "#FFAC42"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 23,
+    "height": 172,
+    "sizes": {
+      "b": 94,
+      "w": 59,
+      "h": 90
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/02bf653dc681485c958cff8768ca5fd5/taikishuttle_list.png"
+  }
+}

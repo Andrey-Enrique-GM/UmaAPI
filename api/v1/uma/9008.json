@@ -1,0 +1,26 @@
+{
+  "id": 9008,
+  "internal_id": 7949,
+  "name": "light-hello",
+  "display_name": {
+    "en": "Light Hello",
+    "jp": "ライトハロー"
+  },
+  "colors": {
+    "main": "#f482a2",
+    "sub": "#92ddcd"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 25,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5fb25172f3c8483883662c1009695306/lighthello_list.png"
+  }
+}

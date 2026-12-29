@@ -1,0 +1,26 @@
+{
+  "id": 1027,
+  "internal_id": 5122,
+  "name": "mejiro-ryan",
+  "display_name": {
+    "en": "Mejiro Ryan",
+    "jp": "メジロライアン"
+  },
+  "colors": {
+    "main": "#14BAAE",
+    "sub": "#7C4D3A"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 11,
+    "height": 163,
+    "sizes": {
+      "b": 87,
+      "w": 57,
+      "h": 86
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/48ba7bf78f364f819e141d8e54594a8e/mejiroryan_list.png"
+  }
+}

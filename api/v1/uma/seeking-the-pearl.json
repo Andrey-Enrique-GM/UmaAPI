@@ -1,0 +1,26 @@
+{
+  "id": 1042,
+  "internal_id": 5292,
+  "name": "seeking-the-pearl",
+  "display_name": {
+    "en": "Seeking the Pearl",
+    "jp": "シーキングザパール"
+  },
+  "colors": {
+    "main": "#B02D40",
+    "sub": "#1690D4"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 16,
+    "height": 168,
+    "sizes": {
+      "b": 91,
+      "w": 57,
+      "h": 87
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ae751ce6dfd4cf08b6dc81b6e0526ab/seekingthepearl_list.png"
+  }
+}

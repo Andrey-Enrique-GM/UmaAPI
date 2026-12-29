@@ -1,0 +1,26 @@
+{
+  "id": 1011,
+  "internal_id": 4939,
+  "name": "grass-wonder",
+  "display_name": {
+    "en": "Grass Wonder",
+    "jp": "グラスワンダー"
+  },
+  "colors": {
+    "main": "#3A34AC",
+    "sub": "#E3493F"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 18,
+    "height": 152,
+    "sizes": {
+      "b": 77,
+      "w": 53,
+      "h": 84
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/aee4caf3e84244a492c21e6e8fe49b6b/grasswonder_list.png"
+  }
+}

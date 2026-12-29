@@ -1,0 +1,26 @@
+{
+  "id": 1107,
+  "internal_id": 8748,
+  "name": "tap-dance-city",
+  "display_name": {
+    "en": "Tap Dance City",
+    "jp": "タップダンスシチー"
+  },
+  "colors": {
+    "main": "#d44853",
+    "sub": "#4840ad"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 16,
+    "height": 170,
+    "sizes": {
+      "b": 89,
+      "w": 55,
+      "h": 88
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/15937c6439c2407c845b8fe8bc9e1819/tapdancecity_list.png"
+  }
+}

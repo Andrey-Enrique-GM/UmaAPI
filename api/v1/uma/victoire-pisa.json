@@ -1,0 +1,26 @@
+{
+  "id": 1143,
+  "internal_id": 10408,
+  "name": "victoire-pisa",
+  "display_name": {
+    "en": "Victoire Pisa",
+    "jp": "ヴィクトワールピサ"
+  },
+  "colors": {
+    "main": "#4146b8",
+    "sub": "#f1eb9d"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 31,
+    "height": 161,
+    "sizes": {
+      "b": 80,
+      "w": 53,
+      "h": 78
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/74830f0fde314abca6ff711118afbdfb/victoirepisa_list.png"
+  }
+}

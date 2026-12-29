@@ -1,0 +1,26 @@
+{
+  "id": 1020,
+  "internal_id": 5044,
+  "name": "seiun-sky",
+  "display_name": {
+    "en": "Seiun Sky",
+    "jp": "セイウンスカイ"
+  },
+  "colors": {
+    "main": "#65D283",
+    "sub": "#F4DA40"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 26,
+    "height": 155,
+    "sizes": {
+      "b": 77,
+      "w": 55,
+      "h": 80
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/97e45e2926de43e79c55295a7378c2d4/seiunsky_list.png"
+  }
+}

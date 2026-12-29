@@ -1,0 +1,26 @@
+{
+  "id": 9049,
+  "internal_id": 10394,
+  "name": "tucker-bryne",
+  "display_name": {
+    "en": "Tucker Bryne",
+    "jp": "タッカーブライン"
+  },
+  "colors": {
+    "main": "#c4b076",
+    "sub": "#00857d"
+  },
+  "profile": {
+    "birth_month": 6,
+    "birth_day": 21,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/08cdb7dce3a2419e876a1405306d4a0a/tuckerbryne_list.png"
+  }
+}

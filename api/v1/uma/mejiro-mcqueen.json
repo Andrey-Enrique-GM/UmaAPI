@@ -1,0 +1,26 @@
+{
+  "id": 1013,
+  "internal_id": 4962,
+  "name": "mejiro-mcqueen",
+  "display_name": {
+    "en": "Mejiro McQueen",
+    "jp": "メジロマックイーン"
+  },
+  "colors": {
+    "main": "#00B5BE",
+    "sub": "#DFC8E7"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 3,
+    "height": 159,
+    "sizes": {
+      "b": 71,
+      "w": 54,
+      "h": 76
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b54190968d3644ecb42a708d0f6a084c/mejiromcqueen_list.png"
+  }
+}

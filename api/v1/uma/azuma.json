@@ -1,0 +1,26 @@
+{
+  "id": 9052,
+  "internal_id": 10415,
+  "name": "azuma",
+  "display_name": {
+    "en": "Azuma",
+    "jp": "吾妻"
+  },
+  "colors": {
+    "main": "#de3b34",
+    "sub": "#ddccb3"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/81f6ba4037974efb9f03d21897a60eb8/azuma_list.png"
+  }
+}

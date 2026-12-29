@@ -1,0 +1,26 @@
+{
+  "id": 1138,
+  "internal_id": 10404,
+  "name": "forever-young",
+  "display_name": {
+    "en": "Forever Young",
+    "jp": "フォーエバーヤング"
+  },
+  "colors": {
+    "main": "#822b4a",
+    "sub": "#d8ced2"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 24,
+    "height": 167,
+    "sizes": {
+      "b": 90,
+      "w": 60,
+      "h": 89
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/09175cc749d347109289ca5a8b4da2c0/foreveryoung_list.png"
+  }
+}

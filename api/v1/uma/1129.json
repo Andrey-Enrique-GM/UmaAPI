@@ -1,0 +1,26 @@
+{
+  "id": 1129,
+  "internal_id": 10391,
+  "name": "almond-eye",
+  "display_name": {
+    "en": "Almond Eye",
+    "jp": "アーモンドアイ"
+  },
+  "colors": {
+    "main": "#69a9e9",
+    "sub": "#cc3300"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 10,
+    "height": 163,
+    "sizes": {
+      "b": 86,
+      "w": 57,
+      "h": 81
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6009fc8852bf4db3930510850c2bc8e9/almondeye_list.png"
+  }
+}

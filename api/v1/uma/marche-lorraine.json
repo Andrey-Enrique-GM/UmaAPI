@@ -1,0 +1,26 @@
+{
+  "id": 1140,
+  "internal_id": 10403,
+  "name": "marche-lorraine",
+  "display_name": {
+    "en": "Marche Lorraine",
+    "jp": "マルシュロレーヌ"
+  },
+  "colors": {
+    "main": "#8b1538",
+    "sub": "#e9a2b2"
+  },
+  "profile": {
+    "birth_month": 2,
+    "birth_day": 4,
+    "height": 157,
+    "sizes": {
+      "b": 90,
+      "w": 59,
+      "h": 89
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a34bb4e4616249eab5e8a21bd7c4eca4/marchelorraine_list.png"
+  }
+}

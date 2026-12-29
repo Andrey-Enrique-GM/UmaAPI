@@ -1,0 +1,26 @@
+{
+  "id": 9003,
+  "internal_id": 5668,
+  "name": "etsuko-otonashi",
+  "display_name": {
+    "en": "Etsuko Otonashi",
+    "jp": "乙名史悦子"
+  },
+  "colors": {
+    "main": "#4575bf",
+    "sub": "#986d64"
+  },
+  "profile": {
+    "birth_month": 5,
+    "birth_day": 3,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4e17a943ad134d08ae12a4d67ee85114/otonashietsuko_list.png"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "id": null,
+  "internal_id": 7734,
+  "name": "junko-hosoe",
+  "display_name": {
+    "en": "Junko Hosoe",
+    "jp": "細江純子"
+  },
+  "colors": {
+    "main": "#485cc7",
+    "sub": "#d8ceda"
+  },
+  "profile": {
+    "birth_month": null,
+    "birth_day": null,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9a5022f5c7484b20a86870eccce61c45/hosoejunko_list.png"
+  }
+}

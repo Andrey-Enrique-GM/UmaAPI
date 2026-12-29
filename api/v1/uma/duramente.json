@@ -1,0 +1,26 @@
+{
+  "id": 1108,
+  "internal_id": 9928,
+  "name": "duramente",
+  "display_name": {
+    "en": "Duramente",
+    "jp": "ドゥラメンテ"
+  },
+  "colors": {
+    "main": "#bf3344",
+    "sub": "#4e4e4e"
+  },
+  "profile": {
+    "birth_month": 3,
+    "birth_day": 22,
+    "height": 166,
+    "sizes": {
+      "b": 89,
+      "w": 57,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5ba2e3004acd4cdc8d9b0e7f0bf7cbe0/duramente_list.png"
+  }
+}

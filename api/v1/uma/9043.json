@@ -1,0 +1,26 @@
+{
+  "id": 9043,
+  "internal_id": 9799,
+  "name": "mei-satake",
+  "display_name": {
+    "en": "Mei Satake",
+    "jp": "佐岳メイ"
+  },
+  "colors": {
+    "main": "#e4ac34",
+    "sub": "#5e4b3c"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 11,
+    "height": null,
+    "sizes": {
+      "b": null,
+      "w": null,
+      "h": null
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/55547e52d732465d8ee85d0f5f4b53be/satakemei_list.png"
+  }
+}

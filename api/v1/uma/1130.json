@@ -1,0 +1,26 @@
+{
+  "id": 1130,
+  "internal_id": 10390,
+  "name": "lucky-lilac",
+  "display_name": {
+    "en": "Lucky Lilac",
+    "jp": "ラッキーライラック"
+  },
+  "colors": {
+    "main": "#454152",
+    "sub": "#907594"
+  },
+  "profile": {
+    "birth_month": 4,
+    "birth_day": 3,
+    "height": 162,
+    "sizes": {
+      "b": 88,
+      "w": 57,
+      "h": 85
+    }
+  },
+  "sprites": {
+    "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/781af99cf1d84e63bc2026538f0a55a5/luckylilac_list.png"
+  }
+}

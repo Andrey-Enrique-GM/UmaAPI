@@ -1,0 +1,293 @@
+/* Paleta de colores UMA */
+:root {
+    color-scheme: light only;
+
+    --uma-green-top: #9ae829;
+    --uma-green-main: #67c411;
+    --uma-green-dark: #438f05;
+    --uma-bg-cream: #f8fbf2;
+    --uma-card-border: #d8e3c7;
+    --uma-text-brown: #5b4336;
+    --uma-text-muted: #8a786d;
+    --uma-pink: #ff5fa2;
+    --uma-gold: #ffbe26;
+
+    --font-main: 'Nunito', 'Trebuchet MS', 'Rounded Mplus 1c', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-main);
+    color: var(--uma-text-brown);
+    min-height: 100vh;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(154, 232, 41, 0.14) 0%, transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(255, 190, 38, 0.14) 0%, transparent 45%),
+        repeating-linear-gradient(-45deg,
+            #f8fbf2,
+            #f8fbf2 16px,
+            #f1f7e6 16px,
+            #f1f7e6 32px);
+}
+
+/* Barra superior */
+.uma-header {
+    background: linear-gradient(180deg, var(--uma-green-top) 0%, var(--uma-green-main) 100%);
+    color: #ffffff;
+    border-bottom: 4px solid var(--uma-green-dark);
+    box-shadow: 0 3px 10px rgba(67, 143, 5, 0.25);
+    padding: 18px 20px;
+    text-align: center;
+}
+
+.uma-header-title {
+    font-size: 2rem;
+    font-weight: 900;
+    letter-spacing: 0.6px;
+    text-shadow: 0 3px 0 rgba(67, 143, 5, 0.85);
+}
+
+.uma-header-sub {
+    font-size: 1rem;
+    font-weight: 700;
+    margin-top: 4px;
+    opacity: 0.96;
+    text-shadow: 0 1px 0 rgba(67, 143, 5, 0.65);
+}
+
+.container {
+    max-width: 880px;
+    margin: 28px auto 48px;
+    padding: 0 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+/* Tarjetas estilo Uma */
+.uma-card {
+    background: #ffffff;
+    border: 3px solid var(--uma-card-border);
+    border-radius: 22px;
+    padding: 22px;
+    box-shadow: 0 6px 0 rgba(91, 67, 54, 0.08), 0 10px 22px rgba(91, 67, 54, 0.06);
+}
+
+.uma-card h2 {
+    font-size: 1.25rem;
+    font-weight: 900;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.badge {
+    display: inline-block;
+    background: var(--uma-pink);
+    color: #ffffff;
+    font-size: 0.72rem;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 999px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    box-shadow: 0 2px 0 #c93774;
+}
+
+.badge-gold {
+    background: var(--uma-gold);
+    color: var(--uma-text-brown);
+    box-shadow: 0 2px 0 #c48a00;
+}
+
+.muted {
+    color: var(--uma-text-muted);
+    font-size: 0.95rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+/* Buscador interactivo */
+.explorer-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 14px;
+    align-items: center;
+}
+
+.url-prefix {
+    background: #eef4e5;
+    border: 2px solid var(--uma-card-border);
+    border-radius: 14px;
+    padding: 12px 14px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--uma-text-brown);
+    flex: 1 1 260px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+}
+
+.url-prefix input {
+    border: none;
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 5px 8px;
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 800;
+    color: #1d8ee6;
+    min-width: 140px;
+    outline: 2px solid transparent;
+}
+
+.url-prefix input:focus {
+    outline-color: var(--uma-green-main);
+}
+
+/* Botones Glossy 3D */
+.uma-btn-3d {
+    position: relative;
+    height: 50px;
+    padding: 0 22px;
+    border-radius: 18px;
+    border: 3px solid #ffffff;
+    font-family: var(--font-main);
+    font-size: 0.95rem;
+    font-weight: 900;
+    letter-spacing: 0.4px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    cursor: pointer;
+    text-decoration: none;
+    overflow: hidden;
+    transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.uma-btn-3d::before {
+    content: '';
+    position: absolute;
+    top: 2px;
+    left: 6px;
+    right: 6px;
+    height: 44%;
+    border-radius: 12px 12px 50% 50% / 12px 12px 14px 14px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.55) 0%, rgba(255, 255, 255, 0.1) 100%);
+    pointer-events: none;
+}
+
+.uma-btn-3d:active {
+    transform: translateY(4px);
+}
+
+.uma-btn-green {
+    background: linear-gradient(180deg, #a2f02b 0%, #63c20c 100%);
+    color: #ffffff;
+    text-shadow: 0 2px 0 rgba(53, 114, 4, 0.85);
+    box-shadow: 0 5px 0 #3f8704, 0 8px 16px rgba(99, 194, 12, 0.25);
+}
+
+.uma-btn-green:active {
+    box-shadow: 0 1px 0 #3f8704;
+}
+
+.uma-btn-gold {
+    background: linear-gradient(180deg, #ffd84d 0%, #f59e0b 100%);
+    color: #5b4336;
+    text-shadow: 0 1px 0 rgba(255, 255, 255, 0.6);
+    box-shadow: 0 5px 0 #b4690e, 0 8px 16px rgba(245, 158, 11, 0.25);
+}
+
+.uma-btn-gold:active {
+    box-shadow: 0 1px 0 #b4690e;
+}
+
+.uma-btn-blue {
+    background: linear-gradient(180deg, #5cc2ff 0%, #1d8ee6 100%);
+    color: #ffffff;
+    text-shadow: 0 2px 0 rgba(18, 98, 163, 0.85);
+    box-shadow: 0 5px 0 #1262a3, 0 8px 16px rgba(29, 142, 230, 0.25);
+}
+
+.uma-btn-blue:active {
+    box-shadow: 0 1px 0 #1262a3;
+}
+
+.uma-btn-white {
+    background: linear-gradient(180deg, #ffffff 0%, #eef4e5 100%);
+    color: #5b4336;
+    border-color: #d8e3c7;
+    box-shadow: 0 5px 0 #c1cfb0;
+}
+
+.uma-btn-white:active {
+    box-shadow: 0 1px 0 #c1cfb0;
+}
+
+/* Visor de JSON y bloques de código */
+.quick-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+pre {
+    margin-top: 14px;
+    background: #fffdf7;
+    border: 2px solid var(--uma-card-border);
+    border-radius: 16px;
+    padding: 16px;
+    font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+    font-size: 0.85rem;
+    line-height: 1.5;
+    color: var(--uma-text-brown);
+    overflow-x: auto;
+    max-height: 360px;
+}
+
+.endpoint-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 12px;
+}
+
+.endpoint-item {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    background: var(--uma-bg-cream);
+    border: 2px solid var(--uma-card-border);
+    border-radius: 14px;
+    padding: 10px 14px;
+}
+
+.endpoint-item code {
+    font-weight: 800;
+    color: #1d8ee6;
+    font-size: 0.9rem;
+}
+
+footer {
+    text-align: center;
+    color: var(--uma-text-muted);
+    font-weight: 800;
+    font-size: 0.88rem;
+    margin-bottom: 24px;
+}

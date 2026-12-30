@@ -1,18 +1,98 @@
 <!DOCTYPE html>
 <html lang="es">
-    
+
 <head>
   <meta charset="UTF-8">
-  <title>UmaAPI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UmaAPI — API estática de Uma Musume</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
-  <h1>UmaAPI</h1>
-  <p>API estática de Uma Musume.</p>
-  <ul>
-    <li><a href="api/v1/uma/index.json">/api/v1/uma/index.json</a></li>
-    <li><a href="api/v1/uma/gentildonna.json">/api/v1/uma/gentildonna.json</a></li>
-  </ul>
+
+  <header class="uma-header">
+    <div class="uma-header-title">UmaAPI</div>
+    <div class="uma-header-sub">API REST estática de Uma Musume - Rápida, abierta y lista para tus proyectos</div>
+  </header>
+
+  <main class="container">
+
+    <!-- Explorador en vivo -->
+    <section class="uma-card">
+      <h2>Pruébalo ahora <span class="badge">Live</span></h2>
+      <p class="muted">Consulta un endpoint directamente desde aquí. Prueba con
+        <strong>gentildonna.json</strong> o <strong>index.json</strong>.
+      </p>
+
+      <div class="explorer-row">
+        <div class="url-prefix">
+          <span>https://andrey-enrique-gm.github.io/UmaAPI/</span>
+          <input id="endpointInput" type="text" value="api/v1/uma/gentildonna.json" aria-label="Ruta del endpoint">
+        </div>
+        <button class="uma-btn-3d uma-btn-green" id="fetchBtn">Consultar</button>
+      </div>
+
+      <div class="quick-links">
+        <button class="uma-btn-3d uma-btn-gold" data-path="api/v1/uma/gentildonna.json">Gentildonna</button>
+        <button class="uma-btn-3d uma-btn-blue" data-path="api/v1/uma/index.json">Índice general</button>
+        <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/gentildonna.json" target="_blank">Abrir JSON crudo</a>
+      </div>
+
+      <pre id="jsonOutput">// Presiona "Consultar" para ver la respuesta aquí...</pre>
+    </section>
+
+    <!-- Guía de endpoints -->
+    <section class="uma-card">
+      <h2>Endpoints disponibles <span class="badge badge-gold">v1</span></h2>
+      <p class="muted">Todas las respuestas se devuelven en formato JSON con CORS habilitado.</p>
+
+      <ul class="endpoint-list">
+        <li class="endpoint-item">
+          <div>
+            <code>GET /api/v1/uma/index.json</code>
+            <div class="muted">Lista general con nombres y enlaces de todas las Umas.</div>
+          </div>
+          <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/index.json" target="_blank">Ver</a>
+        </li>
+        <li class="endpoint-item">
+          <div>
+            <code>GET /api/v1/uma/gentildonna.json</code>
+            <div class="muted">Ficha completa buscando por nombre interno (slug).</div>
+          </div>
+          <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/gentildonna.json" target="_blank">Ver</a>
+        </li>
+        <li class="endpoint-item">
+          <div>
+            <code>GET /api/v1/uma/1116.json</code>
+            <div class="muted">Ficha completa buscando por game_id.</div>
+          </div>
+          <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/1116.json" target="_blank">Ver</a>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Guía de uso en código -->
+    <section class="uma-card">
+      <h2>¿Cómo usar UmaAPI en tu proyecto?</h2>
+      <p class="muted">Ejemplo rápido con JavaScript (<code>fetch</code>):</p>
+      <pre>fetch("https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gentildonna.json")
+  .then(res => res.json())
+  .then(uma => {
+    console.log(uma.display_name.en); // "Gentildonna"
+    console.log(uma.colors.main);     // "#cf2f2b"
+  });</pre>
+    </section>
+
+  </main>
+
+  <footer>
+    Hecho con ♥ por Andrey - Alojado en GitHub Pages
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 
 </html>

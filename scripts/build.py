@@ -6,6 +6,7 @@ from pathlib import Path
 BASE_URL = "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma"
 
 RAW_FILE = Path("data/umapyoi_raw.json")
+EXTRAS_FILE = Path("data/extras.json")
 OUT_DIR = Path("api/v1/uma")
 
 
@@ -14,6 +15,11 @@ def build():
 
   with RAW_FILE.open("r", encoding="utf-8") as f:
     raw_data = json.load(f)
+
+  extras_data = {}
+  if EXTRAS_FILE.exists():
+    with EXTRAS_FILE.open("r", encoding="utf-8") as f:
+      extras_data = json.load(f)
 
   results = []
 
@@ -48,6 +54,10 @@ def build():
         },
         "sprites": {"thumb": item.get("thumb_img")},
     }
+
+    # Mezclar aptitudes, stats, growth_rates, unique_skill, rarity y cv si existen
+    if slug in extras_data:
+      uma.update(extras_data[slug])
 
     # Guardar por nombre: /api/v1/uma/gentildonna.json
     with (OUT_DIR / f"{slug}.json").open("w", encoding="utf-8") as out:

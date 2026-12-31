@@ -1,0 +1,5578 @@
+{
+  "admire-groove": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 81,
+      "power": 96,
+      "guts": 91,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Distant Far North",
+      "name_jp": "悠遠のファーノース",
+      "effect": "40% through the race, your speed will slightly increase; (Medium + Turf only) if you're not in the front at the time of activation, the effect is longer and stronger"
+    }
+  },
+  "admire-vega": {
+    "rarity": 3,
+    "cv": "Hitomi Sasaki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "G",
+        "late": "B",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 79,
+      "power": 108,
+      "guts": 69,
+      "wit": 98
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Shooting Star of Dioskouroi",
+      "name_jp": "ディオスクロイの流星",
+      "effect": "Increase velocity with guidance from the stars when far from the lead on the final straight. If positioned around the very back, greatly increase velocity instead."
+    }
+  },
+  "agnes-digital": {
+    "rarity": 3,
+    "cv": "Minori Suzuki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 85,
+      "stamina": 91,
+      "power": 83,
+      "guts": 100,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "8%",
+      "stamina": "8%",
+      "power": "7%",
+      "guts": "0%",
+      "wit": "7%"
+    },
+    "unique_skill": {
+      "name_en": "OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆",
+      "name_jp": "尊み☆ﾗｽﾄｽﾊﾟ—(ﾟ∀ﾟ)—ﾄ!",
+      "effect": "Increase velocity and navigation with the pure euphoria of being within breathing distance of precious waifus after passing another runner 2 times late-race."
+    }
+  },
+  "agnes-tachyon": {
+    "rarity": 1,
+    "cv": "Sumire Uesaka",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "D",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 82,
+      "stamina": 76,
+      "power": 76,
+      "guts": 79,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Introduction to Physiology",
+      "name_jp": "introduction：My body",
+      "effect": "Moderately recover endurance and slightly increase velocity for a moderate duration when sitting off the pace on a corner in the second half of the race."
+    }
+  },
+  "air-groove": {
+    "rarity": 2,
+    "cv": "Ruriko Aoki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "B",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 86,
+      "stamina": 81,
+      "power": 81,
+      "guts": 86,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Empress's Pride",
+      "name_jp": "エンプレス・プライド",
+      "effect": "Moderately increase velocity with the stride of an empress when passing another runner from midpack or further back on the final corner."
+    }
+  },
+  "air-messiah": {
+    "rarity": 3,
+    "cv": "Yuuna Nemoto",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "B",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 91,
+      "stamina": 88,
+      "power": 89,
+      "guts": 89,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "15%"
+    },
+    "unique_skill": {
+      "name_en": "Traced Bloodline, Budding Future",
+      "name_jp": "辿る血脈、芽吹く未来",
+      "effect": "If you're in the middle of the pack halfway through the race, your speed will slightly increase; the effect is stronger if you're running uphill"
+    }
+  },
+  "air-shakur": {
+    "rarity": 3,
+    "cv": "Minami Tsuda",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 85,
+      "power": 95,
+      "guts": 69,
+      "wit": 102
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "30%"
+    },
+    "unique_skill": {
+      "name_en": "trigger:BEAT",
+      "name_jp": "trigger:BEAT",
+      "effect": "When near the inner rail midpack on the final corner or later, calculate the path to victory, increasing velocity and ability to navigate smoothly on the final straight."
+    }
+  },
+  "almond-eye": {
+    "rarity": 3,
+    "cv": "Kaori Ishihara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 104,
+      "stamina": 83,
+      "power": 83,
+      "guts": 91,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Peerless Heroine",
+      "name_jp": "Peerless Heroine",
+      "effect": "Turf・If you're in the first half of the pack on any Middle Leg corner, you will get a speed boost (effect is stronger in Medium races); then, at a random point during your Zenkai Spurt, your Zenkai acceleration will increase"
+    }
+  },
+  "aston-machan": {
+    "rarity": 3,
+    "cv": "Honoka Inoue",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 73,
+      "power": 97,
+      "guts": 98,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Silent Letter",
+      "name_jp": "Silent letter",
+      "effect": "Increase ability to break out of the pack with a strong desire to linger in fans' hearts when pressured toward the front with 400m or less remaining."
+    }
+  },
+  "bamboo-memory": {
+    "rarity": 3,
+    "cv": "Kotomi Aihara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "D"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "C",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "E",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 98,
+      "stamina": 74,
+      "power": 104,
+      "guts": 92,
+      "wit": 82
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Red-Hot Discipline!",
+      "name_jp": "熱血！！風紀アタック",
+      "effect": "Very slightly increase acceleration for a brief duration when closing in from the back on the final corner or later late-race. Effect and duration increase when passing another runner (up to 3 times)."
+    }
+  },
+  "believe": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "D",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "D",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 103,
+      "stamina": 64,
+      "power": 99,
+      "guts": 92,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Because I Believe",
+      "name_jp": "念い、信ずればこそ",
+      "effect": "Leader・if you're in the first half of the pack 2/3 through the race, you will get a slight speed boost; in Short races, the effect lasts until the end of the race"
+    }
+  },
+  "biko-pegasus": {
+    "rarity": 2,
+    "cv": "Aimi Tanaka",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "E",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 105,
+      "stamina": 56,
+      "power": 105,
+      "guts": 84,
+      "wit": 75
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Pegasus Full Power!",
+      "name_jp": "ペガサスフルパワー！",
+      "effect": "If you overtook someone in the back of the pack during the second half of the race, then when there's less than 150 m remaining and you're near the front of the pack, your speed will increase"
+    }
+  },
+  "biwa-hayahide": {
+    "rarity": 3,
+    "cv": "Yui Kondou",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 85,
+      "stamina": 93,
+      "power": 82,
+      "guts": 93,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "∴win Q.E.D.",
+      "name_jp": "∴win Q.E.D.",
+      "effect": "Increase velocity when positioned toward the front on the final corner or later late-race. If the skill user ran calmly, formulate the perfect plan and increase velocity greatly instead."
+    }
+  },
+  "bubble-gum-fellow": {
+    "rarity": 3,
+    "cv": "Sayaka Kamitani",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 81,
+      "power": 89,
+      "guts": 87,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Growing Dreams, Pioneer's Path",
+      "name_jp": "ふくらむ夢、先駆の途",
+      "effect": "If you're in the first half of the pack at a random time during the second half of the Middle Leg, your speed will increase; it will increase greatly if you're no more than 10 m from the lead in 1600–2000 m races"
+    }
+  },
+  "buena-vista": {
+    "rarity": 3,
+    "cv": "Fuuka Izumi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 98,
+      "stamina": 79,
+      "power": 100,
+      "guts": 81,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "To Our Vista",
+      "name_jp": "To Our Vista",
+      "effect": "If you're not in the front halfway through the race, you will get a speed boost; the boost will be greater in Mile and Medium races"
+    }
+  },
+  "calstone-light-o": {
+    "rarity": 3,
+    "cv": "Yumiko Mochizuki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "D",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "C",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 118,
+      "stamina": 57,
+      "power": 93,
+      "guts": 93,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "15%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Path of Singular Focus",
+      "name_jp": "無二無三なる一条の路",
+      "effect": "If you're in the first half of the pack during the fourth furlong, your speed will increase; it will increase tremendously if you've also activated the 無二 and 無三 skills"
+    }
+  },
+  "cesario": {
+    "rarity": 3,
+    "cv": "Haruka Satou",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 89,
+      "power": 95,
+      "guts": 79,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Guiding Sea",
+      "name_jp": "Guiding Sea",
+      "effect": "If you're in the middle of the pack with 800 m remaining, you will get a slight speed boost and your acceleration will slightly increase; bonus acceleration if you're in a Core race (length divisible by 400) and you're slightly more in the back of the pack"
+    }
+  },
+  "cheval-grand": {
+    "rarity": 3,
+    "cv": "Natsuyoshi Yuuko",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "B",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 87,
+      "stamina": 104,
+      "power": 81,
+      "guts": 90,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Celeste Oath",
+      "name_jp": "Celeste Oath",
+      "effect": "Around the middle of the race, if you're near the front but not leading, your speed will increase and your stamina will slightly recover; bonus stamina recovery in races of at least 2400 m"
+    }
+  },
+  "chrono-genesis": {
+    "rarity": 3,
+    "cv": "Hiyori Manase",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 95,
+      "stamina": 89,
+      "power": 87,
+      "guts": 82,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Weaving History",
+      "name_jp": "Weaving History",
+      "effect": "Leader・Turf・40% through the race, your speed will slightly increase; in Medium and Long races, the duration of this skill and all Evolved Awakening skills triggered afterward is doubled"
+    }
+  },
+  "copano-rickey": {
+    "rarity": 3,
+    "cv": "Konomi Inagaki",
+    "aptitudes": {
+      "surface": {
+        "turf": "F",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 87,
+      "power": 93,
+      "guts": 87,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Luck Runs My Way",
+      "name_jp": "理運開かりて翔る",
+      "effect": "Moderately increase velocity sometime upon approaching late-race, then increase velocity and acceleration based on how many passive skills the skill user has in effect."
+    }
+  },
+  "curren-bouquetdor": {
+    "rarity": 3,
+    "cv": "Anju Oda",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 91,
+      "stamina": 96,
+      "power": 80,
+      "guts": 91,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Flora That Will Bloom for You",
+      "name_jp": "いずれあなたに咲くフローラ",
+      "effect": "During the Middle Leg, if you're in the first half of the pack with at least two other girls near you, your speed will slightly increase; the effect is stronger in Medium and Long races"
+    }
+  },
+  "curren-chan": {
+    "rarity": 3,
+    "cv": "Yuu Sasahara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "D",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 58,
+      "power": 107,
+      "guts": 91,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "#LookatCurren",
+      "name_jp": "#LookatCurren",
+      "effect": "Gain momentum and begin to advance when passing another runner while well-positioned around halfway through the race."
+    }
+  },
+  "daiichi-ruby": {
+    "rarity": 3,
+    "cv": "Karin Isobe",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "C",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "B",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 67,
+      "power": 108,
+      "guts": 83,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Ever Supreme",
+      "name_jp": "至上であれ",
+      "effect": "If the skill user ran calmly, moderately surge ahead and very slightly intimidate the first 4 runners when positioned toward the back at the start of late-race."
+    }
+  },
+  "daitaku-helios": {
+    "rarity": 3,
+    "cv": "Aya Yamane",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "B",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 89,
+      "power": 97,
+      "guts": 87,
+      "wit": 77
+    },
+    "growth_rates": {
+      "speed": "15%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Hands in the Air Like Ya Don't Care!",
+      "name_jp": "アゲてアゲてぷちょへんざ！",
+      "effect": "Moderately crank the velocity when vibing toward the front sometime upon approaching late-race. If it's like a sprint or mile race or smth, moderately crank the velocity CONTINUOUSLY!"
+    }
+  },
+  "daiwa-scarlet": {
+    "rarity": 2,
+    "cv": "Chisa Kimura",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 84,
+      "stamina": 77,
+      "power": 79,
+      "guts": 95,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Red Ace",
+      "name_jp": "レッドエース",
+      "effect": "Slightly swell with the determination to be number one when positioned toward the front in the second half of the race."
+    }
+  },
+  "dantsu-flame": {
+    "rarity": 3,
+    "cv": "Haruna Fukushima",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "B",
+        "medium": "A",
+        "long": "D"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "B",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 90,
+      "stamina": 93,
+      "power": 82,
+      "guts": 95,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "My Flame Lights the Way",
+      "name_jp": "照らすのはわたしの焔",
+      "effect": "If you're in the first half of the pack (but not leading) halfway through the race, your speed will increase; the effect is stronger in Medium races"
+    }
+  },
+  "daring-heart": {
+    "rarity": 3,
+    "cv": "Shio Kisui",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "D"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "E",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 78,
+      "power": 97,
+      "guts": 88,
+      "wit": 94
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "With All My Heart",
+      "name_jp": "With All My Heart",
+      "effect": "In the second half of the Final Leg, your speed will increase; the effect is stronger if the race is Mile and you're in the first half of the pack"
+    }
+  },
+  "daring-tact": {
+    "rarity": 3,
+    "cv": "Hina Youmiya",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 81,
+      "power": 99,
+      "guts": 78,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Crown of Drifting Snow",
+      "name_jp": "灰雪の冠",
+      "effect": "Turf・Your speed will slightly increase three times (at the start of the second half of the Middle Leg, halfway through the race, and at the start of the Last Spurt); the effect is stronger in Mile and Medium races"
+    }
+  },
+  "dream-journey": {
+    "rarity": 3,
+    "cv": "Mayu Yoshioka",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 86,
+      "stamina": 94,
+      "power": 102,
+      "guts": 72,
+      "wit": 96
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "«Bon Voyage»",
+      "name_jp": "『それでは、よき旅を』",
+      "effect": "If you're in the back of the pack 2/3 through the race, your will get a speed boost; then, if it's a Medium or Long distance race in Nakayama or Hanshin and you're on any straight, you will get a great speed boost"
+    }
+  },
+  "duramente": {
+    "rarity": 3,
+    "cv": "Akina",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 88,
+      "power": 95,
+      "guts": 85,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Scarlet Ascension of the Rakshasa",
+      "name_jp": "羅刹、赤翼にて天上へ至らん",
+      "effect": "If you're in the second half of the pack halfway through the race, your speed will increase; then, if you try to overtake someone during the Final Corner in the Final Leg, you will get a slight speed boost"
+    }
+  },
+  "durandal": {
+    "rarity": 3,
+    "cv": "Kana Nogi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "F",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "G",
+        "late": "C",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 98,
+      "stamina": 76,
+      "power": 105,
+      "guts": 84,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Lame de Vent",
+      "name_jp": "Lame de vent",
+      "effect": "If you overtook someone during the Final Corner, then during the Last Spurt, your speed will increase; if it's a Short or Mile race and you're in the middle of the pack, it will increase greatly"
+    }
+  },
+  "eishin-flash": {
+    "rarity": 3,
+    "cv": "Ayami Fujino",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 83,
+      "power": 93,
+      "guts": 82,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Schwarzes Schwert",
+      "name_jp": "Schwarzes Schwert",
+      "effect": "Increase velocity when 3rd or worse on the final straight after racing calmly. If the user has maintained position in midpack, greatly increase velocity instead."
+    }
+  },
+  "el-condor-pasa": {
+    "rarity": 2,
+    "cv": "Minami Takahashi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "B"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 85,
+      "stamina": 76,
+      "power": 80,
+      "guts": 93,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Corazón ☆ Ardiente",
+      "name_jp": "熱血☆アミーゴ",
+      "effect": "Slightly hang on to the advantage when positioned toward the front with energy to spare on the final straight."
+    }
+  },
+  "epiphaneia": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 90,
+      "power": 94,
+      "guts": 93,
+      "wit": 81
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Shine! Burst! Supernova!",
+      "name_jp": "光れ！弾けろ！超新星爆発！",
+      "effect": "Runner/Leader・In the second half of the race, your speed will slightly increase; (2000+ m races only) then, when you start a last spurt, your acceleration will increase"
+    }
+  },
+  "espoir-city": {
+    "rarity": 3,
+    "cv": "Asaka",
+    "aptitudes": {
+      "surface": {
+        "turf": "E",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "B",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 79,
+      "power": 94,
+      "guts": 95,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Punkish Bite",
+      "name_jp": "Punkish Bite",
+      "effect": "Runner/Leader・During any Final Leg corner, you will get a speed boost; in Dirt races, your acceleration will also slightly increase"
+    }
+  },
+  "fenomeno": {
+    "rarity": 3,
+    "cv": "Yuriko Hibi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 75,
+      "stamina": 116,
+      "power": 75,
+      "guts": 99,
+      "wit": 85
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Target Acquired! Serving Justice!",
+      "name_jp": "対象捕捉！正義遂行！",
+      "effect": "If you're in the middle of the pack on any straight during the second half of the race, your speed will increase; the effect is stronger in Long races"
+    }
+  },
+  "fine-motion": {
+    "rarity": 3,
+    "cv": "Chinami Hashimoto",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "E",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 84,
+      "power": 95,
+      "guts": 88,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "15%"
+    },
+    "unique_skill": {
+      "name_en": "Fairy Tale",
+      "name_jp": "Fairy tale",
+      "effect": "Increase velocity with the excitement of running when engaged in a challenge while well-positioned in the second half of the race."
+    }
+  },
+  "fuji-kiseki": {
+    "rarity": 3,
+    "cv": "Eriko Matsui",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "B",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 88,
+      "power": 97,
+      "guts": 82,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Lights of Vaudeville",
+      "name_jp": "煌星のヴォードヴィル",
+      "effect": "When just breaking out of the pack toward the front late-race, dazzle everyone and greatly increase velocity with 300m remaining."
+    }
+  },
+  "furioso": {
+    "rarity": 3,
+    "cv": "Aki Sairenji",
+    "aptitudes": {
+      "surface": {
+        "turf": "G",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 94,
+      "stamina": 86,
+      "power": 88,
+      "guts": 99,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Funabashi Above All!",
+      "name_jp": "『船橋最強！』",
+      "effect": "If you were blocked from the side in the first half of the pack during the Middle Leg, then halfway through the race, your speed will increase; the effect lasts longer on Ooi, Kawasaki, and Funabashi racetracks"
+    }
+  },
+  "fusaichi-pandora": {
+    "rarity": 3,
+    "cv": "Moe Kahara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "B",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 95,
+      "stamina": 94,
+      "power": 85,
+      "guts": 83,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Hop Step Gotcha ♡",
+      "name_jp": "ホップステップ・ゲッチュ♡",
+      "effect": "If you're near the front during any corner in the first half of the race, your speed will increase; if the race is 2200 m long, the effect lasts longer"
+    }
+  },
+  "gentildonna": {
+    "rarity": 3,
+    "cv": "Yuu Serizawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 83,
+      "power": 95,
+      "guts": 91,
+      "wit": 82
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Rose Conquest",
+      "name_jp": "烈華の洗礼",
+      "effect": "If you're in the first half of the pack on any corner during the first half of the race, your speed will slightly increase; then, if you're near the front during the Last Straight, your speed will greatly increase"
+    }
+  },
+  "gold-city": {
+    "rarity": 3,
+    "cv": "Saki Kosaka",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "D"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "B",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 89,
+      "stamina": 92,
+      "power": 94,
+      "guts": 92,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "KEEP IT REAL.",
+      "name_jp": "KEEP IT REAL.",
+      "effect": "Moderately increase acceleration continuously with a captivating performance when starting to make a move from midpack in the second half of the race."
+    }
+  },
+  "gold-ship": {
+    "rarity": 2,
+    "cv": "Hitomi Ueda",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 82,
+      "stamina": 96,
+      "power": 100,
+      "guts": 77,
+      "wit": 70
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Warning Shot!",
+      "name_jp": "波乱注意砲！",
+      "effect": "Slightly increase velocity with a long spurt starting halfway through the race."
+    }
+  },
+  "gran-alegria": {
+    "rarity": 3,
+    "cv": "Hina Natsume",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "C",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 95,
+      "stamina": 78,
+      "power": 101,
+      "guts": 95,
+      "wit": 81
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "¡Qué alegría!",
+      "name_jp": "¡Qué alegría!",
+      "effect": "If you're not in the front halfway through the race, you will get a speed boost; (Short/Mile only) then, during the Last Spurt, you will get a great speed boost"
+    }
+  },
+  "grass-wonder": {
+    "rarity": 2,
+    "cv": "Rena Maeda",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "B",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 91,
+      "stamina": 70,
+      "power": 99,
+      "guts": 74,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Focused Mind",
+      "name_jp": "精神一到",
+      "effect": "Moderately increase velocity with a strong turn of foot when passing another runner toward the back on the final straight."
+    }
+  },
+  "haru-urara": {
+    "rarity": 1,
+    "cv": "Yukina Shutou",
+    "aptitudes": {
+      "surface": {
+        "turf": "G",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 83,
+      "stamina": 58,
+      "power": 89,
+      "guts": 86,
+      "wit": 84
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Super-Duper Stoked",
+      "name_jp": "ワクワクよーいドン",
+      "effect": "Moderately recover endurance with a glance at nearby runners when positioned toward the back on the final corner."
+    }
+  },
+  "hishi-akebono": {
+    "rarity": 3,
+    "cv": "Rei Matsuzaki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "F",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 60,
+      "power": 108,
+      "guts": 91,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "YUMMY☆SPEED!",
+      "name_jp": "I'M☆FULL☆SPEED!!",
+      "effect": "Kick forward hard with renewed vigor when starting to get tired while well-positioned halfway through the race."
+    }
+  },
+  "hishi-amazon": {
+    "rarity": 3,
+    "cv": "Yuiko Tatsumi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "C",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 84,
+      "power": 105,
+      "guts": 82,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "You and Me! One-on-One!",
+      "name_jp": "タイマン！デッドヒート！",
+      "effect": "Increase velocity on the final straight after passing another runner on the outside toward the back on the final corner or later."
+    }
+  },
+  "hishi-miracle": {
+    "rarity": 3,
+    "cv": "Sakura Kasuga",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 90,
+      "stamina": 95,
+      "power": 92,
+      "guts": 87,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "7%",
+      "stamina": "8%",
+      "power": "7%",
+      "guts": "8%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Bang! Miracle Shot ☆",
+      "name_jp": "Bang☆ミラクるわせ！",
+      "effect": "Moderately increase velocity continuously when in midpack on the latter half of the final corner. If unfavored and the race is long, greatly increase velocity continuously instead."
+    }
+  },
+  "hokko-tarumae": {
+    "rarity": 3,
+    "cv": "Sayaka Kikuchi",
+    "aptitudes": {
+      "surface": {
+        "turf": "G",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 95,
+      "stamina": 95,
+      "power": 78,
+      "guts": 85,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Shine On, Tomakomai! ☆",
+      "name_jp": "かがやけ☆とまこまい",
+      "effect": "Slightly increase acceleration when well-positioned in the last spurt after engaging in a challenge on a mid-race corner in a dirt race. Effect increases if still going strong."
+    }
+  },
+  "ikuno-dictus": {
+    "rarity": 2,
+    "cv": "Masumi Tazawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "D"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 85,
+      "stamina": 75,
+      "power": 85,
+      "guts": 105,
+      "wit": 75
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Strike and Strengthen",
+      "name_jp": "打ち、鍛えて",
+      "effect": "If you haven't panicked (kakari) during the race, then during your last spurt, your speed will slightly increase"
+    }
+  },
+  "inari-one": {
+    "rarity": 3,
+    "cv": "Haruno Inoue",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "B",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "B",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 88,
+      "stamina": 100,
+      "power": 109,
+      "guts": 74,
+      "wit": 79
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Now We're Cruisin'!",
+      "name_jp": "快走かな、快走かな！",
+      "effect": "When competing for the lead if positioned in the midpack or further for the first half of the race, show off some Edo spirit and greatly increase velocity."
+    }
+  },
+  "ines-fujin": {
+    "rarity": 3,
+    "cv": "Rika Nagae",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "C",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 96,
+      "power": 72,
+      "guts": 98,
+      "wit": 84
+    },
+    "growth_rates": {
+      "speed": "15%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "15%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "All Charged! It's Go Time!",
+      "name_jp": "チャージ完了！全速前進！",
+      "effect": "Moderately increase velocity when positioned toward the front with about 300m remaining. If coming out of an uphill, greatly increase velocity instead."
+    }
+  },
+  "jungle-pocket": {
+    "rarity": 3,
+    "cv": "Yuri Fujimoto",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 85,
+      "power": 109,
+      "guts": 88,
+      "wit": 75
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Faith in the Feral",
+      "name_jp": "Faith in the Feral",
+      "effect": "If you're in the middle of the pack halfway through the race, your speed will increase; it will increase greatly in Medium races"
+    }
+  },
+  "ks-miracle": {
+    "rarity": 3,
+    "cv": "Hinata Satou",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "B",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 102,
+      "stamina": 72,
+      "power": 89,
+      "guts": 102,
+      "wit": 85
+    },
+    "growth_rates": {
+      "speed": "15%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "15%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Blue Ray of Happiness",
+      "name_jp": "幸せの青い光",
+      "effect": "During the first half of the Final Leg, if you're in a good position, you will get a speed boost; the effect is stronger in Short and Mile races"
+    }
+  },
+  "katsuragi-ace": {
+    "rarity": 3,
+    "cv": "Natsumi Fujiwara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "B",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 86,
+      "power": 96,
+      "guts": 92,
+      "wit": 77
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Sunrise Banner—Katsuragi Ace!",
+      "name_jp": "暁の御旗『葛城栄主』！",
+      "effect": "Moderately increase velocity and moderately recover endurance when leading on the third corner. If it's a medium-distance race at Tokyo Racecourse, increase this skill's duration."
+    }
+  },
+  "kawakami-princess": {
+    "rarity": 3,
+    "cv": "Karin Takahashi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "B",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 71,
+      "power": 107,
+      "guts": 82,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "A Princess Must Seize Victory!",
+      "name_jp": "姫たるもの、勝利をこの手に",
+      "effect": "Increase velocity with pretty princess power when engaged in a challenge on the final straight."
+    }
+  },
+  "king-halo": {
+    "rarity": 1,
+    "cv": "Iori Saeki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "B",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 87,
+      "stamina": 60,
+      "power": 93,
+      "guts": 73,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Call Me King",
+      "name_jp": "Call me KING",
+      "effect": "Increase velocity in a true display of skill with 200m remaining after racing calmly."
+    }
+  },
+  "kiseki": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "B",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 98,
+      "power": 87,
+      "guts": 91,
+      "wit": 77
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Imagination × Creation = ∞",
+      "name_jp": "想像×創造＝∞",
+      "effect": "Medium/Long・If you're NOT in the back of the pack during the first half of the Middle Leg, you will get a speed boost; (Oonige/Runaway) the effect changes to 'your speed will slightly increase and your stamina will recover'"
+    }
+  },
+  "kitasan-black": {
+    "rarity": 3,
+    "cv": "Hinaki Yano",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "B",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 100,
+      "power": 79,
+      "guts": 86,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Victory Cheer!",
+      "name_jp": "勝ち鬨ワッショイ！",
+      "effect": "Moderately increase velocity when positioned toward the front on the third corner in the second half of the race. Or, kick forward hard when toward the front on the backstretch late-race."
+    }
+  },
+  "loves-only-you": {
+    "rarity": 3,
+    "cv": "Miyu Kubota",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 88,
+      "stamina": 82,
+      "power": 103,
+      "guts": 80,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Circulating Love♡",
+      "name_jp": "Circulating Love♡",
+      "effect": "Betweener・Turf・At a random point during the second half of the Middle Leg, your speed will slightly increase; in Medium races, the effect is up to 3 times stronger based on how much love you got from your fans"
+    }
+  },
+  "lucky-lilac": {
+    "rarity": 3,
+    "cv": "Yuki Nakashima",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 84,
+      "power": 94,
+      "guts": 89,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Blooming Star",
+      "name_jp": "咲う花形",
+      "effect": "If you're in the first half of the pack with 1000 m to go, your speed will slightly increase; if the race is Turf and Mile or Medium and the skill activates on a straight, you will get an (immediate) speed boost instead"
+    }
+  },
+  "manhattan-cafe": {
+    "rarity": 3,
+    "cv": "Yui Ogura",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "B",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "C",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 83,
+      "stamina": 98,
+      "power": 94,
+      "guts": 86,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "30%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Chasing After You",
+      "name_jp": "アナタヲ・オイカケテ",
+      "effect": "When positioned midpack in the second half of the race, moderately increase velocity steadily to chase Cafe's friend, very slightly intimidating runners ahead."
+    }
+  },
+  "maruzensky": {
+    "rarity": 3,
+    "cv": "Lynn",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "D"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "B",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 68,
+      "power": 86,
+      "guts": 100,
+      "wit": 100
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Red Shift/LP1211-M",
+      "name_jp": "紅焔ギア/LP1211-M",
+      "effect": "Increase acceleration by shifting gears when positioned toward the front on the final corner or later."
+    }
+  },
+  "marvelous-sunday": {
+    "rarity": 3,
+    "cv": "Marie Miyake",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 94,
+      "stamina": 82,
+      "power": 99,
+      "guts": 76,
+      "wit": 99
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "15%"
+    },
+    "unique_skill": {
+      "name_en": "Magical☆Marvelous★World",
+      "name_jp": "万彩☆マーベラス★世界",
+      "effect": "Increase velocity when close to another runner midpack around halfway through the race. Increase this skill's effectiveness if at least 4 runners are in view."
+    }
+  },
+  "matikane-tannhauser": {
+    "rarity": 2,
+    "cv": "Hikaru Toono",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "D",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 79,
+      "stamina": 91,
+      "power": 82,
+      "guts": 88,
+      "wit": 85
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Ready, Go!",
+      "name_jp": "レディー、どんっ！",
+      "effect": "Moderately recover endurance and slightly increase velocity with newfound resolve when in midpack around halfway through the race."
+    }
+  },
+  "matikanefukukitaru": {
+    "rarity": 1,
+    "cv": "Hiyori Nitta",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 77,
+      "stamina": 81,
+      "power": 88,
+      "guts": 81,
+      "wit": 73
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Luck Be with Me!",
+      "name_jp": "来てください来てください！",
+      "effect": "Moderately clear a path forward with the power of divination when the way ahead is jammed late-race."
+    }
+  },
+  "mayano-top-gun": {
+    "rarity": 2,
+    "cv": "Mio Hoshitani",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "D",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "B",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 73,
+      "stamina": 100,
+      "power": 67,
+      "guts": 95,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "1st Place Kiss☆",
+      "name_jp": "勝利のキッス☆",
+      "effect": "Slightly increase ability to break out of the pack on the straight after engaging in a challenge toward the front on the final corner or later."
+    }
+  },
+  "meisho-doto": {
+    "rarity": 3,
+    "cv": "Misaki Watada",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "B",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 95,
+      "power": 85,
+      "guts": 96,
+      "wit": 81
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "I Never Goof Up!",
+      "name_jp": "I Never Goof Up!",
+      "effect": "Aim for the front with unwavering determination when passing another runner late-race."
+    }
+  },
+  "mejiro-ardan": {
+    "rarity": 3,
+    "cv": "Saya Aizawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "B",
+        "medium": "A",
+        "long": "D"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "D",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 89,
+      "power": 89,
+      "guts": 80,
+      "wit": 100
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "A Lifelong Dream, A Moment's Flight",
+      "name_jp": "一期の夢、刹那の飛翔",
+      "effect": "Seize the moment when close to the runner behind on the final straight, slightly consuming endurance to greatly increase velocity for a moderate duration."
+    }
+  },
+  "mejiro-bright": {
+    "rarity": 3,
+    "cv": "Ayaka Oonishi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 89,
+      "stamina": 107,
+      "power": 87,
+      "guts": 75,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "14%",
+      "power": "0%",
+      "guts": "8%",
+      "wit": "8%"
+    },
+    "unique_skill": {
+      "name_en": "Lovely Spring Breeze",
+      "name_jp": "麗しき花信風",
+      "effect": "From the midpack in the second half of the race, slightly increase velocity steadily for a duration based on remaining endurance."
+    }
+  },
+  "mejiro-dober": {
+    "rarity": 3,
+    "cv": "Hikari Kubota",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 85,
+      "power": 97,
+      "guts": 75,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Moving Past, and Beyond",
+      "name_jp": "彼方、その先へ…",
+      "effect": "Having run the race calmly, increase acceleration with hardened determination when making a move mid-race, or on a crucial corner late-race whilst in midpack."
+    }
+  },
+  "mejiro-mcqueen": {
+    "rarity": 3,
+    "cv": "Saori Oonishi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "D",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 71,
+      "stamina": 111,
+      "power": 71,
+      "guts": 103,
+      "wit": 94
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "The Duty of Dignity Calls",
+      "name_jp": "貴顕の使命を果たすべく",
+      "effect": "Increase velocity with determination to keep the lead when positioned toward the front on the final corner. If in a long-distance race and still going strong, increase velocity greatly instead."
+    }
+  },
+  "mejiro-palmer": {
+    "rarity": 3,
+    "cv": "Yuri Noguchi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "E",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 103,
+      "power": 76,
+      "guts": 91,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Keep Pushing Ahead",
+      "name_jp": "ぶっちぎりロード",
+      "effect": "If positioned toward the front from the start of the race until the second half of the race, good vibes recover endurance and moderately increase velocity steadily."
+    }
+  },
+  "mejiro-ramonu": {
+    "rarity": 3,
+    "cv": "Nao Touyama",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 88,
+      "power": 89,
+      "guts": 83,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "15%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "15%"
+    },
+    "unique_skill": {
+      "name_en": "Melt in Love's Embrace",
+      "name_jp": "愛と熔けよただ熔けよ",
+      "effect": "If you're in the first half of the pack (but not in the lead) with 1000 m remaining, your speed will increase"
+    }
+  },
+  "mejiro-ryan": {
+    "rarity": 1,
+    "cv": "Afumi Hashi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 87,
+      "stamina": 66,
+      "power": 95,
+      "guts": 71,
+      "wit": 81
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Feel the Burn!",
+      "name_jp": "燃えろ筋肉！",
+      "effect": "Moderately increase acceleration in an attempt to move up on a corner late-race."
+    }
+  },
+  "mihono-bourbon": {
+    "rarity": 3,
+    "cv": "Ikumi Hasegawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "B",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "E",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 72,
+      "power": 92,
+      "guts": 102,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "G00 1st. F∞;",
+      "name_jp": "G00 1st.F∞;",
+      "effect": "If the user didn't have a late start, increase velocity when toward the front on the final straight. If the user had kept position toward the front, greatly increase velocity instead."
+    }
+  },
+  "mr-cb": {
+    "rarity": 3,
+    "cv": "Yurina Amami",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "E",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 101,
+      "stamina": 86,
+      "power": 92,
+      "guts": 83,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Lyrical Journey",
+      "name_jp": "叙情、旅路の果てに",
+      "effect": "Moderately increase velocity continuously when toward the back sometime upon approaching late-race. Effect increases if far from the lead and the race is medium or long."
+    }
+  },
+  "nakayama-festa": {
+    "rarity": 3,
+    "cv": "Shino Shimoji",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 92,
+      "power": 99,
+      "guts": 75,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Laugh at the Odds",
+      "name_jp": "剣ヶ峰より、狂気に嗤え",
+      "effect": "Increase velocity when well-positioned with 400m or less remaining after trying to pass another runner on the final corner or later. If unfavored, greatly increase velocity instead."
+    }
+  },
+  "narita-brian": {
+    "rarity": 3,
+    "cv": "Rika Kinugawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "B",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 89,
+      "power": 100,
+      "guts": 89,
+      "wit": 79
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Shadow Break",
+      "name_jp": "Shadow Break",
+      "effect": "Increase velocity with beastly strength when passing another runner on the outside on the final corner or later. If the skill user engaged in a challenge mid-race, greatly increase velocity instead."
+    }
+  },
+  "narita-taishin": {
+    "rarity": 3,
+    "cv": "Keiko Watanabe",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "D",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "F",
+        "late": "B",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 82,
+      "power": 99,
+      "guts": 79,
+      "wit": 94
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Nemesis",
+      "name_jp": "Nemesis",
+      "effect": "Increase velocity with smoldering ambition when moving up from midpack on the final corner or later."
+    }
+  },
+  "narita-top-road": {
+    "rarity": 3,
+    "cv": "Kanna Nakamura",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "B",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 101,
+      "power": 83,
+      "guts": 91,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Road to Glory",
+      "name_jp": "Road to Glory",
+      "effect": "If you were in a good position around the end of the Middle Leg, then with 400 m remaining in the race, your speed will greatly increase; it will increase tremendously if the race is Long and you're within 2.5 m from the lead"
+    }
+  },
+  "neo-universe": {
+    "rarity": 3,
+    "cv": "Haruka Shiraishi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "B",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 83,
+      "power": 92,
+      "guts": 79,
+      "wit": 104
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "30%"
+    },
+    "unique_skill": {
+      "name_en": "Ad Astra",
+      "name_jp": "アド・アストラ",
+      "effect": "Increase velocity when in midpack around halfway through the race. If the race is medium and at least 7 skills have activated, greatly increase velocity instead."
+    }
+  },
+  "nice-nature": {
+    "rarity": 1,
+    "cv": "Kaori Maeda",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 86,
+      "stamina": 72,
+      "power": 89,
+      "guts": 69,
+      "wit": 84
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "I Can Win Sometimes, Right?",
+      "name_jp": "アタシもたまには、ね？",
+      "effect": "Moderately increase velocity with an arousal of fighting spirit when positioned 3rd and about to lose late-race."
+    }
+  },
+  "nishino-flower": {
+    "rarity": 3,
+    "cv": "Haruna Kawai",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "E",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 81,
+      "power": 95,
+      "guts": 86,
+      "wit": 95
+    },
+    "growth_rates": {
+      "speed": "15%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Budding Blossom",
+      "name_jp": "つぼみ、ほころぶ時",
+      "effect": "If the user engaged in a challenge on a mid-race corner, increase acceleration when well-positioned late-race at least halfway through the final corner."
+    }
+  },
+  "no-reason": {
+    "rarity": 3,
+    "cv": "Hiyori Kouno",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 85,
+      "power": 94,
+      "guts": 76,
+      "wit": 102
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Deceive Thy Foe and Be Certain of Victory",
+      "name_jp": "知宵欺敵、百戦不殆",
+      "effect": "If you're in the middle of the pack in the second half of the race on corner 3, your speed will increase; then, when you're about to overtake someone on the Final Straight, your speed will increase slightly"
+    }
+  },
+  "north-flight": {
+    "rarity": 3,
+    "cv": "Maria Sashide",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "A",
+        "medium": "B",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "D",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 76,
+      "power": 93,
+      "guts": 94,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Shining Runway",
+      "name_jp": "Shining Runway",
+      "effect": "If you're in a good position (but not leading) during the Final Corner, your speed will increase; bonus duration in Mile races"
+    }
+  },
+  "oguri-cap": {
+    "rarity": 3,
+    "cv": "Tomoyo Takayanagi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "B"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "A",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 101,
+      "stamina": 66,
+      "power": 106,
+      "guts": 84,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Triumphant Pulse",
+      "name_jp": "勝利の鼓動",
+      "effect": "Greatly increase ability to break out of the pack by opening up a path when positioned toward the front with 200m remaining."
+    }
+  },
+  "orfevre": {
+    "rarity": 3,
+    "cv": "Youko Hikasa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "D"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "F",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 101,
+      "stamina": 92,
+      "power": 100,
+      "guts": 72,
+      "wit": 85
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "None Shall Object My Rule",
+      "name_jp": "我が覇道、阻むものなし",
+      "effect": "Chaser・1000 m before the end of the race, you will get a speed boost; the effect is stronger if all your base stats are at least 1000"
+    }
+  },
+  "phalaenopsis": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 90,
+      "stamina": 81,
+      "power": 92,
+      "guts": 98,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Bloom Fiercely",
+      "name_jp": "烈々と咲く",
+      "effect": "Leader/Betweener・If you're trying to overtake someone during any Middle Leg corner, your speed will slightly increase; (Medium only) then, on the next straight, you will get a speed boost"
+    }
+  },
+  "red-desire": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "B"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 83,
+      "power": 95,
+      "guts": 92,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Innocent Prayer: Holy Light",
+      "name_jp": "無垢の祈り・ホーリーライト",
+      "effect": "Mile/Medium・During the Final Leg, if you're not in the front and have enough stamina for a full spurt, you will get a speed boost; then, at a random point during your Zenkai Spurt, if the Saintess's Trial skill increased your speed, your Zenkai acceleration will increase"
+    }
+  },
+  "rhein-kraft": {
+    "rarity": 3,
+    "cv": "Nanae Kojima",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "B",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 86,
+      "power": 92,
+      "guts": 93,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "15%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Connecting Dreams With the Future",
+      "name_jp": "繋ぐ・繋がる×夢・未来",
+      "effect": "If you're in the middle of the pack on any corner during the first half of the race, your speed will slightly increase; bonus duration in Short and Mile races"
+    }
+  },
+  "rice-shower": {
+    "rarity": 3,
+    "cv": "Manaka Iwami",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 71,
+      "stamina": 117,
+      "power": 70,
+      "guts": 102,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Blue Rose Closer",
+      "name_jp": "ブルーローズチェイサー",
+      "effect": "When the skill user has passed another runner late-race and has reached the front part of the pack, draw on deep resolve to increase velocity on the final straight."
+    }
+  },
+  "rose-kingdom": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 94,
+      "stamina": 88,
+      "power": 88,
+      "guts": 86,
+      "wit": 94
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Épanouissement by Royal Decree",
+      "name_jp": "エパヌイスマンの大号令",
+      "effect": "During the Opening Leg or Middle Leg, if you're in the first half of the pack and someone either overtakes you or blocks you from the side for at least 2 seconds, you will get a slight speed boost; (Medium only) then, during the Last Spurt, you will get another slight speed boost"
+    }
+  },
+  "royce-and-royce": {
+    "rarity": 2,
+    "cv": "Rui Tanabe",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 88,
+      "stamina": 84,
+      "power": 76,
+      "guts": 84,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Showcase Time!",
+      "name_jp": "アピール宣言！",
+      "effect": "If you're in the first half of the pack during the Middle Leg and you're being blocked from the side, your speed will increase"
+    }
+  },
+  "rulership": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 87,
+      "power": 97,
+      "guts": 72,
+      "wit": 97
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Unmatched Tactics",
+      "name_jp": "冠絶タクティクス",
+      "effect": "Leader/Chaser・If you get a good start, you will get a slight speed boost; if you get a late start, then halfway through the race, if you're in the second half of the pack, your speed will greatly increase"
+    }
+  },
+  "sakura-bakushin-o": {
+    "rarity": 1,
+    "cv": "Sachika Misawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "B",
+        "medium": "G",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 87,
+      "stamina": 54,
+      "power": 93,
+      "guts": 85,
+      "wit": 81
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Class Rep + Speed = Bakushin",
+      "name_jp": "学級委員長+速さ＝バクシン",
+      "effect": "Moderately increase velocity with BAKUSHIN power when engaged in a challenge toward the front in the second half of the race."
+    }
+  },
+  "sakura-chiyono-o": {
+    "rarity": 3,
+    "cv": "Ruriko Noguchi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 93,
+      "stamina": 96,
+      "power": 78,
+      "guts": 93,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Ambition to Surpass the Sakura",
+      "name_jp": "憧れは桜を越える！",
+      "effect": "Increase velocity with blossoming ambition when well-positioned and close to the runner ahead with 300m or less remaining."
+    }
+  },
+  "sakura-laurel": {
+    "rarity": 3,
+    "cv": "Mizuki Mano",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 83,
+      "stamina": 100,
+      "power": 87,
+      "guts": 98,
+      "wit": 82
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "World in Bloom",
+      "name_jp": "花開き、世界",
+      "effect": "Moderately increase velocity when positioned midpack halfway through the race. If it's a long-distance race, increase this skill's duration and greatly recover endurance."
+    }
+  },
+  "satono-crown": {
+    "rarity": 3,
+    "cv": "Sayumi Suzushiro",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 94,
+      "stamina": 84,
+      "power": 106,
+      "guts": 83,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "15%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Reversal Illusion",
+      "name_jp": "Reversal Illusion",
+      "effect": "If you were in the middle of the pack during the Final Corner, then with 400 m remaining the in race, your speed will increase; bonus speed if the race is Medium distance and you overtook someone during the Middle Leg"
+    }
+  },
+  "satono-diamond": {
+    "rarity": 3,
+    "cv": "Hina Tachibana",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 91,
+      "stamina": 88,
+      "power": 93,
+      "guts": 83,
+      "wit": 95
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "15%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "15%"
+    },
+    "unique_skill": {
+      "name_en": "Eternal Encompassing Shine",
+      "name_jp": "晦冥を照らせ永遠の耀き",
+      "effect": "If well-positioned at the start of the final straight, her strong willpower to win increases velocity. If positioned near the front, greatly increase velocity instead."
+    }
+  },
+  "seeking-the-pearl": {
+    "rarity": 3,
+    "cv": "Ayaka Fukuhara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "E",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "A",
+        "end": "B"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 65,
+      "power": 104,
+      "guts": 93,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "I'm Possible!",
+      "name_jp": "『I'm possible』",
+      "effect": "Increase velocity when positioned 2nd or later within 4 lengths of the lead with 200m remaining. If within 2 lengths, increase velocity greatly instead."
+    }
+  },
+  "seiun-sky": {
+    "rarity": 3,
+    "cv": "Akari Kitou",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "B",
+        "late": "D",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 98,
+      "stamina": 98,
+      "power": 88,
+      "guts": 83,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Angling and Scheming",
+      "name_jp": "アングリング×スキーミング",
+      "effect": "Increase acceleration at an opportune moment when in the lead on a corner late-race."
+    }
+  },
+  "shinko-windy": {
+    "rarity": 3,
+    "cv": "Yuuki Takada",
+    "aptitudes": {
+      "surface": {
+        "turf": "F",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "A",
+        "medium": "B",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "B",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 76,
+      "power": 107,
+      "guts": 81,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Ding Dong, Boo!",
+      "name_jp": "Ding Dong Boo",
+      "effect": "Moderately increase velocity when dueling. If it's a dirt race, chomp on fiercely to also increase acceleration."
+    }
+  },
+  "silence-suzuka": {
+    "rarity": 3,
+    "cv": "Marika Kouno",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "C",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 101,
+      "stamina": 84,
+      "power": 77,
+      "guts": 100,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "The View from the Lead Is Mine!",
+      "name_jp": "先頭の景色は譲らない…！",
+      "effect": "Increase velocity by drawing on all remaining strength when in the lead by a fair margin in the second half of the race."
+    }
+  },
+  "sirius-symboli": {
+    "rarity": 3,
+    "cv": "Ai Fairouz",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 84,
+      "stamina": 87,
+      "power": 95,
+      "guts": 85,
+      "wit": 99
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Seirios",
+      "name_jp": "セイリオス",
+      "effect": "Slightly increase acceleration when positioned midpack with 800m remaining. Increase acceleration greatly instead if it's a 2400m race and the skill user is favored."
+    }
+  },
+  "smart-falcon": {
+    "rarity": 3,
+    "cv": "Hitomi Oowada",
+    "aptitudes": {
+      "surface": {
+        "turf": "E",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "D",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 94,
+      "stamina": 85,
+      "power": 85,
+      "guts": 100,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "SPARKLY☆STARDOM",
+      "name_jp": "キラキラ☆STARDOM",
+      "effect": "Become empowered to keep the spotlight when positioned toward the front and close to the runner behind on a straight mid-race."
+    }
+  },
+  "sounds-of-earth": {
+    "rarity": 3,
+    "cv": "MAKIKO",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 86,
+      "stamina": 92,
+      "power": 95,
+      "guts": 84,
+      "wit": 93
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Vivace Volare",
+      "name_jp": "ヴィヴァーチェ・ヴォラーレ",
+      "effect": "If another girl has been right behind you or in front of you for at least 3 seconds during the first half of the race, your stamina will slightly recover; then, around halfway through the race, if you're on a straight, your speed will greatly increase"
+    }
+  },
+  "special-week": {
+    "rarity": 3,
+    "cv": "Azumi Waki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 83,
+      "stamina": 88,
+      "power": 98,
+      "guts": 90,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Shooting Star",
+      "name_jp": "シューティングスター",
+      "effect": "Ride the momentum to surge ahead and very slightly increase acceleration after passing another runner toward the front late-race."
+    }
+  },
+  "stay-gold": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 94,
+      "stamina": 86,
+      "power": 89,
+      "guts": 94,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "In Search of Gold",
+      "name_jp": "黄金を訪ねて",
+      "effect": "Betweener/Chaser・In the second half of the race, your speed will slightly increase; (2000+ m races only) then, when you start a last spurt, your acceleration will increase"
+    }
+  },
+  "still-in-love": {
+    "rarity": 3,
+    "cv": "Saki Miyashita",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "C",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 91,
+      "stamina": 89,
+      "power": 97,
+      "guts": 90,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Scarlet Lily's Elation",
+      "name_jp": "スカーレットリリィの高揚",
+      "effect": "If you're in the middle of the pack with 300m remaining, your speed will greatly increase; (Medium only) or, if you've activated the Impulse skill, then during a Final Leg corner, your acceleration will increase"
+    }
+  },
+  "super-creek": {
+    "rarity": 2,
+    "cv": "Kana Yuuki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "G",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 65,
+      "stamina": 100,
+      "power": 71,
+      "guts": 100,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Clear Heart",
+      "name_jp": "クリアハート",
+      "effect": "Recover endurance when well-positioned mid-race."
+    }
+  },
+  "sweep-tosho": {
+    "rarity": 3,
+    "cv": "Shiori Sugiura",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "A",
+        "medium": "A",
+        "long": "D"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "G",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 101,
+      "stamina": 85,
+      "power": 110,
+      "guts": 65,
+      "wit": 89
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Victory belongs to me—Strelitzia! ☆",
+      "name_jp": "いただき☆ストレリチア！",
+      "effect": "If positioned toward the back and racing calmly until the start of the final corner, when there are 300m remaining, cast a magic spell to increase velocity continuously."
+    }
+  },
+  "symboli-kris-s": {
+    "rarity": 3,
+    "cv": "Meiku Harukawa",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "D"
+      }
+    },
+    "stats": {
+      "speed": 85,
+      "stamina": 95,
+      "power": 102,
+      "guts": 84,
+      "wit": 84
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "15%",
+      "power": "15%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Mission: Triumph",
+      "name_jp": "Mission: Triumph",
+      "effect": "Increase velocity when positioned midpack on a straight around halfway through the race or later. If it's downhill, increase velocity continuously."
+    }
+  },
+  "symboli-rudolf": {
+    "rarity": 3,
+    "cv": "Azusa Tadokoro",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "C",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "B",
+        "pace": "A",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 86,
+      "stamina": 91,
+      "power": 83,
+      "guts": 96,
+      "wit": 94
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Behold Thine Emperor's Divine Might",
+      "name_jp": "汝、皇帝の神威を見よ",
+      "effect": "Greatly increase velocity on the final straight after passing another runner 3 times late-race."
+    }
+  },
+  "tm-opera-o": {
+    "rarity": 3,
+    "cv": "Sora Tokui",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 75,
+      "stamina": 108,
+      "power": 75,
+      "guts": 102,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "This Dance Is for Vittoria!",
+      "name_jp": "ヴィットーリアに捧ぐ舞踏",
+      "effect": "Increase velocity with royal brilliance when positioned toward the front and close to the runner ahead or behind on the final corner or later."
+    }
+  },
+  "taiki-shuttle": {
+    "rarity": 3,
+    "cv": "Yuka Ootsubo",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "B"
+      },
+      "distance": {
+        "sprint": "A",
+        "mile": "A",
+        "medium": "E",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 71,
+      "power": 98,
+      "guts": 93,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Shooting for Victory!",
+      "name_jp": "ヴィクトリーショット！",
+      "effect": "Increase acceleration with a pow, a wow, and a bang when well-positioned upon approaching the final straight."
+    }
+  },
+  "tamamo-cross": {
+    "rarity": 3,
+    "cv": "Naomi Oozora",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 83,
+      "stamina": 95,
+      "power": 105,
+      "guts": 83,
+      "wit": 84
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "20%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "White Lightning Comin' Through!",
+      "name_jp": "白い稲妻、見せたるで！",
+      "effect": "Bolt down the track like lightning when well-positioned or aiming for the front from midpack on a straight in the second half of the race."
+    }
+  },
+  "tanino-gimlet": {
+    "rarity": 3,
+    "cv": "Misato Matsuoka",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 83,
+      "power": 102,
+      "guts": 82,
+      "wit": 84
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "30%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Sublimated Thunder",
+      "name_jp": "霹靂のアウフヘーベン",
+      "effect": "Unleash dark power to surge ahead on the final straight after being toward the back late-race. If it's a medium-distance race at Tokyo Racecourse, surge ahead massively instead."
+    }
+  },
+  "tap-dance-city": {
+    "rarity": 3,
+    "cv": "Minami Shinoda",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "B",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 88,
+      "power": 88,
+      "guts": 95,
+      "wit": 79
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Billions of Stars",
+      "name_jp": "Billions of stars",
+      "effect": "If you're in the lead during the final straight, your speed will slightly increase (special scaling under investigation)"
+    }
+  },
+  "tokai-teio": {
+    "rarity": 3,
+    "cv": "Machico",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "E",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "D",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 90,
+      "stamina": 89,
+      "power": 83,
+      "guts": 92,
+      "wit": 96
+    },
+    "growth_rates": {
+      "speed": "20%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Sky-High Teio Step",
+      "name_jp": "究極テイオーステップ",
+      "effect": "When closing the gap to runners ahead late-race, greatly increase velocity with flashy footwork on the final straight."
+    }
+  },
+  "tosen-jordan": {
+    "rarity": 3,
+    "cv": "Eri Suzuki",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "B",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 89,
+      "stamina": 98,
+      "power": 75,
+      "guts": 101,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Pop & Polish",
+      "name_jp": "YEAH☆VIVID TIME!",
+      "effect": "Get pumped and increase velocity when pressured or trying to pass another runner toward the front on the final straight."
+    }
+  },
+  "transcend": {
+    "rarity": 3,
+    "cv": "Yui Tsukada",
+    "aptitudes": {
+      "surface": {
+        "turf": "F",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "B",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 86,
+      "power": 83,
+      "guts": 87,
+      "wit": 98
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Info: Acquired",
+      "name_jp": "Info: Acquired",
+      "effect": "If you stayed in the top 20% for the entire first half of the race, and one of your opponents uses an acceleration skill, your speed will slightly increase; in dirt races on big racetracks (non-NAR), you will also get a speed boost"
+    }
+  },
+  "tsurumaru-tsuyoshi": {
+    "rarity": 2,
+    "cv": "Yoshino Aoyama",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "D",
+        "medium": "A",
+        "long": "C"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 90,
+      "stamina": 89,
+      "power": 70,
+      "guts": 97,
+      "wit": 79
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Steel Your Heart, Tsuyoshi!",
+      "name_jp": "心、強し！",
+      "effect": "If you've overtaken someone during the Final Leg, then on the Final Straight, your speed will slightly increase"
+    }
+  },
+  "twin-turbo": {
+    "rarity": 1,
+    "cv": "Miharu Hanai",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "F"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "G",
+        "late": "G",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 99,
+      "stamina": 71,
+      "power": 78,
+      "guts": 86,
+      "wit": 66
+    },
+    "growth_rates": {
+      "speed": "30%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Engines LIT!",
+      "name_jp": "エンジン点火！",
+      "effect": "Very slightly increase velocity continuously for an extremely long duration when leading by a fair margin halfway through mid-race, but very slightly lose steam at the end of late-race."
+    }
+  },
+  "verxina": {
+    "rarity": 3,
+    "cv": "Kaya Okuno",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "A",
+        "pace": "A",
+        "late": "E",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 85,
+      "power": 86,
+      "guts": 100,
+      "wit": 87
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "15%",
+      "guts": "15%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Queen's Rebirth",
+      "name_jp": "Queen's Rebirth",
+      "effect": "Turf・If you're in the first half of the pack on any corner during the first half of the race, your speed will increase; (Mile/Medium only) then, if someone is trying to overtake you during the Last Straight, you will get a speed boost"
+    }
+  },
+  "victoire-pisa": {
+    "rarity": 3,
+    "cv": null,
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 100,
+      "stamina": 80,
+      "power": 100,
+      "guts": 80,
+      "wit": 90
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Ring-a-Link",
+      "name_jp": "Ring-a-Link",
+      "effect": "Betweener・If you were in the second half of the pack at the start of the Middle Leg, then at a random point during the second half of the Middle Leg, you will get a speed boost; (Medium only) then, if you're in the first half of the pack when entering the Final Straight, you will get another slight speed boost"
+    }
+  },
+  "vivlos": {
+    "rarity": 3,
+    "cv": "Ayasa Itou",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "E",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "D",
+        "late": "A",
+        "end": "C"
+      }
+    },
+    "stats": {
+      "speed": 98,
+      "stamina": 84,
+      "power": 101,
+      "guts": 81,
+      "wit": 86
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "0%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Deluxe☆Fountain",
+      "name_jp": "デラックス☆ファウンテン",
+      "effect": "If you entered the Final Straight in the middle of the pack, then when there's 300 m remaining in the race, your speed will increase; it will increase greatly if you didn't panic (kakari) during the race"
+    }
+  },
+  "vodka": {
+    "rarity": 2,
+    "cv": "Ayaka Oohashi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "F",
+        "mile": "A",
+        "medium": "A",
+        "long": "F"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "B",
+        "late": "A",
+        "end": "F"
+      }
+    },
+    "stats": {
+      "speed": 96,
+      "stamina": 61,
+      "power": 105,
+      "guts": 75,
+      "wit": 88
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Xceleration",
+      "name_jp": "アクセルX",
+      "effect": "Become stronger at challenging rivals and moderately increase velocity when positioned toward the front with 200m or less remaining."
+    }
+  },
+  "win-variation": {
+    "rarity": 3,
+    "cv": "Hika Tsukishiro",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "E",
+        "late": "A",
+        "end": "A"
+      }
+    },
+    "stats": {
+      "speed": 85,
+      "stamina": 100,
+      "power": 94,
+      "guts": 90,
+      "wit": 81
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "10%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Allegro of Valor",
+      "name_jp": "鋭気のアレグロ",
+      "effect": "If you overtake someone during the Middle Leg or later, then on the Last Straight, your speed will increase; (Chaser only) if you overtake at least three times, your speed will increase tremendously instead"
+    }
+  },
+  "winning-ticket": {
+    "rarity": 1,
+    "cv": "Yui Watanabe",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "F",
+        "medium": "A",
+        "long": "B"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "B",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 87,
+      "stamina": 68,
+      "power": 91,
+      "guts": 74,
+      "wit": 80
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "20%",
+      "guts": "0%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "V Is for Victory!",
+      "name_jp": "全力Vサインッ！",
+      "effect": "Moderately increase velocity with winning ambition when positioned toward the front on the final straight after engaging in a challenge on the final corner or later."
+    }
+  },
+  "wonder-acute": {
+    "rarity": 3,
+    "cv": "Kanoko Sudo",
+    "aptitudes": {
+      "surface": {
+        "turf": "G",
+        "dirt": "A"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "C",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 84,
+      "stamina": 82,
+      "power": 84,
+      "guts": 101,
+      "wit": 99
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "15%",
+      "wit": "15%"
+    },
+    "unique_skill": {
+      "name_en": "Never Say Never",
+      "name_jp": "Never Say Never",
+      "effect": "Moderately increase velocity when positioned toward the front with 300m remaining. If it's a dirt race and the skill user is close to the lead, also moderately surge ahead."
+    }
+  },
+  "yaeno-muteki": {
+    "rarity": 3,
+    "cv": "Ayumi Hinohara",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "E"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "B",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "F",
+        "pace": "A",
+        "late": "A",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 92,
+      "stamina": 81,
+      "power": 97,
+      "guts": 97,
+      "wit": 83
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "0%",
+      "power": "20%",
+      "guts": "10%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Peerless Dance of Flowering Flames",
+      "name_jp": "烈火繚乱、無敵之舞",
+      "effect": "If the user passes another runner on the final corner or later, increase velocity with fiery fighting spirit when in the front part of the pack with 300m or less remaining."
+    }
+  },
+  "yamanin-zephyr": {
+    "rarity": 3,
+    "cv": "Riona Imaizumi",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "D"
+      },
+      "distance": {
+        "sprint": "B",
+        "mile": "A",
+        "medium": "A",
+        "long": "G"
+      },
+      "strategy": {
+        "front": "E",
+        "pace": "A",
+        "late": "C",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 97,
+      "stamina": 83,
+      "power": 81,
+      "guts": 97,
+      "wit": 92
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "10%",
+      "wit": "10%"
+    },
+    "unique_skill": {
+      "name_en": "Sunny Breeze",
+      "name_jp": "風光る",
+      "effect": "Very slightly increase acceleration continuously for a long duration when toward the front on the latter half of the final corner after biding time in the race's first half. Effect increases if 2nd."
+    }
+  },
+  "yukino-bijin": {
+    "rarity": 3,
+    "cv": "Nozomi Yamamoto",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "B"
+      },
+      "distance": {
+        "sprint": "D",
+        "mile": "A",
+        "medium": "A",
+        "long": "E"
+      },
+      "strategy": {
+        "front": "C",
+        "pace": "A",
+        "late": "F",
+        "end": "G"
+      }
+    },
+    "stats": {
+      "speed": 95,
+      "stamina": 86,
+      "power": 83,
+      "guts": 95,
+      "wit": 91
+    },
+    "growth_rates": {
+      "speed": "10%",
+      "stamina": "0%",
+      "power": "0%",
+      "guts": "20%",
+      "wit": "0%"
+    },
+    "unique_skill": {
+      "name_en": "Snow Bright, Snow Flight",
+      "name_jp": "ゆきあかり、おいかけて",
+      "effect": "With 300m or less remaining, increase velocity when leading or positioned toward the front close to the lead runner."
+    }
+  },
+  "zenno-rob-roy": {
+    "rarity": 3,
+    "cv": "Haruka Terui",
+    "aptitudes": {
+      "surface": {
+        "turf": "A",
+        "dirt": "G"
+      },
+      "distance": {
+        "sprint": "G",
+        "mile": "E",
+        "medium": "A",
+        "long": "A"
+      },
+      "strategy": {
+        "front": "G",
+        "pace": "A",
+        "late": "A",
+        "end": "E"
+      }
+    },
+    "stats": {
+      "speed": 88,
+      "stamina": 97,
+      "power": 91,
+      "guts": 74,
+      "wit": 100
+    },
+    "growth_rates": {
+      "speed": "0%",
+      "stamina": "10%",
+      "power": "0%",
+      "guts": "0%",
+      "wit": "20%"
+    },
+    "unique_skill": {
+      "name_en": "Raise My Soul's Blade!",
+      "name_jp": "掲げよ、己が魂の剣を！",
+      "effect": "Increase velocity when positioned toward the front late-race with 400m remaining. Increase velocity greatly instead if it's a G1 or similarly major race and the skill user is favored."
+    }
+  }
+}

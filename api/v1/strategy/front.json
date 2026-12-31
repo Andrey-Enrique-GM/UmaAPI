@@ -1,0 +1,100 @@
+{
+  "name": "front",
+  "category": "strategy",
+  "rank": "A",
+  "count": 23,
+  "umas": [
+    {
+      "name": "aston-machan",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/aston-machan.json"
+    },
+    {
+      "name": "calstone-light-o",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/calstone-light-o.json"
+    },
+    {
+      "name": "copano-rickey",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/copano-rickey.json"
+    },
+    {
+      "name": "daitaku-helios",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/daitaku-helios.json"
+    },
+    {
+      "name": "daiwa-scarlet",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/daiwa-scarlet.json"
+    },
+    {
+      "name": "espoir-city",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/espoir-city.json"
+    },
+    {
+      "name": "furioso",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/furioso.json"
+    },
+    {
+      "name": "ines-fujin",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/ines-fujin.json"
+    },
+    {
+      "name": "katsuragi-ace",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/katsuragi-ace.json"
+    },
+    {
+      "name": "kiseki",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/kiseki.json"
+    },
+    {
+      "name": "kitasan-black",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/kitasan-black.json"
+    },
+    {
+      "name": "maruzensky",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/maruzensky.json"
+    },
+    {
+      "name": "mayano-top-gun",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mayano-top-gun.json"
+    },
+    {
+      "name": "mejiro-palmer",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mejiro-palmer.json"
+    },
+    {
+      "name": "mihono-bourbon",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mihono-bourbon.json"
+    },
+    {
+      "name": "sakura-bakushin-o",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/sakura-bakushin-o.json"
+    },
+    {
+      "name": "seiun-sky",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/seiun-sky.json"
+    },
+    {
+      "name": "silence-suzuka",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/silence-suzuka.json"
+    },
+    {
+      "name": "smart-falcon",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/smart-falcon.json"
+    },
+    {
+      "name": "tap-dance-city",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/tap-dance-city.json"
+    },
+    {
+      "name": "transcend",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/transcend.json"
+    },
+    {
+      "name": "twin-turbo",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/twin-turbo.json"
+    },
+    {
+      "name": "verxina",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/verxina.json"
+    }
+  ]
+}

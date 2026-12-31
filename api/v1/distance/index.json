@@ -1,0 +1,21 @@
+{
+  "count": 4,
+  "results": [
+    {
+      "name": "sprint",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/distance/sprint.json"
+    },
+    {
+      "name": "mile",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/distance/mile.json"
+    },
+    {
+      "name": "medium",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/distance/medium.json"
+    },
+    {
+      "name": "long",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/distance/long.json"
+    }
+  ]
+}

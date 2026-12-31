@@ -1,0 +1,184 @@
+{
+  "name": "long",
+  "category": "distance",
+  "rank": "A",
+  "count": 44,
+  "umas": [
+    {
+      "name": "air-shakur",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/air-shakur.json"
+    },
+    {
+      "name": "biwa-hayahide",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/biwa-hayahide.json"
+    },
+    {
+      "name": "cheval-grand",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/cheval-grand.json"
+    },
+    {
+      "name": "chrono-genesis",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/chrono-genesis.json"
+    },
+    {
+      "name": "dream-journey",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/dream-journey.json"
+    },
+    {
+      "name": "eishin-flash",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/eishin-flash.json"
+    },
+    {
+      "name": "epiphaneia",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/epiphaneia.json"
+    },
+    {
+      "name": "fenomeno",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/fenomeno.json"
+    },
+    {
+      "name": "gentildonna",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gentildonna.json"
+    },
+    {
+      "name": "gold-ship",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gold-ship.json"
+    },
+    {
+      "name": "grass-wonder",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/grass-wonder.json"
+    },
+    {
+      "name": "hishi-miracle",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/hishi-miracle.json"
+    },
+    {
+      "name": "inari-one",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/inari-one.json"
+    },
+    {
+      "name": "kiseki",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/kiseki.json"
+    },
+    {
+      "name": "kitasan-black",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/kitasan-black.json"
+    },
+    {
+      "name": "manhattan-cafe",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/manhattan-cafe.json"
+    },
+    {
+      "name": "matikane-tannhauser",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/matikane-tannhauser.json"
+    },
+    {
+      "name": "matikanefukukitaru",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/matikanefukukitaru.json"
+    },
+    {
+      "name": "mayano-top-gun",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mayano-top-gun.json"
+    },
+    {
+      "name": "meisho-doto",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/meisho-doto.json"
+    },
+    {
+      "name": "mejiro-bright",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mejiro-bright.json"
+    },
+    {
+      "name": "mejiro-mcqueen",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mejiro-mcqueen.json"
+    },
+    {
+      "name": "mejiro-palmer",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mejiro-palmer.json"
+    },
+    {
+      "name": "mr-cb",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mr-cb.json"
+    },
+    {
+      "name": "narita-brian",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/narita-brian.json"
+    },
+    {
+      "name": "narita-taishin",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/narita-taishin.json"
+    },
+    {
+      "name": "narita-top-road",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/narita-top-road.json"
+    },
+    {
+      "name": "nice-nature",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/nice-nature.json"
+    },
+    {
+      "name": "orfevre",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/orfevre.json"
+    },
+    {
+      "name": "rice-shower",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/rice-shower.json"
+    },
+    {
+      "name": "sakura-laurel",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/sakura-laurel.json"
+    },
+    {
+      "name": "satono-diamond",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/satono-diamond.json"
+    },
+    {
+      "name": "seiun-sky",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/seiun-sky.json"
+    },
+    {
+      "name": "sounds-of-earth",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/sounds-of-earth.json"
+    },
+    {
+      "name": "special-week",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/special-week.json"
+    },
+    {
+      "name": "stay-gold",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/stay-gold.json"
+    },
+    {
+      "name": "super-creek",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/super-creek.json"
+    },
+    {
+      "name": "symboli-kris-s",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/symboli-kris-s.json"
+    },
+    {
+      "name": "symboli-rudolf",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/symboli-rudolf.json"
+    },
+    {
+      "name": "tm-opera-o",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/tm-opera-o.json"
+    },
+    {
+      "name": "tamamo-cross",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/tamamo-cross.json"
+    },
+    {
+      "name": "tap-dance-city",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/tap-dance-city.json"
+    },
+    {
+      "name": "win-variation",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/win-variation.json"
+    },
+    {
+      "name": "zenno-rob-roy",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/zenno-rob-roy.json"
+    }
+  ]
+}

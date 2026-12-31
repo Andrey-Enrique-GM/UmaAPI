@@ -1,0 +1,84 @@
+{
+  "name": "sprint",
+  "category": "distance",
+  "rank": "A",
+  "count": 19,
+  "umas": [
+    {
+      "name": "aston-machan",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/aston-machan.json"
+    },
+    {
+      "name": "bamboo-memory",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/bamboo-memory.json"
+    },
+    {
+      "name": "believe",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/believe.json"
+    },
+    {
+      "name": "biko-pegasus",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/biko-pegasus.json"
+    },
+    {
+      "name": "calstone-light-o",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/calstone-light-o.json"
+    },
+    {
+      "name": "curren-chan",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/curren-chan.json"
+    },
+    {
+      "name": "daiichi-ruby",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/daiichi-ruby.json"
+    },
+    {
+      "name": "durandal",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/durandal.json"
+    },
+    {
+      "name": "espoir-city",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/espoir-city.json"
+    },
+    {
+      "name": "gran-alegria",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gran-alegria.json"
+    },
+    {
+      "name": "haru-urara",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/haru-urara.json"
+    },
+    {
+      "name": "hishi-akebono",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/hishi-akebono.json"
+    },
+    {
+      "name": "ks-miracle",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/ks-miracle.json"
+    },
+    {
+      "name": "king-halo",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/king-halo.json"
+    },
+    {
+      "name": "nishino-flower",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/nishino-flower.json"
+    },
+    {
+      "name": "rhein-kraft",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/rhein-kraft.json"
+    },
+    {
+      "name": "sakura-bakushin-o",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/sakura-bakushin-o.json"
+    },
+    {
+      "name": "seeking-the-pearl",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/seeking-the-pearl.json"
+    },
+    {
+      "name": "taiki-shuttle",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/taiki-shuttle.json"
+    }
+  ]
+}

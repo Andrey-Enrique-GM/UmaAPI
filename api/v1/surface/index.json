@@ -1,0 +1,13 @@
+{
+  "count": 2,
+  "results": [
+    {
+      "name": "turf",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/surface/turf.json"
+    },
+    {
+      "name": "dirt",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/surface/dirt.json"
+    }
+  ]
+}

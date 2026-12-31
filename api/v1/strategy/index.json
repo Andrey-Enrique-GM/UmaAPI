@@ -1,0 +1,21 @@
+{
+  "count": 4,
+  "results": [
+    {
+      "name": "front",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/strategy/front.json"
+    },
+    {
+      "name": "pace",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/strategy/pace.json"
+    },
+    {
+      "name": "late",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/strategy/late.json"
+    },
+    {
+      "name": "end",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/strategy/end.json"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "name": "end",
+  "category": "strategy",
+  "rank": "A",
+  "count": 19,
+  "umas": [
+    {
+      "name": "admire-vega",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/admire-vega.json"
+    },
+    {
+      "name": "air-shakur",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/air-shakur.json"
+    },
+    {
+      "name": "buena-vista",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/buena-vista.json"
+    },
+    {
+      "name": "daiichi-ruby",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/daiichi-ruby.json"
+    },
+    {
+      "name": "dream-journey",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/dream-journey.json"
+    },
+    {
+      "name": "duramente",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/duramente.json"
+    },
+    {
+      "name": "durandal",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/durandal.json"
+    },
+    {
+      "name": "gold-ship",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gold-ship.json"
+    },
+    {
+      "name": "hishi-amazon",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/hishi-amazon.json"
+    },
+    {
+      "name": "inari-one",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/inari-one.json"
+    },
+    {
+      "name": "mejiro-bright",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mejiro-bright.json"
+    },
+    {
+      "name": "mr-cb",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/mr-cb.json"
+    },
+    {
+      "name": "narita-taishin",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/narita-taishin.json"
+    },
+    {
+      "name": "orfevre",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/orfevre.json"
+    },
+    {
+      "name": "rulership",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/rulership.json"
+    },
+    {
+      "name": "sweep-tosho",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/sweep-tosho.json"
+    },
+    {
+      "name": "tamamo-cross",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/tamamo-cross.json"
+    },
+    {
+      "name": "tanino-gimlet",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/tanino-gimlet.json"
+    },
+    {
+      "name": "win-variation",
+      "url": "https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/win-variation.json"
+    }
+  ]
+}

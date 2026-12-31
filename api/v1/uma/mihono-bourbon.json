@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/480c33efca85474aa5818d01a4b1e59c/mihonobourbon_list.png"
+  },
+  "rarity": 3,
+  "cv": "Ikumi Hasegawa",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "B",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "E",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 72,
+    "power": 92,
+    "guts": 102,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "G00 1st. F∞;",
+    "name_jp": "G00 1st.F∞;",
+    "effect": "If the user didn't have a late start, increase velocity when toward the front on the final straight. If the user had kept position toward the front, greatly increase velocity instead."
   }
 }

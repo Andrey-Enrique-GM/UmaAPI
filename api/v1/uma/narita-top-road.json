@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3f60d51fd01149148b6f7b59997632b2/naritatoproad_list.png"
+  },
+  "rarity": 3,
+  "cv": "Kanna Nakamura",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "B",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 101,
+    "power": 83,
+    "guts": 91,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Road to Glory",
+    "name_jp": "Road to Glory",
+    "effect": "If you were in a good position around the end of the Middle Leg, then with 400 m remaining in the race, your speed will greatly increase; it will increase tremendously if the race is Long and you're within 2.5 m from the lead"
   }
 }

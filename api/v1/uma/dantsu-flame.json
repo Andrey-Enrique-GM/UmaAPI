@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9367bd41586947ecb0d7d83e9a16e431/dantsuflame_list.png"
+  },
+  "rarity": 3,
+  "cv": "Haruna Fukushima",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "B",
+      "medium": "A",
+      "long": "D"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "B",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 90,
+    "stamina": 93,
+    "power": 82,
+    "guts": 95,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "My Flame Lights the Way",
+    "name_jp": "照らすのはわたしの焔",
+    "effect": "If you're in the first half of the pack (but not leading) halfway through the race, your speed will increase; the effect is stronger in Medium races"
   }
 }

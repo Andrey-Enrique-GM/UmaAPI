@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/9b3c204c205f4e76ae1c31f3db2e9646/airmessiah_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuuna Nemoto",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "B",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 91,
+    "stamina": 88,
+    "power": 89,
+    "guts": 89,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "0%",
+    "wit": "15%"
+  },
+  "unique_skill": {
+    "name_en": "Traced Bloodline, Budding Future",
+    "name_jp": "辿る血脈、芽吹く未来",
+    "effect": "If you're in the middle of the pack halfway through the race, your speed will slightly increase; the effect is stronger if you're running uphill"
   }
 }

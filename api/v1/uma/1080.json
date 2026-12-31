@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a3bed0aee9c04959a8086d09c8409b66/transcend_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yui Tsukada",
+  "aptitudes": {
+    "surface": {
+      "turf": "F",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "B",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 86,
+    "power": 83,
+    "guts": 87,
+    "wit": 98
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Info: Acquired",
+    "name_jp": "Info: Acquired",
+    "effect": "If you stayed in the top 20% for the entire first half of the race, and one of your opponents uses an acceleration skill, your speed will slightly increase; in dirt races on big racetracks (non-NAR), you will also get a speed boost"
   }
 }

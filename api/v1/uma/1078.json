@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e62bd533503649a785c537401292f159/yamaninzephyr_list.png"
+  },
+  "rarity": 3,
+  "cv": "Riona Imaizumi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "D"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "C",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 97,
+    "stamina": 83,
+    "power": 81,
+    "guts": 97,
+    "wit": 92
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Sunny Breeze",
+    "name_jp": "風光る",
+    "effect": "Very slightly increase acceleration continuously for a long duration when toward the front on the latter half of the final corner after biding time in the race's first half. Effect increases if 2nd."
   }
 }

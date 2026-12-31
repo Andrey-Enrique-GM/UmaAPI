@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5d243633c0ef415bb48702d0c8531308/sweeptosho_list.png"
+  },
+  "rarity": 3,
+  "cv": "Shiori Sugiura",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "A",
+      "medium": "A",
+      "long": "D"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "G",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 101,
+    "stamina": 85,
+    "power": 110,
+    "guts": 65,
+    "wit": 89
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Victory belongs to me—Strelitzia! ☆",
+    "name_jp": "いただき☆ストレリチア！",
+    "effect": "If positioned toward the back and racing calmly until the start of the final corner, when there are 300m remaining, cast a magic spell to increase velocity continuously."
   }
 }

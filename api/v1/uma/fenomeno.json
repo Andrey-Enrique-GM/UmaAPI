@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d2d0f8f360cb46109a7acae5ce630be9/fenomeno_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuriko Hibi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "G",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "E",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 75,
+    "stamina": 116,
+    "power": 75,
+    "guts": 99,
+    "wit": 85
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Target Acquired! Serving Justice!",
+    "name_jp": "対象捕捉！正義遂行！",
+    "effect": "If you're in the middle of the pack on any straight during the second half of the race, your speed will increase; the effect is stronger in Long races"
   }
 }

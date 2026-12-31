@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c15373cabd854df7ae8c16be37c28db8/winvariation_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hika Tsukishiro",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "E",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 85,
+    "stamina": 100,
+    "power": 94,
+    "guts": 90,
+    "wit": 81
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Allegro of Valor",
+    "name_jp": "鋭気のアレグロ",
+    "effect": "If you overtake someone during the Middle Leg or later, then on the Last Straight, your speed will increase; (Chaser only) if you overtake at least three times, your speed will increase tremendously instead"
   }
 }

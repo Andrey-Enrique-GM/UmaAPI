@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/a4ed11cb612f4cc1ad6ea3c167c9ac85/tosenjordan_list.png"
+  },
+  "rarity": 3,
+  "cv": "Eri Suzuki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "F",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "B",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 89,
+    "stamina": 98,
+    "power": 75,
+    "guts": 101,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Pop & Polish",
+    "name_jp": "YEAH☆VIVID TIME!",
+    "effect": "Get pumped and increase velocity when pressured or trying to pass another runner toward the front on the final straight."
   }
 }

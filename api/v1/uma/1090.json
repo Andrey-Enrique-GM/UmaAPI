@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/427bf6bd17d844b383e332e2db60e782/verxina_list.png"
+  },
+  "rarity": 3,
+  "cv": "Kaya Okuno",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "E",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 85,
+    "power": 86,
+    "guts": 100,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "15%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Queen's Rebirth",
+    "name_jp": "Queen's Rebirth",
+    "effect": "Turf・If you're in the first half of the pack on any corner during the first half of the race, your speed will increase; (Mile/Medium only) then, if someone is trying to overtake you during the Last Straight, you will get a speed boost"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6f5207cad44044c5a5b7ebffda2d80e7/bamboomemory_list.png"
+  },
+  "rarity": 3,
+  "cv": "Kotomi Aihara",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "D"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "C",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "E",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 98,
+    "stamina": 74,
+    "power": 104,
+    "guts": 92,
+    "wit": 82
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Red-Hot Discipline!",
+    "name_jp": "熱血！！風紀アタック",
+    "effect": "Very slightly increase acceleration for a brief duration when closing in from the back on the final corner or later late-race. Effect and duration increase when passing another runner (up to 3 times)."
   }
 }

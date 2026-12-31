@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/abbfc5bb547f4d03a886e10f1072d603/lovesonlyyou_list.png"
+  },
+  "rarity": 3,
+  "cv": "Miyu Kubota",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 88,
+    "stamina": 82,
+    "power": 103,
+    "guts": 80,
+    "wit": 97
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Circulating Love♡",
+    "name_jp": "Circulating Love♡",
+    "effect": "Betweener・Turf・At a random point during the second half of the Middle Leg, your speed will slightly increase; in Medium races, the effect is up to 3 times stronger based on how much love you got from your fans"
   }
 }

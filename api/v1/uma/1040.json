@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/096e7b2787ea40c9882f5a797d545d23/goldcity_list.png"
+  },
+  "rarity": 3,
+  "cv": "Saki Kosaka",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "D"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "A",
+      "medium": "B",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 89,
+    "stamina": 92,
+    "power": 94,
+    "guts": 92,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "KEEP IT REAL.",
+    "name_jp": "KEEP IT REAL.",
+    "effect": "Moderately increase acceleration continuously with a captivating performance when starting to make a move from midpack in the second half of the race."
   }
 }

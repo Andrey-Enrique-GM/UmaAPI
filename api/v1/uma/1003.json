@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cadcd418eba148898a2621f878da87ea/tokaiteio_list.png"
+  },
+  "rarity": 3,
+  "cv": "Machico",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "E",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "C",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 90,
+    "stamina": 89,
+    "power": 83,
+    "guts": 92,
+    "wit": 96
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Sky-High Teio Step",
+    "name_jp": "究極テイオーステップ",
+    "effect": "When closing the gap to runners ahead late-race, greatly increase velocity with flashy footwork on the final straight."
   }
 }

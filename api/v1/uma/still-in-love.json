@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ce53c7d0280049c3b9f474955ef9e51b/stillinlove_list.png"
+  },
+  "rarity": 3,
+  "cv": "Saki Miyashita",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 91,
+    "stamina": 89,
+    "power": 97,
+    "guts": 90,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Scarlet Lily's Elation",
+    "name_jp": "スカーレットリリィの高揚",
+    "effect": "If you're in the middle of the pack with 300m remaining, your speed will greatly increase; (Medium only) or, if you've activated the Impulse skill, then during a Final Leg corner, your acceleration will increase"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/54e5614a3eac44e6a0e8b4f4a2e3ed4d/mejiropalmer_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuri Noguchi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "F",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "E",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 103,
+    "power": 76,
+    "guts": 91,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Keep Pushing Ahead",
+    "name_jp": "ぶっちぎりロード",
+    "effect": "If positioned toward the front from the start of the race until the second half of the race, good vibes recover endurance and moderately increase velocity steadily."
   }
 }

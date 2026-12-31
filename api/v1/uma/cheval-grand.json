@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5cf740ed13c64829a4f7b73487d180ff/chevalgrand_list.png"
+  },
+  "rarity": 3,
+  "cv": "Natsuyoshi Yuuko",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "G",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "B",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 87,
+    "stamina": 104,
+    "power": 81,
+    "guts": 90,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Celeste Oath",
+    "name_jp": "Celeste Oath",
+    "effect": "Around the middle of the race, if you're near the front but not leading, your speed will increase and your stamina will slightly recover; bonus stamina recovery in races of at least 2400 m"
   }
 }

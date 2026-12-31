@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/54adb7d4190642e4a9d29b6e8da8ddf8/durandal_list.png"
+  },
+  "rarity": 3,
+  "cv": "Kana Nogi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "F",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "G",
+      "late": "C",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 98,
+    "stamina": 76,
+    "power": 105,
+    "guts": 84,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Lame de Vent",
+    "name_jp": "Lame de vent",
+    "effect": "If you overtook someone during the Final Corner, then during the Last Spurt, your speed will increase; if it's a Short or Mile race and you're in the middle of the pack, it will increase greatly"
   }
 }

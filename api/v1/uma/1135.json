@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/1ae64df3a200487b88facc86e7ffd103/staygold_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "G",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 94,
+    "stamina": 86,
+    "power": 89,
+    "guts": 94,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "In Search of Gold",
+    "name_jp": "黄金を訪ねて",
+    "effect": "Betweener/Chaser・In the second half of the race, your speed will slightly increase; (2000+ m races only) then, when you start a last spurt, your acceleration will increase"
   }
 }

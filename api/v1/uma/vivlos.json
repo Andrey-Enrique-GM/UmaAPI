@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/88bb264a970c4551b5fae492cd0518a1/vivlos_list.png"
+  },
+  "rarity": 3,
+  "cv": "Ayasa Itou",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "D",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 98,
+    "stamina": 84,
+    "power": 101,
+    "guts": 81,
+    "wit": 86
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Deluxe☆Fountain",
+    "name_jp": "デラックス☆ファウンテン",
+    "effect": "If you entered the Final Straight in the middle of the pack, then when there's 300 m remaining in the race, your speed will increase; it will increase greatly if you didn't panic (kakari) during the race"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/778cde50d585476dbb7aa01d9e2ba248/bikopegasus_list.png"
+  },
+  "rarity": 2,
+  "cv": "Aimi Tanaka",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "E"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "E",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 105,
+    "stamina": 56,
+    "power": 105,
+    "guts": 84,
+    "wit": 75
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Pegasus Full Power!",
+    "name_jp": "ペガサスフルパワー！",
+    "effect": "If you overtook someone in the back of the pack during the second half of the race, then when there's less than 150 m remaining and you're near the front of the pack, your speed will increase"
   }
 }

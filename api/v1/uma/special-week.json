@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2e5d34d593f5460caf8045671798d4e4/specialweek_list.png"
+  },
+  "rarity": 3,
+  "cv": "Azumi Waki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 83,
+    "stamina": 88,
+    "power": 98,
+    "guts": 90,
+    "wit": 91
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Shooting Star",
+    "name_jp": "シューティングスター",
+    "effect": "Ride the momentum to surge ahead and very slightly increase acceleration after passing another runner toward the front late-race."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2072a3ff37c343e9a0669eee3894b6fa/copanorickey_list.png"
+  },
+  "rarity": 3,
+  "cv": "Konomi Inagaki",
+  "aptitudes": {
+    "surface": {
+      "turf": "F",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "C",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 87,
+    "power": 93,
+    "guts": 87,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "Luck Runs My Way",
+    "name_jp": "理運開かりて翔る",
+    "effect": "Moderately increase velocity sometime upon approaching late-race, then increase velocity and acceleration based on how many passive skills the skill user has in effect."
   }
 }

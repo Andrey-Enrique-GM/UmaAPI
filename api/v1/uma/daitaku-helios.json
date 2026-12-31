@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/decc332003964b6db79967dda717fee6/daitakuhelios_list.png"
+  },
+  "rarity": 3,
+  "cv": "Aya Yamane",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "B",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 100,
+    "stamina": 89,
+    "power": 97,
+    "guts": 87,
+    "wit": 77
+  },
+  "growth_rates": {
+    "speed": "15%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Hands in the Air Like Ya Don't Care!",
+    "name_jp": "アゲてアゲてぷちょへんざ！",
+    "effect": "Moderately crank the velocity when vibing toward the front sometime upon approaching late-race. If it's like a sprint or mile race or smth, moderately crank the velocity CONTINUOUSLY!"
   }
 }

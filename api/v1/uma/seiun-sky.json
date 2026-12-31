@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/97e45e2926de43e79c55295a7378c2d4/seiunsky_list.png"
+  },
+  "rarity": 3,
+  "cv": "Akari Kitou",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "B",
+      "late": "D",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 98,
+    "stamina": 98,
+    "power": 88,
+    "guts": 83,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "Angling and Scheming",
+    "name_jp": "アングリング×スキーミング",
+    "effect": "Increase acceleration at an opportune moment when in the lead on a corner late-race."
   }
 }

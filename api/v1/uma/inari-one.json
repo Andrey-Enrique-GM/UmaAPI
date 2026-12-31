@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3f76404022de4285b5af8e9bb1a5648f/inarione_list.png"
+  },
+  "rarity": 3,
+  "cv": "Haruno Inoue",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "B",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "B",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 88,
+    "stamina": 100,
+    "power": 109,
+    "guts": 74,
+    "wit": 79
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Now We're Cruisin'!",
+    "name_jp": "快走かな、快走かな！",
+    "effect": "When competing for the lead if positioned in the midpack or further for the first half of the race, show off some Edo spirit and greatly increase velocity."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/15937c6439c2407c845b8fe8bc9e1819/tapdancecity_list.png"
+  },
+  "rarity": 3,
+  "cv": "Minami Shinoda",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "B",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 100,
+    "stamina": 88,
+    "power": 88,
+    "guts": 95,
+    "wit": 79
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Billions of Stars",
+    "name_jp": "Billions of stars",
+    "effect": "If you're in the lead during the final straight, your speed will slightly increase (special scaling under investigation)"
   }
 }

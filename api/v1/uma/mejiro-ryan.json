@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/48ba7bf78f364f819e141d8e54594a8e/mejiroryan_list.png"
+  },
+  "rarity": 1,
+  "cv": "Afumi Hashi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "C",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 87,
+    "stamina": 66,
+    "power": 95,
+    "guts": 71,
+    "wit": 81
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Feel the Burn!",
+    "name_jp": "燃えろ筋肉！",
+    "effect": "Moderately increase acceleration in an attempt to move up on a corner late-race."
   }
 }

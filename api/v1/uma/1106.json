@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/13f8dd98962c42d6b33644fe5f59595d/hishimiracle_list.png"
+  },
+  "rarity": 3,
+  "cv": "Sakura Kasuga",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "G",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "C",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 90,
+    "stamina": 95,
+    "power": 92,
+    "guts": 87,
+    "wit": 86
+  },
+  "growth_rates": {
+    "speed": "7%",
+    "stamina": "8%",
+    "power": "7%",
+    "guts": "8%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Bang! Miracle Shot ☆",
+    "name_jp": "Bang☆ミラクるわせ！",
+    "effect": "Moderately increase velocity continuously when in midpack on the latter half of the final corner. If unfavored and the race is long, greatly increase velocity continuously instead."
   }
 }

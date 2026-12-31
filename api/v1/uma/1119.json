@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ec1f7674eb34eafb8bc4cec6e8ab343/dreamjourney_list.png"
+  },
+  "rarity": 3,
+  "cv": "Mayu Yoshioka",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "G",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 86,
+    "stamina": 94,
+    "power": 102,
+    "guts": 72,
+    "wit": 96
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "«Bon Voyage»",
+    "name_jp": "『それでは、よき旅を』",
+    "effect": "If you're in the back of the pack 2/3 through the race, your will get a speed boost; then, if it's a Medium or Long distance race in Nakayama or Hanshin and you're on any straight, you will get a great speed boost"
   }
 }

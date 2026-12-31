@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6b560061c3234a36be1640bc6c67e00d/agnesdigital_list.png"
+  },
+  "rarity": 3,
+  "cv": "Minori Suzuki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 85,
+    "stamina": 91,
+    "power": 83,
+    "guts": 100,
+    "wit": 91
+  },
+  "growth_rates": {
+    "speed": "8%",
+    "stamina": "8%",
+    "power": "7%",
+    "guts": "0%",
+    "wit": "7%"
+  },
+  "unique_skill": {
+    "name_en": "OMG! (ﾟ∀ﾟ)  The Final Sprint! ☆",
+    "name_jp": "尊み☆ﾗｽﾄｽﾊﾟ—(ﾟ∀ﾟ)—ﾄ!",
+    "effect": "Increase velocity and navigation with the pure euphoria of being within breathing distance of precious waifus after passing another runner 2 times late-race."
   }
 }

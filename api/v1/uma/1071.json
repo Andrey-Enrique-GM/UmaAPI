@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5882fc435fab47278954eb9cd756f7a2/mejiroardan_list.png"
+  },
+  "rarity": 3,
+  "cv": "Saya Aizawa",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "B",
+      "medium": "A",
+      "long": "D"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "D",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 89,
+    "power": 89,
+    "guts": 80,
+    "wit": 100
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "A Lifelong Dream, A Moment's Flight",
+    "name_jp": "一期の夢、刹那の飛翔",
+    "effect": "Seize the moment when close to the runner behind on the final straight, slightly consuming endurance to greatly increase velocity for a moderate duration."
   }
 }

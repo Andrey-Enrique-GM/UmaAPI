@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0095545db55e4030b50f0e58604e0520/oguricap_list.png"
+  },
+  "rarity": 3,
+  "cv": "Tomoyo Takayanagi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "B"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "A",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 101,
+    "stamina": 66,
+    "power": 106,
+    "guts": 84,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Triumphant Pulse",
+    "name_jp": "勝利の鼓動",
+    "effect": "Greatly increase ability to break out of the pack by opening up a path when positioned toward the front with 200m remaining."
   }
 }

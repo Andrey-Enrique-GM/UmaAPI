@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5720bd42899f47499c079d5cc2458e50/nakayamafesta_list.png"
+  },
+  "rarity": 3,
+  "cv": "Shino Shimoji",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 97,
+    "stamina": 92,
+    "power": 99,
+    "guts": 75,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Laugh at the Odds",
+    "name_jp": "剣ヶ峰より、狂気に嗤え",
+    "effect": "Increase velocity when well-positioned with 400m or less remaining after trying to pass another runner on the final corner or later. If unfavored, greatly increase velocity instead."
   }
 }

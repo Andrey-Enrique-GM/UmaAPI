@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ae751ce6dfd4cf08b6dc81b6e0526ab/seekingthepearl_list.png"
+  },
+  "rarity": 3,
+  "cv": "Ayaka Fukuhara",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "E",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 65,
+    "power": 104,
+    "guts": 93,
+    "wit": 89
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "I'm Possible!",
+    "name_jp": "『I'm possible』",
+    "effect": "Increase velocity when positioned 2nd or later within 4 lengths of the lead with 200m remaining. If within 2 lengths, increase velocity greatly instead."
   }
 }

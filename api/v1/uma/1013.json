@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b54190968d3644ecb42a708d0f6a084c/mejiromcqueen_list.png"
+  },
+  "rarity": 3,
+  "cv": "Saori Oonishi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "E"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "F",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "B",
+      "pace": "A",
+      "late": "D",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 71,
+    "stamina": 111,
+    "power": 71,
+    "guts": 103,
+    "wit": 94
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "The Duty of Dignity Calls",
+    "name_jp": "貴顕の使命を果たすべく",
+    "effect": "Increase velocity with determination to keep the lead when positioned toward the front on the final corner. If in a long-distance race and still going strong, increase velocity greatly instead."
   }
 }

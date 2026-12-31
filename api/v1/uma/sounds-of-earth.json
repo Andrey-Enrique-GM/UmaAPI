@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b17330e872874656976f15d93b424a76/soundsofearth_list.png"
+  },
+  "rarity": 3,
+  "cv": "MAKIKO",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "F",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 86,
+    "stamina": 92,
+    "power": 95,
+    "guts": 84,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Vivace Volare",
+    "name_jp": "ヴィヴァーチェ・ヴォラーレ",
+    "effect": "If another girl has been right behind you or in front of you for at least 3 seconds during the first half of the race, your stamina will slightly recover; then, around halfway through the race, if you're on a straight, your speed will greatly increase"
   }
 }

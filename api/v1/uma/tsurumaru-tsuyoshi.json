@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/549338befba74a278b03f1fb9e2d1e50/tsurumarutsuyoshi_list.png"
+  },
+  "rarity": 2,
+  "cv": "Yoshino Aoyama",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "D",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 90,
+    "stamina": 89,
+    "power": 70,
+    "guts": 97,
+    "wit": 79
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Steel Your Heart, Tsuyoshi!",
+    "name_jp": "心、強し！",
+    "effect": "If you've overtaken someone during the Final Leg, then on the Final Straight, your speed will slightly increase"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/950f5f8d81df4d9b97a9cc2361b632be/northflight_list.png"
+  },
+  "rarity": 3,
+  "cv": "Maria Sashide",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "A",
+      "medium": "B",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "D",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 97,
+    "stamina": 76,
+    "power": 93,
+    "guts": 94,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Shining Runway",
+    "name_jp": "Shining Runway",
+    "effect": "If you're in a good position (but not leading) during the Final Corner, your speed will increase; bonus duration in Mile races"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bbd93a3db4c54416bb3f7792689d106b/currenchan_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuu Sasahara",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "D",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "B",
+      "pace": "A",
+      "late": "E",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 97,
+    "stamina": 58,
+    "power": 107,
+    "guts": 91,
+    "wit": 97
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "#LookatCurren",
+    "name_jp": "#LookatCurren",
+    "effect": "Gain momentum and begin to advance when passing another runner while well-positioned around halfway through the race."
   }
 }

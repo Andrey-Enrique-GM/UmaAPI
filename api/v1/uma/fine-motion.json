@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6bd53dfa4a6a49dc8478e225943ee0e3/finemotion_list.png"
+  },
+  "rarity": 3,
+  "cv": "Chinami Hashimoto",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "E",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 84,
+    "power": 95,
+    "guts": 88,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "0%",
+    "wit": "15%"
+  },
+  "unique_skill": {
+    "name_en": "Fairy Tale",
+    "name_jp": "Fairy tale",
+    "effect": "Increase velocity with the excitement of running when engaged in a challenge while well-positioned in the second half of the race."
   }
 }

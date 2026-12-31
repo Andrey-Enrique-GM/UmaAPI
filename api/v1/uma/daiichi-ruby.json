@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4899801222cd459488b99fb94f716e65/daiichiruby_list.png"
+  },
+  "rarity": 3,
+  "cv": "Karin Isobe",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "C",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "B",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 67,
+    "power": 108,
+    "guts": 83,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Ever Supreme",
+    "name_jp": "至上であれ",
+    "effect": "If the skill user ran calmly, moderately surge ahead and very slightly intimidate the first 4 runners when positioned toward the back at the start of late-race."
   }
 }

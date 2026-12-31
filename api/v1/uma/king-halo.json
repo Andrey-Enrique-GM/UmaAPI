@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb01acda524d4f28b38d4d699fbaa47e/kinghalo_list.png"
+  },
+  "rarity": 1,
+  "cv": "Iori Saeki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "B",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 87,
+    "stamina": 60,
+    "power": 93,
+    "guts": 73,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Call Me King",
+    "name_jp": "Call me KING",
+    "effect": "Increase velocity in a true display of skill with 200m remaining after racing calmly."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6c6e4c6387bc40fd9a3f63e2b414f62a/espoircity_list.png"
+  },
+  "rarity": 3,
+  "cv": "Asaka",
+  "aptitudes": {
+    "surface": {
+      "turf": "E",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "B",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 79,
+    "power": 94,
+    "guts": 95,
+    "wit": 89
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Punkish Bite",
+    "name_jp": "Punkish Bite",
+    "effect": "Runner/Leader・During any Final Leg corner, you will get a speed boost; in Dirt races, your acceleration will also slightly increase"
   }
 }

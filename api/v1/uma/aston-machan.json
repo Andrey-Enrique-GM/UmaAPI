@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0ca3971ec9fd4a998cef1328f23ba730/astonmachan_list.png"
+  },
+  "rarity": 3,
+  "cv": "Honoka Inoue",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 73,
+    "power": 97,
+    "guts": 98,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Silent Letter",
+    "name_jp": "Silent letter",
+    "effect": "Increase ability to break out of the pack with a strong desire to linger in fans' hearts when pressured toward the front with 400m or less remaining."
   }
 }

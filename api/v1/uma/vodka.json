@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8ac7b341d0d94da092a76dbb568581d6/vodka_list.png"
+  },
+  "rarity": 2,
+  "cv": "Ayaka Oohashi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "B",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 61,
+    "power": 105,
+    "guts": 75,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Xceleration",
+    "name_jp": "アクセルX",
+    "effect": "Become stronger at challenging rivals and moderately increase velocity when positioned toward the front with 200m or less remaining."
   }
 }

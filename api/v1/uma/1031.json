@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/aa6edad3e72244a08b0299e5435f35b8/inesfujin_list.png"
+  },
+  "rarity": 3,
+  "cv": "Rika Nagae",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "C",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 100,
+    "stamina": 96,
+    "power": 72,
+    "guts": 98,
+    "wit": 84
+  },
+  "growth_rates": {
+    "speed": "15%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "15%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "All Charged! It's Go Time!",
+    "name_jp": "チャージ完了！全速前進！",
+    "effect": "Moderately increase velocity when positioned toward the front with about 300m remaining. If coming out of an uphill, greatly increase velocity instead."
   }
 }

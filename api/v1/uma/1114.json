@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7f12ea9d50b44a4a9e0b8956eb1fd223/buenavista_list.png"
+  },
+  "rarity": 3,
+  "cv": "Fuuka Izumi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 98,
+    "stamina": 79,
+    "power": 100,
+    "guts": 81,
+    "wit": 92
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "To Our Vista",
+    "name_jp": "To Our Vista",
+    "effect": "If you're not in the front halfway through the race, you will get a speed boost; the boost will be greater in Mile and Medium races"
   }
 }

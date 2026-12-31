@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/35293ceb39e54f9c8ebfb4407dc4eb48/mejirodober_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hikari Kubota",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "B",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 85,
+    "power": 97,
+    "guts": 75,
+    "wit": 97
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "Moving Past, and Beyond",
+    "name_jp": "彼方、その先へ…",
+    "effect": "Having run the race calmly, increase acceleration with hardened determination when making a move mid-race, or on a crucial corner late-race whilst in midpack."
   }
 }

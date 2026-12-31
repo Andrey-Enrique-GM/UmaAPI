@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/caaeb3fdb43a4056943b2849e43402fb/maruzensky_list.png"
+  },
+  "rarity": 3,
+  "cv": "Lynn",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "D"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "B",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "E",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 68,
+    "power": 86,
+    "guts": 100,
+    "wit": 100
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "Red Shift/LP1211-M",
+    "name_jp": "紅焔ギア/LP1211-M",
+    "effect": "Increase acceleration by shifting gears when positioned toward the front on the final corner or later."
   }
 }

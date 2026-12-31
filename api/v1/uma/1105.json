@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/10f27dc4dfd0425d9dab1b46d6d50690/neouniverse_list.png"
+  },
+  "rarity": 3,
+  "cv": "Haruka Shiraishi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "B",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 83,
+    "power": 92,
+    "guts": 79,
+    "wit": 104
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "30%"
+  },
+  "unique_skill": {
+    "name_en": "Ad Astra",
+    "name_jp": "アド・アストラ",
+    "effect": "Increase velocity when in midpack around halfway through the race. If the race is medium and at least 7 skills have activated, greatly increase velocity instead."
   }
 }

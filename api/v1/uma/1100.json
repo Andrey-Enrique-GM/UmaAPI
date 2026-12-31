@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0035d494d1d447a5b09f103ae0983b80/wonderacute_list.png"
+  },
+  "rarity": 3,
+  "cv": "Kanoko Sudo",
+  "aptitudes": {
+    "surface": {
+      "turf": "G",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "C",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 84,
+    "stamina": 82,
+    "power": 84,
+    "guts": 101,
+    "wit": 99
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "15%",
+    "wit": "15%"
+  },
+  "unique_skill": {
+    "name_en": "Never Say Never",
+    "name_jp": "Never Say Never",
+    "effect": "Moderately increase velocity when positioned toward the front with 300m remaining. If it's a dirt race and the skill user is close to the lead, also moderately surge ahead."
   }
 }

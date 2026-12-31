@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/749b7b5716904f79bb16749de4bdaff6/satonocrown_list.png"
+  },
+  "rarity": 3,
+  "cv": "Sayumi Suzushiro",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 94,
+    "stamina": 84,
+    "power": 106,
+    "guts": 83,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "15%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Reversal Illusion",
+    "name_jp": "Reversal Illusion",
+    "effect": "If you were in the middle of the pack during the Final Corner, then with 400 m remaining the in race, your speed will increase; bonus speed if the race is Medium distance and you overtook someone during the Middle Leg"
   }
 }

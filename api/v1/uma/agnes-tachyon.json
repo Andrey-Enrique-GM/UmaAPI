@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/0b6e09c2dbdb4cacb16c87571f3b257b/agnestachyon_list.png"
+  },
+  "rarity": 1,
+  "cv": "Sumire Uesaka",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "D",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "B",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 82,
+    "stamina": 76,
+    "power": 76,
+    "guts": 79,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Introduction to Physiology",
+    "name_jp": "introduction：My body",
+    "effect": "Moderately recover endurance and slightly increase velocity for a moderate duration when sitting off the pace on a corner in the second half of the race."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/81d3c0e88c144e8f9fa328f581ade44f/royceandroyce_list.png"
+  },
+  "rarity": 2,
+  "cv": "Rui Tanabe",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 88,
+    "stamina": 84,
+    "power": 76,
+    "guts": 84,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "Showcase Time!",
+    "name_jp": "アピール宣言！",
+    "effect": "If you're in the first half of the pack during the Middle Leg and you're being blocked from the side, your speed will increase"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/84bea2aa55464ce1814700575202f21a/sakurabakushino_list.png"
+  },
+  "rarity": 1,
+  "cv": "Sachika Misawa",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 87,
+    "stamina": 54,
+    "power": 93,
+    "guts": 85,
+    "wit": 81
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Class Rep + Speed = Bakushin",
+    "name_jp": "学級委員長+速さ＝バクシン",
+    "effect": "Moderately increase velocity with BAKUSHIN power when engaged in a challenge toward the front in the second half of the race."
   }
 }

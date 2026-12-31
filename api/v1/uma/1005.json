@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ce7748228f1944deab2d263f2f527638/fujikiseki_list.png"
+  },
+  "rarity": 3,
+  "cv": "Eriko Matsui",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "B",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "C",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 88,
+    "power": 97,
+    "guts": 82,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Lights of Vaudeville",
+    "name_jp": "煌星のヴォードヴィル",
+    "effect": "When just breaking out of the pack toward the front late-race, dazzle everyone and greatly increase velocity with 300m remaining."
   }
 }

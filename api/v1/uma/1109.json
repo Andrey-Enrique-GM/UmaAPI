@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cfd166d87db64907b4ffd176f50af1cd/rheinkraft_list.png"
+  },
+  "rarity": 3,
+  "cv": "Nanae Kojima",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "B",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "C",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 86,
+    "power": 92,
+    "guts": 93,
+    "wit": 86
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "15%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Connecting Dreams With the Future",
+    "name_jp": "繋ぐ・繋がる×夢・未来",
+    "effect": "If you're in the middle of the pack on any corner during the first half of the race, your speed will slightly increase; bonus duration in Short and Mile races"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5a779ba26d434e409062c6ac89e7db2d/biwahayahide_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yui Kondou",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "B",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 85,
+    "stamina": 93,
+    "power": 82,
+    "guts": 93,
+    "wit": 97
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "20%"
+  },
+  "unique_skill": {
+    "name_en": "∴win Q.E.D.",
+    "name_jp": "∴win Q.E.D.",
+    "effect": "Increase velocity when positioned toward the front on the final corner or later late-race. If the skill user ran calmly, formulate the perfect plan and increase velocity greatly instead."
   }
 }

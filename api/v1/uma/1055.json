@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b3af712d8ccf4c4094de92e2aaffc3c4/marveloussunday_list.png"
+  },
+  "rarity": 3,
+  "cv": "Marie Miyake",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 94,
+    "stamina": 82,
+    "power": 99,
+    "guts": 76,
+    "wit": 99
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "0%",
+    "wit": "15%"
+  },
+  "unique_skill": {
+    "name_en": "Magical☆Marvelous★World",
+    "name_jp": "万彩☆マーベラス★世界",
+    "effect": "Increase velocity when close to another runner midpack around halfway through the race. Increase this skill's effectiveness if at least 4 runners are in view."
   }
 }

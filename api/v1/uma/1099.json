@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/f53900276c384a5884e81476465bcbe0/hokkotarumae_list.png"
+  },
+  "rarity": 3,
+  "cv": "Sayaka Kikuchi",
+  "aptitudes": {
+    "surface": {
+      "turf": "G",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "B",
+      "pace": "A",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 95,
+    "stamina": 95,
+    "power": 78,
+    "guts": 85,
+    "wit": 97
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Shine On, Tomakomai! ☆",
+    "name_jp": "かがやけ☆とまこまい",
+    "effect": "Slightly increase acceleration when well-positioned in the last spurt after engaging in a challenge on a mid-race corner in a dirt race. Effect increases if still going strong."
   }
 }

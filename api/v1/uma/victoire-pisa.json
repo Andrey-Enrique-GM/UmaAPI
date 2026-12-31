@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/74830f0fde314abca6ff711118afbdfb/victoirepisa_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 100,
+    "stamina": 80,
+    "power": 100,
+    "guts": 80,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Ring-a-Link",
+    "name_jp": "Ring-a-Link",
+    "effect": "Betweener・If you were in the second half of the pack at the start of the Middle Leg, then at a random point during the second half of the Middle Leg, you will get a speed boost; (Medium only) then, if you're in the first half of the pack when entering the Final Straight, you will get another slight speed boost"
   }
 }

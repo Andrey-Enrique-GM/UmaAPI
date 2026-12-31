@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c3c0c457704a447c9061d1631588f2c8/gentildonna_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuu Serizawa",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 83,
+    "power": 95,
+    "guts": 91,
+    "wit": 82
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Rose Conquest",
+    "name_jp": "烈華の洗礼",
+    "effect": "If you're in the first half of the pack on any corner during the first half of the race, your speed will slightly increase; then, if you're near the front during the Last Straight, your speed will greatly increase"
   }
 }

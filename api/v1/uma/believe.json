@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/142f6ac947e7444bb5235b1e17c8c5b7/believe_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "D",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "D",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 103,
+    "stamina": 64,
+    "power": 99,
+    "guts": 92,
+    "wit": 92
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Because I Believe",
+    "name_jp": "念い、信ずればこそ",
+    "effect": "Leader・if you're in the first half of the pack 2/3 through the race, you will get a slight speed boost; in Short races, the effect lasts until the end of the race"
   }
 }

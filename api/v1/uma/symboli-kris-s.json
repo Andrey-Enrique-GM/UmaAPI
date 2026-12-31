@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/cf2cb0069c144ff4ace3ba7f0c04b120/symbolikriss_list.png"
+  },
+  "rarity": 3,
+  "cv": "Meiku Harukawa",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 85,
+    "stamina": 95,
+    "power": 102,
+    "guts": 84,
+    "wit": 84
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "15%",
+    "power": "15%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Mission: Triumph",
+    "name_jp": "Mission: Triumph",
+    "effect": "Increase velocity when positioned midpack on a straight around halfway through the race or later. If it's downhill, increase velocity continuously."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5a9f49152d614451a8ee0957fe3a28d1/epiphaneia_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "B",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 90,
+    "power": 94,
+    "guts": 93,
+    "wit": 81
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Shine! Burst! Supernova!",
+    "name_jp": "光れ！弾けろ！超新星爆発！",
+    "effect": "Runner/Leader・In the second half of the race, your speed will slightly increase; (2000+ m races only) then, when you start a last spurt, your acceleration will increase"
   }
 }

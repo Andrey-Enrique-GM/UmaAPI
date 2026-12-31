@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/caa3ad8e1507499ab727e27bd353f59c/yaenomuteki_list.png"
+  },
+  "rarity": 3,
+  "cv": "Ayumi Hinohara",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "E"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 81,
+    "power": 97,
+    "guts": 97,
+    "wit": 83
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Peerless Dance of Flowering Flames",
+    "name_jp": "烈火繚乱、無敵之舞",
+    "effect": "If the user passes another runner on the final corner or later, increase velocity with fiery fighting spirit when in the front part of the pack with 300m or less remaining."
   }
 }

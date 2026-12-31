@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5dcb22f3b1ad45778c9ecb4d44d4213f/yukinobijin_list.png"
+  },
+  "rarity": 3,
+  "cv": "Nozomi Yamamoto",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "B"
+    },
+    "distance": {
+      "sprint": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 95,
+    "stamina": 86,
+    "power": 83,
+    "guts": 95,
+    "wit": 91
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Snow Bright, Snow Flight",
+    "name_jp": "ゆきあかり、おいかけて",
+    "effect": "With 300m or less remaining, increase velocity when leading or positioned toward the front close to the lead runner."
   }
 }

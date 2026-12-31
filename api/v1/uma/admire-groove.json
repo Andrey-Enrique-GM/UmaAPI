@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/1b6233c9460c45be81a034dd53ffe7b7/admiregroove_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 81,
+    "power": 96,
+    "guts": 91,
+    "wit": 86
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Distant Far North",
+    "name_jp": "悠遠のファーノース",
+    "effect": "40% through the race, your speed will slightly increase; (Medium + Turf only) if you're not in the front at the time of activation, the effect is longer and stronger"
   }
 }

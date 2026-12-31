@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/774a464f460547fe9a153b535d2b1984/airshakur_list.png"
+  },
+  "rarity": 3,
+  "cv": "Minami Tsuda",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "C",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 85,
+    "power": 95,
+    "guts": 69,
+    "wit": 102
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "30%"
+  },
+  "unique_skill": {
+    "name_en": "trigger:BEAT",
+    "name_jp": "trigger:BEAT",
+    "effect": "When near the inner rail midpack on the final corner or later, calculate the path to victory, increasing velocity and ability to navigate smoothly on the final straight."
   }
 }

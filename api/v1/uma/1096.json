@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4d848a9d09eb4d4996321debd8c22c8c/noreason_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hiyori Kouno",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "D",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 85,
+    "power": 94,
+    "guts": 76,
+    "wit": 102
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Deceive Thy Foe and Be Certain of Victory",
+    "name_jp": "知宵欺敵、百戦不殆",
+    "effect": "If you're in the middle of the pack in the second half of the race on corner 3, your speed will increase; then, when you're about to overtake someone on the Final Straight, your speed will increase slightly"
   }
 }

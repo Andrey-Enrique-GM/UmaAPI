@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e4e38a1329b94e4391cb1be2455ad120/kawakamiprincess_list.png"
+  },
+  "rarity": 3,
+  "cv": "Karin Takahashi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "D",
+      "mile": "B",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "C",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 100,
+    "stamina": 71,
+    "power": 107,
+    "guts": 82,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "A Princess Must Seize Victory!",
+    "name_jp": "姫たるもの、勝利をこの手に",
+    "effect": "Increase velocity with pretty princess power when engaged in a challenge on the final straight."
   }
 }

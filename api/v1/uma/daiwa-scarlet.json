@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/bc82096dd018407690fcbca17a20ae18/daiwascarlet_list.png"
+  },
+  "rarity": 2,
+  "cv": "Chisa Kimura",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "A",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "E",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 84,
+    "stamina": 77,
+    "power": 79,
+    "guts": 95,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Red Ace",
+    "name_jp": "レッドエース",
+    "effect": "Slightly swell with the determination to be number one when positioned toward the front in the second half of the race."
   }
 }

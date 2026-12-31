@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ab34862a2ae0421ca01b42c161761f21/haruurara_list.png"
+  },
+  "rarity": 1,
+  "cv": "Yukina Shutou",
+  "aptitudes": {
+    "surface": {
+      "turf": "G",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "G",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 83,
+    "stamina": 58,
+    "power": 89,
+    "guts": 86,
+    "wit": 84
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Super-Duper Stoked",
+    "name_jp": "ワクワクよーいドン",
+    "effect": "Moderately recover endurance with a glance at nearby runners when positioned toward the back on the final corner."
   }
 }

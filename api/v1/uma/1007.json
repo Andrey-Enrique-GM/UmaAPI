@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/b6b50669a65f4c3ba0434206532c561d/goldship_list.png"
+  },
+  "rarity": 2,
+  "cv": "Hitomi Ueda",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "B",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 82,
+    "stamina": 96,
+    "power": 100,
+    "guts": 77,
+    "wit": 70
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Warning Shot!",
+    "name_jp": "波乱注意砲！",
+    "effect": "Slightly increase velocity with a long spurt starting halfway through the race."
   }
 }

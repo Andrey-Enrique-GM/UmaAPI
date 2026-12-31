@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/75073e52e88c432f80a4e60333884f77/satonodiamond_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hina Tachibana",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 91,
+    "stamina": 88,
+    "power": 93,
+    "guts": 83,
+    "wit": 95
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "15%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "15%"
+  },
+  "unique_skill": {
+    "name_en": "Eternal Encompassing Shine",
+    "name_jp": "晦冥を照らせ永遠の耀き",
+    "effect": "If well-positioned at the start of the final straight, her strong willpower to win increases velocity. If positioned near the front, greatly increase velocity instead."
   }
 }

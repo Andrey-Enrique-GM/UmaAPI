@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/8c203ea11f8a47d0b58296fdcdadd82b/riceshower_01_list.png"
+  },
+  "rarity": 3,
+  "cv": "Manaka Iwami",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "B",
+      "pace": "A",
+      "late": "C",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 71,
+    "stamina": 117,
+    "power": 70,
+    "guts": 102,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Blue Rose Closer",
+    "name_jp": "ブルーローズチェイサー",
+    "effect": "When the skill user has passed another runner late-race and has reached the front part of the pack, draw on deep resolve to increase velocity on the final straight."
   }
 }

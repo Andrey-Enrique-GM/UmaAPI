@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7134544fbb3d4cc38936414e1dadd3f7/kiseki_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "B",
+      "late": "A",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 97,
+    "stamina": 98,
+    "power": 87,
+    "guts": 91,
+    "wit": 77
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Imagination × Creation = ∞",
+    "name_jp": "想像×創造＝∞",
+    "effect": "Medium/Long・If you're NOT in the back of the pack during the first half of the Middle Leg, you will get a speed boost; (Oonige/Runaway) the effect changes to 'your speed will slightly increase and your stamina will recover'"
   }
 }

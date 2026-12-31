@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/7ceffc005e594501822ac3d58db4e1e1/smartfalcon_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hitomi Oowada",
+  "aptitudes": {
+    "surface": {
+      "turf": "E",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "D",
+      "late": "G",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 94,
+    "stamina": 85,
+    "power": 85,
+    "guts": 100,
+    "wit": 86
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "SPARKLY☆STARDOM",
+    "name_jp": "キラキラ☆STARDOM",
+    "effect": "Become empowered to keep the spotlight when positioned toward the front and close to the runner behind on a straight mid-race."
   }
 }

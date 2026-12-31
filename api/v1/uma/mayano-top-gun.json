@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/653ba32321a240728d848fe16b8660a9/mayanotopgun_list.png"
+  },
+  "rarity": 2,
+  "cv": "Mio Hoshitani",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "E"
+    },
+    "distance": {
+      "sprint": "D",
+      "mile": "D",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "A",
+      "late": "B",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 73,
+    "stamina": 100,
+    "power": 67,
+    "guts": 95,
+    "wit": 90
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "1st Place Kiss☆",
+    "name_jp": "勝利のキッス☆",
+    "effect": "Slightly increase ability to break out of the pack on the straight after engaging in a challenge toward the front on the final corner or later."
   }
 }

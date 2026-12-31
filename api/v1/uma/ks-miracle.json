@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/2b2b6f02405e43f1a65592a370401109/k-s-miracle_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hinata Satou",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "G",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "B",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 102,
+    "stamina": 72,
+    "power": 89,
+    "guts": 102,
+    "wit": 85
+  },
+  "growth_rates": {
+    "speed": "15%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "15%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Blue Ray of Happiness",
+    "name_jp": "幸せの青い光",
+    "effect": "During the first half of the Final Leg, if you're in a good position, you will get a speed boost; the effect is stronger in Short and Mile races"
   }
 }

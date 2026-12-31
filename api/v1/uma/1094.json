@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e3f353e616aa490d988b909e8acb237b/junglepocket_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuri Fujimoto",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "B"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "D",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 85,
+    "power": 109,
+    "guts": 88,
+    "wit": 75
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Faith in the Feral",
+    "name_jp": "Faith in the Feral",
+    "effect": "If you're in the middle of the pack halfway through the race, your speed will increase; it will increase greatly in Medium races"
   }
 }

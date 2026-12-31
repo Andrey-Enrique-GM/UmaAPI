@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/aee4caf3e84244a492c21e6e8fe49b6b/grasswonder_list.png"
+  },
+  "rarity": 2,
+  "cv": "Rena Maeda",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "B",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 91,
+    "stamina": 70,
+    "power": 99,
+    "guts": 74,
+    "wit": 91
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Focused Mind",
+    "name_jp": "精神一到",
+    "effect": "Moderately increase velocity with a strong turn of foot when passing another runner toward the back on the final straight."
   }
 }

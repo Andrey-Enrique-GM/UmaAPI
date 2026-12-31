@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/925d48819455476abc12ff3577a35ea9/admirevega_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hitomi Sasaki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "C",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "G",
+      "late": "B",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 79,
+    "power": 108,
+    "guts": 69,
+    "wit": 98
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Shooting Star of Dioskouroi",
+    "name_jp": "ディオスクロイの流星",
+    "effect": "Increase velocity with guidance from the stars when far from the lead on the final straight. If positioned around the very back, greatly increase velocity instead."
   }
 }

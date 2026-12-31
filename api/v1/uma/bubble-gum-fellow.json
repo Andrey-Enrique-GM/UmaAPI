@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/eb96eb8435944a0abb98c3893afa588a/bubblegumfellow_list.png"
+  },
+  "rarity": 3,
+  "cv": "Sayaka Kamitani",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "E",
+      "pace": "A",
+      "late": "B",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 100,
+    "stamina": 81,
+    "power": 89,
+    "guts": 87,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Growing Dreams, Pioneer's Path",
+    "name_jp": "ふくらむ夢、先駆の途",
+    "effect": "If you're in the first half of the pack at a random time during the second half of the Middle Leg, your speed will increase; it will increase greatly if you're no more than 10 m from the lead in 1600–2000 m races"
   }
 }

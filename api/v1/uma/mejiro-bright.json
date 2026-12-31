@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e97d5a3de746495593b33c225e2902e5/mejirobright_list.png"
+  },
+  "rarity": 3,
+  "cv": "Ayaka Oonishi",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "D",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 89,
+    "stamina": 107,
+    "power": 87,
+    "guts": 75,
+    "wit": 92
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "14%",
+    "power": "0%",
+    "guts": "8%",
+    "wit": "8%"
+  },
+  "unique_skill": {
+    "name_en": "Lovely Spring Breeze",
+    "name_jp": "麗しき花信風",
+    "effect": "From the midpack in the second half of the race, slightly increase velocity steadily for a duration based on remaining endurance."
   }
 }

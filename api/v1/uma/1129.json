@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/6009fc8852bf4db3930510850c2bc8e9/almondeye_list.png"
+  },
+  "rarity": 3,
+  "cv": "Kaori Ishihara",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "D"
+    }
+  },
+  "stats": {
+    "speed": 104,
+    "stamina": 83,
+    "power": 83,
+    "guts": 91,
+    "wit": 89
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Peerless Heroine",
+    "name_jp": "Peerless Heroine",
+    "effect": "Turf・If you're in the first half of the pack on any Middle Leg corner, you will get a speed boost (effect is stronger in Medium races); then, at a random point during your Zenkai Spurt, your Zenkai acceleration will increase"
   }
 }

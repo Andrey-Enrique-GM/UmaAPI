@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3192b6b2ec81493ca2cdb901f31fabab/silencesuzuka_list.png"
+  },
+  "rarity": 3,
+  "cv": "Marika Kouno",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "D",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "A",
+      "pace": "C",
+      "late": "E",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 101,
+    "stamina": 84,
+    "power": 77,
+    "guts": 100,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "20%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "The View from the Lead Is Mine!",
+    "name_jp": "先頭の景色は譲らない…！",
+    "effect": "Increase velocity by drawing on all remaining strength when in the lead by a fair margin in the second half of the race."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/c6ecf416eb414e24ac53bacd057fd2ad/hishiakebono_list.png"
+  },
+  "rarity": 3,
+  "cv": "Rei Matsuzaki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "B",
+      "medium": "F",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "B",
+      "pace": "A",
+      "late": "C",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 60,
+    "power": 108,
+    "guts": 91,
+    "wit": 92
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "YUMMY☆SPEED!",
+    "name_jp": "I'M☆FULL☆SPEED!!",
+    "effect": "Kick forward hard with renewed vigor when starting to get tired while well-positioned halfway through the race."
   }
 }

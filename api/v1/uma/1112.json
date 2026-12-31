@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/837386c50db047d9b723a27440b35e58/daringheart_list.png"
+  },
+  "rarity": 3,
+  "cv": "Shio Kisui",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "D"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "E",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "F",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 78,
+    "power": 97,
+    "guts": 88,
+    "wit": 94
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "With All My Heart",
+    "name_jp": "With All My Heart",
+    "effect": "In the second half of the Final Leg, your speed will increase; the effect is stronger if the race is Mile and you're in the first half of the pack"
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d8395693e7d44d58b051d29b85acf0ea/rosekingdom_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "B",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 94,
+    "stamina": 88,
+    "power": 88,
+    "guts": 86,
+    "wit": 94
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Épanouissement by Royal Decree",
+    "name_jp": "エパヌイスマンの大号令",
+    "effect": "During the Opening Leg or Middle Leg, if you're in the first half of the pack and someone either overtakes you or blocks you from the side for at least 2 seconds, you will get a slight speed boost; (Medium only) then, during the Last Spurt, you will get another slight speed boost"
   }
 }

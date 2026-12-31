@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/186354558c8c4dec98c37d6e67cc2464/granalegria_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hina Natsume",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "C",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "B"
+    }
+  },
+  "stats": {
+    "speed": 95,
+    "stamina": 78,
+    "power": 101,
+    "guts": 95,
+    "wit": 81
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "¡Qué alegría!",
+    "name_jp": "¡Qué alegría!",
+    "effect": "If you're not in the front halfway through the race, you will get a speed boost; (Short/Mile only) then, during the Last Spurt, you will get a great speed boost"
   }
 }

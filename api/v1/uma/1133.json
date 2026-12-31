@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e515893fdf2249a8abe6602ee5ebc95e/chronogenesis_list.png"
+  },
+  "rarity": 3,
+  "cv": "Hiyori Manase",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "C",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 95,
+    "stamina": 89,
+    "power": 87,
+    "guts": 82,
+    "wit": 97
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Weaving History",
+    "name_jp": "Weaving History",
+    "effect": "Leader・Turf・40% through the race, your speed will slightly increase; in Medium and Long races, the duration of this skill and all Evolved Awakening skills triggered afterward is doubled"
   }
 }

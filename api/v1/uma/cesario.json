@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/93c31193c3314ba9b7bb92598bcba30b/cesario_list.png"
+  },
+  "rarity": 3,
+  "cv": "Haruka Satou",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 89,
+    "power": 95,
+    "guts": 79,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Guiding Sea",
+    "name_jp": "Guiding Sea",
+    "effect": "If you're in the middle of the pack with 800 m remaining, you will get a slight speed boost and your acceleration will slightly increase; bonus acceleration if you're in a Core race (length divisible by 400) and you're slightly more in the back of the pack"
   }
 }

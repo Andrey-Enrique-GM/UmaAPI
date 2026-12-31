@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/1a5c8514113b4c1dba972e9508e0ed78/orfevre_list.png"
+  },
+  "rarity": 3,
+  "cv": "Youko Hikasa",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "D"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "F",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 101,
+    "stamina": 92,
+    "power": 100,
+    "guts": 72,
+    "wit": 85
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "None Shall Object My Rule",
+    "name_jp": "我が覇道、阻むものなし",
+    "effect": "Chaser・1000 m before the end of the race, you will get a speed boost; the effect is stronger if all your base stats are at least 1000"
   }
 }

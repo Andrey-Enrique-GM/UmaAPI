@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/4371cd67a6e04442b7d9e03626aa39da/naritataishin_list.png"
+  },
+  "rarity": 3,
+  "cv": "Keiko Watanabe",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "F",
+      "mile": "D",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "F",
+      "late": "B",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 96,
+    "stamina": 82,
+    "power": 99,
+    "guts": 79,
+    "wit": 94
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "20%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Nemesis",
+    "name_jp": "Nemesis",
+    "effect": "Increase velocity with smoldering ambition when moving up from midpack on the final corner or later."
   }
 }

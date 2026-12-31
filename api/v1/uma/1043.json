@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5ebd10d2a828409093747427da23ee19/shinkowindy_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuuki Takada",
+  "aptitudes": {
+    "surface": {
+      "turf": "F",
+      "dirt": "A"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "A",
+      "medium": "B",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "B",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 99,
+    "stamina": 76,
+    "power": 107,
+    "guts": 81,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Ding Dong, Boo!",
+    "name_jp": "Ding Dong Boo",
+    "effect": "Moderately increase velocity when dueling. If it's a dirt race, chomp on fiercely to also increase acceleration."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/be5f9ba589d34592bc05a22e347c7a77/fusaichipandora_list.png"
+  },
+  "rarity": 3,
+  "cv": "Moe Kahara",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "E"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "C",
+      "pace": "A",
+      "late": "B",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 95,
+    "stamina": 94,
+    "power": 85,
+    "guts": 83,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Hop Step Gotcha ♡",
+    "name_jp": "ホップステップ・ゲッチュ♡",
+    "effect": "If you're near the front during any corner in the first half of the race, your speed will increase; if the race is 2200 m long, the effect lasts longer"
   }
 }

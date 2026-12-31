@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/ff6ad42816db4b82bb7393c7b987f817/symbolirudolf_list.png"
+  },
+  "rarity": 3,
+  "cv": "Azusa Tadokoro",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "E",
+      "mile": "C",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "B",
+      "pace": "A",
+      "late": "A",
+      "end": "C"
+    }
+  },
+  "stats": {
+    "speed": 86,
+    "stamina": 91,
+    "power": 83,
+    "guts": 96,
+    "wit": 94
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Behold Thine Emperor's Divine Might",
+    "name_jp": "汝、皇帝の神威を見よ",
+    "effect": "Greatly increase velocity on the final straight after passing another runner 3 times late-race."
   }
 }

@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/380fca1269d048abb5a0db0e01cc4ac0/tamamocross_list.png"
+  },
+  "rarity": 3,
+  "cv": "Naomi Oozora",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "E",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 83,
+    "stamina": 95,
+    "power": 105,
+    "guts": 83,
+    "wit": 84
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "10%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "White Lightning Comin' Through!",
+    "name_jp": "白い稲妻、見せたるで！",
+    "effect": "Bolt down the track like lightning when well-positioned or aiming for the front from midpack on a straight in the second half of the race."
   }
 }

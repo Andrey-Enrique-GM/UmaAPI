@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/acff3a5cc385458383764856832a82c5/nishinoflower_list.png"
+  },
+  "rarity": 3,
+  "cv": "Haruna Kawai",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "A",
+      "mile": "A",
+      "medium": "E",
+      "long": "G"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 81,
+    "power": 95,
+    "guts": 86,
+    "wit": 95
+  },
+  "growth_rates": {
+    "speed": "15%",
+    "stamina": "0%",
+    "power": "15%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Budding Blossom",
+    "name_jp": "つぼみ、ほころぶ時",
+    "effect": "If the user engaged in a challenge on a mid-race corner, increase acceleration when well-positioned late-race at least halfway through the final corner."
   }
 }

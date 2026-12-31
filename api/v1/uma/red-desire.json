@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/d20a53c8c7be42d79bcb938abcff5e19/reddesire_list.png"
+  },
+  "rarity": 3,
+  "cv": null,
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "B"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "F"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "B",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 93,
+    "stamina": 83,
+    "power": 95,
+    "guts": 92,
+    "wit": 87
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Innocent Prayer: Holy Light",
+    "name_jp": "無垢の祈り・ホーリーライト",
+    "effect": "Mile/Medium・During the Final Leg, if you're not in the front and have enough stamina for a full spurt, you will get a speed boost; then, at a random point during your Zenkai Spurt, if the Saintess's Trial skill increased your speed, your Zenkai acceleration will increase"
   }
 }

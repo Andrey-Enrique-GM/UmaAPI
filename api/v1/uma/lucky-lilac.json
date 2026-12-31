@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/781af99cf1d84e63bc2026538f0a55a5/luckylilac_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yuki Nakashima",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "A",
+      "medium": "A",
+      "long": "C"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 92,
+    "stamina": 84,
+    "power": 94,
+    "guts": 89,
+    "wit": 91
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "0%",
+    "power": "10%",
+    "guts": "10%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Blooming Star",
+    "name_jp": "咲う花形",
+    "effect": "If you're in the first half of the pack with 1000 m to go, your speed will slightly increase; if the race is Turf and Mile or Medium and the skill activates on a straight, you will get an (immediate) speed boost instead"
   }
 }

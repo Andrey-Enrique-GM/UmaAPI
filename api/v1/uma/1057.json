@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/3488578cbbb04e63988ad45d74795cde/mrcb_list.png"
+  },
+  "rarity": 3,
+  "cv": "Yurina Amami",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "B",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "E",
+      "late": "A",
+      "end": "A"
+    }
+  },
+  "stats": {
+    "speed": 101,
+    "stamina": 86,
+    "power": 92,
+    "guts": 83,
+    "wit": 88
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "10%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "10%"
+  },
+  "unique_skill": {
+    "name_en": "Lyrical Journey",
+    "name_jp": "叙情、旅路の果てに",
+    "effect": "Moderately increase velocity continuously when toward the back sometime upon approaching late-race. Effect increases if far from the lead and the race is medium or long."
   }
 }

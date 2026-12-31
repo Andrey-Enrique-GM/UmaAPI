@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/e7c65191769c49acab4fbbbf43887de1/matikanetannhauser_list.png"
+  },
+  "rarity": 2,
+  "cv": "Hikaru Toono",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "G",
+      "mile": "D",
+      "medium": "A",
+      "long": "A"
+    },
+    "strategy": {
+      "front": "F",
+      "pace": "A",
+      "late": "A",
+      "end": "E"
+    }
+  },
+  "stats": {
+    "speed": 79,
+    "stamina": 91,
+    "power": 82,
+    "guts": 88,
+    "wit": 85
+  },
+  "growth_rates": {
+    "speed": "0%",
+    "stamina": "20%",
+    "power": "0%",
+    "guts": "10%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Ready, Go!",
+    "name_jp": "レディー、どんっ！",
+    "effect": "Moderately recover endurance and slightly increase velocity with newfound resolve when in midpack around halfway through the race."
   }
 }

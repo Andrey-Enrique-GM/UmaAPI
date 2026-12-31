@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/479656c2d22a4ca18480c52185335b15/airgroove_list.png"
+  },
+  "rarity": 2,
+  "cv": "Ruriko Aoki",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "G"
+    },
+    "distance": {
+      "sprint": "C",
+      "mile": "B",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "D",
+      "pace": "A",
+      "late": "A",
+      "end": "G"
+    }
+  },
+  "stats": {
+    "speed": 86,
+    "stamina": 81,
+    "power": 81,
+    "guts": 86,
+    "wit": 91
+  },
+  "growth_rates": {
+    "speed": "10%",
+    "stamina": "0%",
+    "power": "20%",
+    "guts": "0%",
+    "wit": "0%"
+  },
+  "unique_skill": {
+    "name_en": "Empress's Pride",
+    "name_jp": "エンプレス・プライド",
+    "effect": "Moderately increase velocity with the stride of an empress when passing another runner from midpack or further back on the final corner."
   }
 }

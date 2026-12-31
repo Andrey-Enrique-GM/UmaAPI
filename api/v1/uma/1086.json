@@ -22,5 +22,44 @@
   },
   "sprites": {
     "thumb": "https://images.microcms-assets.io/assets/973fc097984b400db8729642ddff5938/5d6e67035f7f4fcca64d9ed93b0ee241/mejiroramonu_list.png"
+  },
+  "rarity": 3,
+  "cv": "Nao Touyama",
+  "aptitudes": {
+    "surface": {
+      "turf": "A",
+      "dirt": "F"
+    },
+    "distance": {
+      "sprint": "B",
+      "mile": "A",
+      "medium": "A",
+      "long": "E"
+    },
+    "strategy": {
+      "front": "G",
+      "pace": "A",
+      "late": "A",
+      "end": "F"
+    }
+  },
+  "stats": {
+    "speed": 97,
+    "stamina": 88,
+    "power": 89,
+    "guts": 83,
+    "wit": 93
+  },
+  "growth_rates": {
+    "speed": "15%",
+    "stamina": "0%",
+    "power": "0%",
+    "guts": "0%",
+    "wit": "15%"
+  },
+  "unique_skill": {
+    "name_en": "Melt in Love's Embrace",
+    "name_jp": "愛と熔けよただ熔けよ",
+    "effect": "If you're in the first half of the pack (but not in the lead) with 1000 m remaining, your speed will increase"
   }
 }

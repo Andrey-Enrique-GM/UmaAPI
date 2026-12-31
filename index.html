@@ -15,7 +15,7 @@
 
   <header class="uma-header">
     <div class="uma-header-title">UmaAPI</div>
-    <div class="uma-header-sub">API REST estática de Uma Musume - Rápida, abierta y lista para tus proyectos</div>
+    <div class="uma-header-sub">API REST estática de Uma Musume — Rápida, abierta y lista para tus proyectos</div>
   </header>
 
   <main class="container">
@@ -23,8 +23,9 @@
     <!-- Explorador en vivo -->
     <section class="uma-card">
       <h2>Pruébalo ahora <span class="badge">Live</span></h2>
-      <p class="muted">Consulta un endpoint directamente desde aquí. Prueba con
-        <strong>gentildonna.json</strong> o <strong>index.json</strong>.
+      <p class="muted">Consulta cualquier endpoint directamente desde aquí. Prueba con
+        <strong>api/v1/uma/gentildonna.json</strong>, <strong>api/v1/strategy/pace.json</strong> o
+        <strong>api/v1/surface/turf.json</strong>.
       </p>
 
       <div class="explorer-row">
@@ -37,52 +38,117 @@
 
       <div class="quick-links">
         <button class="uma-btn-3d uma-btn-gold" data-path="api/v1/uma/gentildonna.json">Gentildonna</button>
-        <button class="uma-btn-3d uma-btn-blue" data-path="api/v1/uma/index.json">Índice general</button>
-        <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/gentildonna.json" target="_blank">Abrir JSON crudo</a>
+        <button class="uma-btn-3d uma-btn-blue" data-path="api/v1/uma/index.json">Índice</button>
+        <button class="uma-btn-3d uma-btn-white" data-path="api/v1/strategy/pace.json">Pace (A)</button>
+        <button class="uma-btn-3d uma-btn-white" data-path="api/v1/surface/turf.json">Turf (A)</button>
+        <button class="uma-btn-3d uma-btn-white" data-path="api/v1/distance/long.json">Long (A)</button>
+        <button class="uma-btn-3d uma-btn-white" id="copyUrlBtn">Copiar URL</button>
+        <a class="uma-btn-3d uma-btn-white" id="rawLink" href="api/v1/uma/gentildonna.json" target="_blank"
+          rel="noopener">JSON crudo</a>
       </div>
 
-      <pre id="jsonOutput">// Presiona "Consultar" para ver la respuesta aquí...</pre>
+      <div class="status-bar">
+        <span id="statusBadge" class="status-pill">Listo</span>
+        <span id="responseMeta" class="muted"></span>
+      </div>
+
+      <pre id="jsonOutput">// Cargando respuesta...</pre>
     </section>
 
     <!-- Guía de endpoints -->
     <section class="uma-card">
       <h2>Endpoints disponibles <span class="badge badge-gold">v1</span></h2>
-      <p class="muted">Todas las respuestas se devuelven en formato JSON con CORS habilitado.</p>
+      <p class="muted">Todas las respuestas se devuelven en formato JSON estático con CORS habilitado, igual que
+        PokéAPI.</p>
 
+      <h3 class="section-subtitle">Umas</h3>
       <ul class="endpoint-list">
         <li class="endpoint-item">
           <div>
             <code>GET /api/v1/uma/index.json</code>
             <div class="muted">Lista general con nombres y enlaces de todas las Umas.</div>
           </div>
-          <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/index.json" target="_blank">Ver</a>
+          <div class="item-actions">
+            <button class="uma-btn-3d uma-btn-sm uma-btn-blue" data-path="api/v1/uma/index.json">Probar</button>
+            <a class="uma-btn-3d uma-btn-sm uma-btn-white" href="api/v1/uma/index.json" target="_blank"
+              rel="noopener">Ver</a>
+          </div>
         </li>
         <li class="endpoint-item">
           <div>
-            <code>GET /api/v1/uma/gentildonna.json</code>
-            <div class="muted">Ficha completa buscando por nombre interno (slug).</div>
+            <code>GET /api/v1/uma/{slug}.json</code>
+            <div class="muted">Ficha completa buscando por nombre interno (ej. <code>gentildonna.json</code>).</div>
           </div>
-          <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/gentildonna.json" target="_blank">Ver</a>
+          <div class="item-actions">
+            <button class="uma-btn-3d uma-btn-sm uma-btn-blue" data-path="api/v1/uma/gentildonna.json">Probar</button>
+            <a class="uma-btn-3d uma-btn-sm uma-btn-white" href="api/v1/uma/gentildonna.json" target="_blank"
+              rel="noopener">Ver</a>
+          </div>
         </li>
         <li class="endpoint-item">
           <div>
-            <code>GET /api/v1/uma/1116.json</code>
-            <div class="muted">Ficha completa buscando por game_id.</div>
+            <code>GET /api/v1/uma/{id}.json</code>
+            <div class="muted">Ficha completa buscando por <code>game_id</code> (ej. <code>1116.json</code>).</div>
           </div>
-          <a class="uma-btn-3d uma-btn-white" href="api/v1/uma/1116.json" target="_blank">Ver</a>
+          <div class="item-actions">
+            <button class="uma-btn-3d uma-btn-sm uma-btn-blue" data-path="api/v1/uma/1116.json">Probar</button>
+            <a class="uma-btn-3d uma-btn-sm uma-btn-white" href="api/v1/uma/1116.json" target="_blank"
+              rel="noopener">Ver</a>
+          </div>
+        </li>
+      </ul>
+
+      <h3 class="section-subtitle">Filtros por aptitud (rango A)</h3>
+      <ul class="endpoint-list">
+        <li class="endpoint-item">
+          <div>
+            <code>GET /api/v1/strategy/{front|pace|late|end}.json</code>
+            <div class="muted">Umas con rango A en esa estrategia (más <code>index.json</code>).</div>
+          </div>
+          <div class="item-actions">
+            <button class="uma-btn-3d uma-btn-sm uma-btn-blue" data-path="api/v1/strategy/pace.json">Probar</button>
+            <a class="uma-btn-3d uma-btn-sm uma-btn-white" href="api/v1/strategy/index.json" target="_blank"
+              rel="noopener">Índice</a>
+          </div>
+        </li>
+        <li class="endpoint-item">
+          <div>
+            <code>GET /api/v1/surface/{turf|dirt}.json</code>
+            <div class="muted">Umas con rango A en césped o tierra (más <code>index.json</code>).</div>
+          </div>
+          <div class="item-actions">
+            <button class="uma-btn-3d uma-btn-sm uma-btn-blue" data-path="api/v1/surface/turf.json">Probar</button>
+            <a class="uma-btn-3d uma-btn-sm uma-btn-white" href="api/v1/surface/index.json" target="_blank"
+              rel="noopener">Índice</a>
+          </div>
+        </li>
+        <li class="endpoint-item">
+          <div>
+            <code>GET /api/v1/distance/{sprint|mile|medium|long}.json</code>
+            <div class="muted">Umas con rango A en esa distancia (más <code>index.json</code>).</div>
+          </div>
+          <div class="item-actions">
+            <button class="uma-btn-3d uma-btn-sm uma-btn-blue" data-path="api/v1/distance/long.json">Probar</button>
+            <a class="uma-btn-3d uma-btn-sm uma-btn-white" href="api/v1/distance/index.json" target="_blank"
+              rel="noopener">Índice</a>
+          </div>
         </li>
       </ul>
     </section>
 
     <!-- Guía de uso en código -->
     <section class="uma-card">
-      <h2>¿Cómo usar UmaAPI en tu proyecto?</h2>
+      <div class="card-header-row">
+        <h2>¿Cómo usar UmaAPI en tu proyecto?</h2>
+        <button class="uma-btn-3d uma-btn-sm uma-btn-gold" id="copyCodeBtn">Copiar código</button>
+      </div>
       <p class="muted">Ejemplo rápido con JavaScript (<code>fetch</code>):</p>
-      <pre>fetch("https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gentildonna.json")
+      <pre id="codeExample">fetch("https://andrey-enrique-gm.github.io/UmaAPI/api/v1/uma/gentildonna.json")
   .then(res => res.json())
   .then(uma => {
-    console.log(uma.display_name.en); // "Gentildonna"
-    console.log(uma.colors.main);     // "#cf2f2b"
+    console.log(uma.display_name.en);     // "Gentildonna"
+    console.log(uma.aptitudes.strategy);  // { front: "E", pace: "A", late: "A", end: "D" }
+    console.log(uma.unique_skill.name_en);// "Rose Conquest"
   });</pre>
     </section>
 

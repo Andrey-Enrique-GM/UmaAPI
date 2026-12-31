@@ -61,7 +61,7 @@ body {
 }
 
 .container {
-    max-width: 880px;
+    max-width: 900px;
     margin: 28px auto 48px;
     padding: 0 18px;
     display: flex;
@@ -85,6 +85,29 @@ body {
     display: flex;
     align-items: center;
     gap: 8px;
+}
+
+.card-header-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 6px;
+}
+
+.card-header-row h2 {
+    margin-bottom: 0;
+}
+
+.section-subtitle {
+    font-size: 0.95rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: var(--uma-green-dark);
+    margin-top: 18px;
+    margin-bottom: 6px;
 }
 
 .badge {
@@ -126,12 +149,12 @@ body {
     background: #eef4e5;
     border: 2px solid var(--uma-card-border);
     border-radius: 14px;
-    padding: 12px 14px;
+    padding: 10px 14px;
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
     font-size: 0.85rem;
     font-weight: 700;
     color: var(--uma-text-brown);
-    flex: 1 1 260px;
+    flex: 1 1 280px;
     display: flex;
     align-items: center;
     gap: 4px;
@@ -142,12 +165,13 @@ body {
     border: none;
     background: #ffffff;
     border-radius: 8px;
-    padding: 5px 8px;
+    padding: 6px 8px;
     font-family: inherit;
     font-size: 0.85rem;
     font-weight: 800;
     color: #1d8ee6;
-    min-width: 140px;
+    flex: 1;
+    min-width: 180px;
     outline: 2px solid transparent;
 }
 
@@ -155,25 +179,64 @@ body {
     outline-color: var(--uma-green-main);
 }
 
+/* Barra de estado */
+.status-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+    min-height: 24px;
+}
+
+.status-pill {
+    display: inline-block;
+    font-size: 0.78rem;
+    font-weight: 900;
+    padding: 3px 10px;
+    border-radius: 999px;
+    background: #eef4e5;
+    color: var(--uma-text-brown);
+    border: 2px solid var(--uma-card-border);
+}
+
+.status-pill.ok {
+    background: #dcfce7;
+    color: #166534;
+    border-color: #86efac;
+}
+
+.status-pill.err {
+    background: #fee2e2;
+    color: #991b1b;
+    border-color: #fca5a5;
+}
+
 /* Botones Glossy 3D */
 .uma-btn-3d {
     position: relative;
-    height: 50px;
-    padding: 0 22px;
-    border-radius: 18px;
+    height: 46px;
+    padding: 0 18px;
+    border-radius: 16px;
     border: 3px solid #ffffff;
     font-family: var(--font-main);
-    font-size: 0.95rem;
+    font-size: 0.9rem;
     font-weight: 900;
-    letter-spacing: 0.4px;
+    letter-spacing: 0.3px;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    gap: 8px;
+    gap: 6px;
     cursor: pointer;
     text-decoration: none;
     overflow: hidden;
     transition: transform 0.08s ease, box-shadow 0.08s ease;
+}
+
+.uma-btn-sm {
+    height: 38px;
+    padding: 0 14px;
+    font-size: 0.82rem;
+    border-radius: 12px;
 }
 
 .uma-btn-3d::before {
@@ -240,22 +303,22 @@ body {
 .quick-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 12px;
+    gap: 10px;
     margin-top: 12px;
 }
 
 pre {
-    margin-top: 14px;
+    margin-top: 10px;
     background: #fffdf7;
     border: 2px solid var(--uma-card-border);
     border-radius: 16px;
     padding: 16px;
     font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
-    font-size: 0.85rem;
+    font-size: 0.84rem;
     line-height: 1.5;
     color: var(--uma-text-brown);
     overflow-x: auto;
-    max-height: 360px;
+    max-height: 380px;
 }
 
 .endpoint-list {
@@ -263,7 +326,7 @@ pre {
     display: flex;
     flex-direction: column;
     gap: 10px;
-    margin-top: 12px;
+    margin-top: 8px;
 }
 
 .endpoint-item {
@@ -281,7 +344,12 @@ pre {
 .endpoint-item code {
     font-weight: 800;
     color: #1d8ee6;
-    font-size: 0.9rem;
+    font-size: 0.88rem;
+}
+
+.item-actions {
+    display: flex;
+    gap: 8px;
 }
 
 footer {
